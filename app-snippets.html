@@ -9,6 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <!--/HEAD-->
 <!--APP-->
+<script data-goatcounter="https://sanjaya.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
 if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
 (function(){
@@ -16,6 +17,8 @@ if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){window
  var bs=document.querySelectorAll('.hdrbtn'); if(!bs.length) return;
  var b=document.createElement('button'); b.type='button'; b.className='hdrbtn'; b.textContent='Past briefings';
  bs[bs.length-1].insertAdjacentElement('afterend',b);
+ var fb=document.createElement('a'); fb.className='hdrbtn'; fb.textContent='Share feedback'; fb.href='https://docs.google.com/forms/d/e/1FAIpQLScdYX6O2Qac92yWWOvYs3u6KnieWZnAjh4IGkyH9bJbbqR9mg/viewform'; fb.target='_blank'; fb.rel='noopener'; fb.style.textDecoration='none';
+ b.insertAdjacentElement('afterend',fb);
  var ov=document.createElement('div');
  ov.style.cssText='display:none;position:fixed;inset:0;z-index:99999;background:rgba(21,25,43,.55);align-items:flex-end;justify-content:center;';
  ov.innerHTML='<div style="background:var(--card,#fff);color:var(--ink,#15192B);width:100%;max-width:480px;max-height:75vh;overflow:auto;border-radius:16px 16px 0 0;padding:16px 18px 22px;font-family:inherit;"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;"><b style="font-size:16px;">Past briefings</b><button type="button" id="archx" style="border:0;background:none;font-size:22px;line-height:1;color:var(--sub,#5B6275);cursor:pointer;">&times;</button></div><div id="archl" style="font-size:14px;line-height:2;">Loading...</div></div>';
@@ -37,6 +40,7 @@ if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){window
 </script>
 <!--/APP-->
 <!--ARCHIVE-->
+<script data-goatcounter="https://sanjaya.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
 (function(){var a=document.createElement('a');a.href='../';a.textContent='← Latest briefing';
 a.style.cssText='position:fixed;right:12px;bottom:12px;z-index:99999;background:#15192B;color:#fff;font:700 12px sans-serif;padding:8px 12px;border-radius:100px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.3);';
