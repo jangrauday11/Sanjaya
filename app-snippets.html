@@ -47,7 +47,7 @@ if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){window
  var bs=document.querySelectorAll('.hdrbtn');
  if(bs.length && !document.getElementById('sjx')){
   var last=bs[bs.length-1];
-  function mk(t,h,ext){var a=document.createElement('a');a.className='hdrbtn';a.textContent=t;a.href=h;a.style.textDecoration='none';if(ext){a.target='_blank';a.rel='noopener';}return a;}
+  function mk(t,h,ext){var a=document.createElement('a');a.className='hdrbtn';a.textContent=t;a.href=h;a.style.cssText='text-decoration:none;white-space:nowrap;display:inline-block;';if(ext){a.target='_blank';a.rel='noopener';}return a;}
   var f=mk('Share feedback','https://docs.google.com/forms/d/e/1FAIpQLScdYX6O2Qac92yWWOvYs3u6KnieWZnAjh4IGkyH9bJbbqR9mg/viewform',1);f.id='sjx';
   var l=mk('Latest briefing','../',0);
   last.insertAdjacentElement('afterend',l); l.insertAdjacentElement('afterend',f);
