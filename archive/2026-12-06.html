@@ -912,9 +912,19 @@
 </script>
 <script data-goatcounter="https://sanjaya.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
-(function(){var a=document.createElement('a');a.href='../';a.textContent='← Latest briefing';
-a.style.cssText='position:fixed;right:12px;bottom:12px;z-index:99999;background:#15192B;color:#fff;font:700 12px sans-serif;padding:8px 12px;border-radius:100px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.3);';
-document.body.appendChild(a);})();
+(function(){
+ var bs=document.querySelectorAll('.hdrbtn');
+ if(bs.length && !document.getElementById('sjx')){
+  var last=bs[bs.length-1];
+  function mk(t,h,ext){var a=document.createElement('a');a.className='hdrbtn';a.textContent=t;a.href=h;a.style.textDecoration='none';if(ext){a.target='_blank';a.rel='noopener';}return a;}
+  var f=mk('Share feedback','https://docs.google.com/forms/d/e/1FAIpQLScdYX6O2Qac92yWWOvYs3u6KnieWZnAjh4IGkyH9bJbbqR9mg/viewform',1);f.id='sjx';
+  var l=mk('Latest briefing','../',0);
+  last.insertAdjacentElement('afterend',l); l.insertAdjacentElement('afterend',f);
+ }
+ var a=document.createElement('a');a.href='../';a.textContent='\u2190 Latest briefing';
+ a.style.cssText='position:fixed;right:12px;bottom:12px;z-index:99999;background:#15192B;color:#fff;font:700 12px sans-serif;padding:8px 12px;border-radius:100px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.3);';
+ document.body.appendChild(a);})();
 </script>
+<style>@media (min-width:900px){body:not(.capture):not(.cap1) .sticky{margin-top:172px !important;}}</style>
 </body>
 </html>
