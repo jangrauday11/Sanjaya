@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sanjaya Briefing</title>
+
 <style>
   :root{
     --bg:#F6F7FA; --card:#FFFFFF; --ink:#15192B; --sub:#5B6275; --line:#E6E8EF;
@@ -241,7 +242,7 @@
 <div class="scroller" id="nav2">
 <button onclick="go('bn-geo')" style="background:var(--bn-geo)">Geopolitics</button>
 <button onclick="go('bn-business')" style="background:var(--bn-business)">Business</button>
-<button onclick="go('bn-crime')" style="background:var(--bn-crime)">Crime &amp; Safety</button>
+<button onclick="go('bn-law')" style="background:var(--bn-law)">Law</button>
 </div>
 <div class="scroller" id="nav3">
 <button onclick="go('v-gita')" style="background:var(--vd-gita)">गीता</button>
@@ -254,13 +255,20 @@
 <div class="card" style="margin:6px 0 10px;padding:12px 14px;font-size:13px;line-height:1.55;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;">
 <div><span style="color:var(--sub);font-weight:800;">मास · पक्ष</span><br><b>मार्गशीर्ष</b> · <b>कृष्ण</b></div>
-<div><span style="color:var(--sub);font-weight:800;">तिथि</span><br><b>त्रयोदशी</b> (7 दिसम्बर को लगभग 02:22 AM तक), फिर चतुर्दशी</div>
+<div><span style="color:var(--sub);font-weight:800;">तिथि</span><br><b>त्रयोदशी</b> (7 दिसम्बर को लगभग 02:23 AM तक), फिर चतुर्दशी</div>
 </div>
 <div style="margin-top:8px;color:var(--sub);">सूर्योदय लगभग <b>06:59 AM</b> · सूर्यास्त लगभग <b>05:24 PM</b> (दिल्ली; समय शहर अनुसार भिन्न होता है)</div>
 <div id="p-today" style="margin:12px 0 2px;font-weight:800;font-size:14px;letter-spacing:.3px;scroll-margin-top:150px;">Today / आज</div>
-<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>रवि प्रदोष व्रत (त्रयोदशी तिथि, रविवार)</span></div><div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>महापरिनिर्वाण दिवस (डॉ. भीमराव अम्बेडकर की पुण्यतिथि)</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>महापरिनिर्वाण दिवस (डॉ. भीमराव अम्बेडकर की पुण्यतिथि)</span></div>
 <div id="p-upcoming" style="margin:12px 0 2px;font-weight:800;font-size:14px;letter-spacing:.3px;scroll-margin-top:150px;">Upcoming / आगामी</div>
-<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">7 दिस.</span><span>मासिक शिवरात्रि · सशस्त्र सेना झंडा दिवस</span></div><div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">8 दिस.</span><span>मार्गशीर्ष अमावस्या</span></div><div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">10 दिस.</span><span>अन्तर्राष्ट्रीय मानवाधिकार दिवस</span></div><div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">14 दिस.</span><span>विवाह पंचमी</span></div><div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">16 दिस.</span><span>धनु संक्रान्ति · विजय दिवस</span></div><div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">20 दिस.</span><span>गीता जयन्ती · मोक्षदा (वैकुण्ठ) एकादशी</span></div><div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">21 दिस.</span><span>सोम प्रदोष व्रत</span></div><div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">23 दिस.</span><span>मार्गशीर्ष पूर्णिमा व्रत · दत्तात्रेय जयन्ती · अन्नपूर्णा जयन्ती</span></div><div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">25 दिस.</span><span>क्रिसमस · तुलसी पूजन दिवस</span></div><div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">26 दिस.</span><span>संकष्टी चतुर्थी</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">7 दिस.</span><span>सशस्त्र सेना झंडा दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">10 दिस.</span><span>अन्तर्राष्ट्रीय मानवाधिकार दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">14 दिस.</span><span>राष्ट्रीय ऊर्जा संरक्षण दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">16 दिस.</span><span>धनु संक्रान्ति · विजय दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">18 दिस.</span><span>अल्पसंख्यक अधिकार दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">23 दिस.</span><span>राष्ट्रीय किसान दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">25 दिस.</span><span>क्रिसमस · सुशासन दिवस</span></div>
+<div style="margin-top:8px;font-size:11.5px;color:var(--sub);">जिन तिथि-आधारित पर्वों की तिथि पर पंचांगों में मतभेद मिला (जैसे विवाह पंचमी, गीता जयन्ती), उन्हें यहाँ नहीं दिया गया है।</div>
 </div>
 </div>
 <div class="panel" id="panel1">
@@ -268,11 +276,11 @@
 <div class="brief">
 <div class="bt">Today in brief</div>
 <ul>
-<li><b>RBI:</b> repo rate raised 50 basis points (bps) to 6.00% on 4 Dec, more than the Street expected; stance stays calibrated tightening.</li>
-<li><b>Markets:</b> Sensex 83,796.94 (+0.52%) and Nifty 25,698.90 (+0.20%) at the 4 Dec close, after an intraday low of 82,962.25 on the Sensex; banks and IT led the recovery.</li>
-<li><b>Rupee and crude:</b> rupee slipped 3 paise to 93.00 per US dollar despite the hike; Brent closed near USD 91.</li>
-<li><b>US:</b> November payrolls fell by 6,000 jobs (against +86,000 expected) while markets price a Fed hike on 9 Dec.</li>
-<li><b>Tax:</b> TDS/TCS deposit for November is due on Monday 7 Dec; GSTR-1 on 11 Dec.</li>
+<li><b>RBI:</b> repo rate raised 50 basis points (bps) to 6.00% on 4 Dec, the second hike since October; stance stays calibrated tightening; FY27 GDP growth forecast lifted to 7.5% from 7.1%.</li>
+<li><b>Markets:</b> Sensex 83,796.94 (+0.52%) and Nifty 25,698.90 (+0.20%) at the 4 Dec close, ending a three-day losing streak; Bank Nifty +1.33% and Nifty IT +1.94% led, though more stocks fell than rose.</li>
+<li><b>Flows:</b> foreign institutional investors (FIIs) sold about ₹456 crore and domestic institutions (DIIs) bought about ₹743 crore on 4 Dec (provisional).</li>
+<li><b>Commodities:</b> MCX gold and silver fell sharply after the hike (silver down about 5 to 6%); Brent eased towards USD 90 to 91 a barrel.</li>
+<li><b>US:</b> November payrolls fell by 6,000 against an expected gain of 90,000; the Fed meets on 8 to 9 Dec.</li>
 </ul>
 </div>
 <div class="section" id="weekahead">
@@ -280,16 +288,32 @@
 <div class="spine" style="border-color:var(--ink)">
 <div class="card">
 <p class="head"><span class="tag">MON 7 DEC</span>Markets reopen after the RBI hike</p>
-<p class="ctx">An intraday analyst view (Chanakya Nipothi) expects the Nifty in a 25,500 to 26,000 range with support at 25,500 and 25,300 and resistance at 26,000 and 26,200; Bank Nifty support is placed at 64,000 and resistance at 65,000. These are one analyst's levels, not a forecast.</p>
+<p class="ctx">Indian equities trade again on Monday after a weekend in which the RBI hike, a weak US jobs print and fresh Strait of Hormuz incidents are all to be priced in. FII and DII flows and the rupee are the first readings to watch.</p>
+<p class="srcline">Source: press reports on 4 to 5 Dec</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">9 DEC</span>US Federal Reserve decision</p>
-<p class="ctx">CME FedWatch odds quoted before the payrolls release were about 92% for a 25 bp hike on 9 Dec (Mitrade); ABC News puts it at 91.5%. The weaker jobs print could change this. Watch the dollar index, US yields and FPI flows into Indian equities after the decision.</p>
-<p class="srcline">Source: Mitrade (3 Dec), ABC News (4 Dec)</p>
+<p class="head"><span class="tag">8 TO 9 DEC</span>US Federal Reserve meeting</p>
+<p class="ctx">The Fed meets on 8 to 9 Dec; MarketPulse notes that a 25 bps hike still looks likely, while the weak payrolls weaken the case for larger or rapid follow-up hikes. Watch US yields, the dollar and FPI flows into India.</p>
+<p class="srcline">Source: MarketPulse, press reports</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">8 DEC</span>Supreme Court Constitution Bench on Election Commission appointments law</p>
+<p class="ctx">A five-judge bench is to hear the challenge to the 2023 law on appointment of the Chief Election Commissioner and Election Commissioners (see the Loka tab).</p>
+<p class="srcline">Source: India News Network, 5 Dec</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">11 DEC</span>SpiceJet planned resumption</p>
+<p class="ctx">SpiceJet plans to pause scheduled flights from 5 to 10 Dec and resume on 11 Dec, subject to government permission (see the Loka tab).</p>
+<p class="srcline">Source: Business Today, 4 Dec</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">18 DEC</span>RBI publishes minutes of the December MPC meeting</p>
+<p class="ctx">The next Monetary Policy Committee meeting is on 3 to 5 Feb 2027.</p>
+<p class="srcline">Source: press reports; RBI release not opened</p>
 </div>
 <div class="card">
 <p class="head"><span class="tag">COMPLIANCE</span>Due this week</p>
-<p class="ctx">7 Dec: TDS/TCS deposit for November. 10 Dec: GSTR-7 and GSTR-8. 11 Dec: GSTR-1. 13 Dec (Sunday): IFF, GSTR-5 and GSTR-6. Full date-wise list under Due Dates.</p>
+<p class="ctx">7 Dec: TDS/TCS deposit for November. 10 Dec: GSTR-7. 11 Dec: GSTR-1. 13 Dec (Sunday): GSTR-6. Full date-wise list under Due Dates; none could be checked on an official portal today.</p>
 </div>
 </div>
 </div>
@@ -300,63 +324,58 @@
 <span><b>Sensex</b> 83,796.94 <span class="up">+0.52%</span></span>
 <span><b>Nifty</b> 25,698.90 <span class="up">+0.20%</span></span>
 <span><b>Bank Nifty</b> 64,118.75 <span class="up">+1.33%</span></span>
-<span><b>USD/INR</b> 93.00</span>
-<span><b>India VIX</b> 15.02 (week-end)</span>
-<span><b>FII (3 Dec)</b> <span class="down">−₹1,096 Cr</span></span>
-<span><b>DII (3 Dec)</b> <span class="up">+₹18 Cr</span></span>
+<span><b>FII (4 Dec, prov.)</b> <span class="down">−₹456 Cr</span></span>
+<span><b>DII (4 Dec, prov.)</b> <span class="up">+₹743 Cr</span></span>
 </div>
 <div class="micro-label">Top Movers: Nifty 50 (4 Dec)</div>
 <div class="gl">
-<div class="table-wrap"><table><tr><th>Gainers</th><th class="n">Price</th><th class="n">Change</th></tr><tr><td>HCLTech</td><td class="n">₹1,438.80</td><td class="n up">+4.37%</td></tr><tr><td>Axis Bank</td><td class="n">₹1,443.00</td><td class="n up">+2.52%</td></tr><tr><td>Kotak Mahindra Bank</td><td class="n">₹529.95</td><td class="n up">+2.44%</td></tr><tr><td>Tech Mahindra</td><td class="n">₹913.90</td><td class="n up">+2.00%</td></tr><tr><td>TCS</td><td class="n">₹2,546.00</td><td class="n up">+1.84%</td></tr></table></div>
-<div class="table-wrap"><table><tr><th>Losers</th><th class="n">Price</th><th class="n">Change</th></tr><tr><td>UltraTech Cement</td><td class="n">₹11,869.00</td><td class="n down">−2.90%</td></tr><tr><td>Bajaj Finance</td><td class="n">₹1,060.50</td><td class="n down">−2.80%</td></tr><tr><td>Trent</td><td class="n">₹3,354.30</td><td class="n down">−2.63%</td></tr><tr><td>Bajaj Finserv</td><td class="n">₹1,776.60</td><td class="n down">−2.28%</td></tr><tr><td>Max Healthcare</td><td class="n">₹1,087.80</td><td class="n down">−2.00%</td></tr></table></div>
+<div class="table-wrap"><table><tr><th>Gainers</th><th class="n">Change</th></tr><tr><td>HCLTech</td><td class="n up">+~4%</td></tr><tr><td>Axis Bank</td><td class="n up">+~3%</td></tr><tr><td>Kotak Mahindra Bank</td><td class="n up">+2.44%</td></tr><tr><td>TCS</td><td class="n up">+1.84%</td></tr></table></div>
+<div class="table-wrap"><table><tr><th>Losers</th><th class="n">Change</th></tr><tr><td>UltraTech Cement</td><td class="n down">−~2.9%</td></tr><tr><td>Bajaj Finance</td><td class="n down">−~2.8%</td></tr><tr><td>Trent</td><td class="n down">−~2.6%</td></tr><tr><td>Bajaj Finserv</td><td class="n down">−~2.3%</td></tr></table></div>
 </div>
 <div class="micro-label">Sectoral Pulse</div>
 <div class="table-wrap"><table>
-<tr><th>Index</th><th class="n">Change</th><th>Driver</th></tr><tr><td>Nifty IT</td><td class="n up">+1.94%</td><td>HCLTech, TechM, TCS led</td></tr><tr><td>Nifty PSU Bank</td><td class="n up">+1.94%</td><td>Banks rallied after the hike</td></tr><tr><td>Nifty Private Bank</td><td class="n up">+1.44%</td><td>Axis and Kotak among top gainers</td></tr><tr><td>Nifty FMCG</td><td class="n up">+0.84%</td><td>No driver stated in the source</td></tr><tr><td>Nifty Auto</td><td class="n down">−0.62%</td><td>No driver stated in the source</td></tr><tr><td>Nifty Fin. Services ex-Bank</td><td class="n down">−0.65%</td><td>Bajaj Finance and Bajaj Finserv weak</td></tr><tr><td>Nifty Consumer Durables</td><td class="n down">−1.20%</td><td>No driver stated in the source</td></tr><tr><td>Nifty Cement</td><td class="n down">−1.79%</td><td>UltraTech −2.90%; weakest sector</td></tr></table></div>
-<p class="theme-note">The 50 bps hike hit the market first: the Sensex fell to 82,962.25 and the Nifty to 25,457.15 intraday (DT Next, PTI) before banks and IT pulled both indices into the green. For the week the Nifty gained 91.70 points (0.4%) and the Sensex 457.68 points (0.5%), with Nifty Midcap 100 up 0.3% and Smallcap 100 up 1.2% (Upstox). Asian peers fell sharply on the day (Kospi −5.01%, Nikkei −2.70%). FII and DII figures for 4 Dec were not available at the time of writing, so the 3 Dec figures are shown.</p>
-<p class="sw"><b>So what for you:</b> The hike lifted lenders and hurt rate-sensitive pockets (cement, consumer durables, non-bank lenders); portfolios with large exposure to non-bank financiers and housing-linked demand carry the first-order cost.</p>
-<p class="srcline">Source: HDFC Sky, Upstox, DT Next (PTI), Kotak Neo, Chanakya Nipothi</p>
+<tr><th>Index</th><th class="n">Change</th><th>Driver</th></tr><tr><td>Nifty Sugar &amp; Ethanol</td><td class="n up">+2.40%</td><td>Top sectoral gainer; no driver stated in the source</td></tr><tr><td>Nifty IT</td><td class="n up">+1.94%</td><td>HCLTech and other large IT names led</td></tr><tr><td>Nifty PSU Bank</td><td class="n up">+1.94%</td><td>Banks rallied after the RBI hike</td></tr><tr><td>Nifty Bank</td><td class="n up">+1.33%</td><td>Post-policy rally in lenders</td></tr><tr><td>Nifty CPSE</td><td class="n down">−1.02%</td><td>Among the weakest; no driver stated in the source</td></tr></table></div>
+<p class="theme-note">Banks and IT pulled the indices up after a three-session fall, but breadth was weak: 1,559 NSE stocks fell against 1,190 that rose, and 31 of the 50 Nifty constituents declined. The gains came after a larger-than-expected 50 bps repo rate hike. Individual closing prices, the rupee close and India VIX could not be verified from the sources read, so they are not shown.</p>
+<p class="sw"><b>So what for you:</b> A higher repo rate raises the cost of floating-rate borrowing and tends to favour lenders over rate-sensitive borrowers; the narrow, bank-and-IT-led gain means the index understates how many stocks fell.</p>
+<div class="micro-label">52-Week Lows</div>
+<div class="table-wrap"><table><tr><th>Stock</th><th class="n">Price</th></tr><tr><td colspan="2">No verified 52-week-low list could be found for the 4 Dec close. The latest dated Business Standard 52-week-low coverage found was from October 2026 and gave no usable list, so no names or prices are shown.</td></tr></table></div>
+<p class="theme-note">NSE and BSE publish the daily 52-week-low list; names are left out rather than estimated.</p>
+<p class="srcline">Source: DSIJ, Oquilia, Angel One, Upstox (4 Dec); Business Today (FPI data)</p>
 </div>
 <div class="section" id="swing">
 <div class="section-head"><span class="chip" style="background:var(--swing)">SWING TRADE [OPINION]</span><h2>3 Setups to Watch</h2></div>
 <div class="table-wrap"><table>
 <tr><th>Stock</th><th class="n">CMP</th><th class="n">Buy</th><th class="n">Target</th><th class="n">SL</th><th class="n">Hold</th></tr>
-<tr><td>Axis Bank (AXISBANK)</td><td class="n">₹1,443.00</td><td class="n">₹1,420 to 1,445</td><td class="n">₹1,565</td><td class="n">₹1,375</td><td class="n">3 to 5 wks</td></tr>
-<tr><td>Kotak Mahindra Bank (KOTAKBANK)</td><td class="n">₹529.95</td><td class="n">₹520 to 532</td><td class="n">₹574</td><td class="n">₹498</td><td class="n">3 to 5 wks</td></tr>
-<tr><td>TCS (TCS)</td><td class="n">₹2,546.00</td><td class="n">₹2,500 to 2,550</td><td class="n">₹2,745</td><td class="n">₹2,405</td><td class="n">3 to 5 wks</td></tr>
+<tr><td>HCLTech (HCLTECH)</td><td class="n">~₹1,424</td><td class="n">₹1,395 to 1,425</td><td class="n">₹1,500</td><td class="n">₹1,345</td><td class="n">3 to 5 wks</td></tr>
+<tr><td>Axis Bank (AXISBANK)</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td></tr>
+<tr><td>Kotak Mahindra Bank (KOTAKBANK)</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td></tr>
 </table></div>
-<p class="theme-note">The indian-swing-trader skill was run for its market and sector steps (index trend, flows, sector leadership: private banks and IT led on 4 Dec). Its chart steps need the Nifty, stock and sector charts that are shared in a live session, which an unattended run does not have, so the Buy, Target and SL levels are indicative estimates built from the 4 Dec closing prices (HDFC Sky), not chart-derived levels from the skill. Personal study view, not investment advice. The author is not registered with SEBI as an investment adviser or research analyst. These levels are for learning and illustration only, may be wrong, and are not a recommendation to buy or sell any security. Trading in markets carries a risk of loss; please do your own research or consult a SEBI-registered adviser before acting.</p>
+<p class="theme-note">The indian-swing-trader skill was loaded and its market and sector steps followed (banks and IT led on 4 Dec). Its chart steps need Nifty, stock and sector charts shared in a live session, which an unattended run does not have, and no verified closing price was found for Axis Bank or Kotak Mahindra Bank, so no levels are given for them. The HCLTech levels are indicative estimates built from an intraday price of about ₹1,424 on 4 Dec (not the closing price), not chart-derived levels from the skill. Personal study view, not investment advice. The author is not registered with SEBI as an investment adviser or research analyst. These levels are for learning and illustration only, may be wrong, and are not a recommendation to buy or sell any security. Trading in markets carries a risk of loss; please do your own research or consult a SEBI-registered adviser before acting.</p>
 </div>
 <div class="section" id="commodities">
 <div class="section-head"><span class="chip" style="background:var(--mkt)">COMMODITIES</span><h2>Metals &amp; Commodities</h2></div>
 <div class="table-wrap"><table>
 <tr><th>Commodity</th><th class="n">Price</th><th>Note</th></tr>
-<tr><td>Gold (MCX Feb fut.)</td><td class="n up">₹1,29,701 / 10g +2.06%</td><td>3 Dec, 6:24 PM IST; 4 Dec close not found</td></tr>
-<tr><td>Silver (MCX Mar fut.)</td><td class="n up">₹1,62,856 / kg +2.78%</td><td>3 Dec, 6:24 PM IST</td></tr>
-<tr><td>Brent / WTI</td><td class="n down">$90.96 / $82.74 per bbl</td><td>4 Dec; Brent −2.13%, WTI −1.92%</td></tr>
+<tr><td>Gold (MCX)</td><td class="n down">≈ ₹1,26,300 to 1,28,300 / 10g, −2.4% to −2.7%</td><td>4 Dec, intraday; sources captured at different times</td></tr>
+<tr><td>Silver (MCX)</td><td class="n down">≈ ₹1,53,700 to 1,55,000 / kg, −5% to −6%</td><td>4 Dec, intraday; fell after the RBI hike</td></tr>
+<tr><td>Brent crude</td><td class="n down">≈ USD 90 to 91 / bbl</td><td>4 Dec; down on the day and on the week; sources differ on the exact level</td></tr>
 </table></div>
-<p class="srcline">Source: Upstox gold tracker (3 Dec); HDFC Sky (4 Dec, crude with 10-minute delay)</p>
+<p class="srcline">Source: Goodreturns, Upstox (MCX, 4 Dec); press reports on Brent. The 4 Dec close was not found.</p>
 </div>
 <div class="section" id="global">
 <div class="section-head"><span class="chip" style="background:var(--global)">GLOBAL</span><h2>Global News Impacting Indian Markets</h2></div>
 <div class="spine" style="border-color:var(--global)">
 <div class="card">
-<p class="head"><span class="tag">US</span>US payrolls fall by 6,000 as the Fed weighs a hike</p>
-<p class="ctx">ABC News reports the US lost 6,000 jobs in November against an expected gain of 86,000, with unemployment at 4.0%. October PCE inflation ran at 3.8% a year, and the Fed is weighing a quarter-point hike at its meeting next week (CME odds above 90% before the data). Weak jobs with high inflation complicate the decision.</p>
-<p class="act">↳ <b>India link: A hike would keep the dollar firm and pressure the rupee (already at 93.00) and FPI flows; a pause would help both.</b></p>
-<p class="srcline">Source: ABC News, 4 Dec; Mitrade, 3 Dec</p>
+<p class="head"><span class="tag">US</span>US payrolls fall by 6,000; Fed meets on 8 to 9 Dec</p>
+<p class="ctx">The US economy shed 6,000 jobs in November against an expected gain of about 90,000 (LSEG poll), and revisions removed 78,000 jobs from September and October; the unemployment rate fell to 4.0%. Two-year Treasury yields dropped about 5 bps to 4.802% and ten-year yields to 5.025%, and the dollar weakened. A 25 bps Fed hike still looks likely, but the data weaken the case for faster follow-ups.</p>
+<p class="act">↳ <b>India link: a softer dollar and lower US yields would ease pressure on the rupee and support FPI flows; a hawkish Fed would reverse this.</b></p>
+<p class="srcline">Source: Fox Business, MarketPulse, investinglive</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">ASIA</span>Asian equities fall sharply on 4 Dec while the Nifty ends higher</p>
-<p class="ctx">Kospi fell 5.01%, Nikkei 225 2.70%, Shanghai Composite 1.24% and Hang Seng 1.17% on 4 Dec (PTI). The cause was not stated in the report read. The Nifty rose 0.20% on the day.</p>
-<p class="act">↳ <b>India link: Relative resilience is positive, but foreign investors sold ₹1,096 Cr on 3 Dec, so support rests on domestic flows.</b></p>
-<p class="srcline">Source: PTI via DT Next, 4 Dec</p>
-</div>
-<div class="card">
-<p class="head"><span class="tag">CRUDE</span>Brent near USD 91 with a tanker war around Hormuz</p>
-<p class="ctx">Brent settled near USD 90.96 on 4 Dec, down 2.13% (HDFC Sky), against USD 95.44 on 27 Nov (Upstox). The Gulf News brief of 5 Dec reports attacks on shipping near Hormuz (see Loka, Geopolitics).</p>
-<p class="act">↳ <b>India link: Every USD 10 per barrel on Brent matters for the import bill, oil marketing company margins and the CPI path the RBI is tightening against.</b></p>
-<p class="srcline">Source: HDFC Sky; Upstox; Gulf News</p>
+<p class="head"><span class="tag">OIL</span>Brent eases but Hormuz risk keeps oil near USD 90</p>
+<p class="ctx">Brent traded around USD 90 to 91 on 4 Dec and was heading for a weekly loss, while a roundup reported three oil tankers hitting mines in the Strait of Hormuz, as claimed by Iran’s Islamic Revolutionary Guard Corps (IRGC).</p>
+<p class="act">↳ <b>India link: India imports most of its crude, so Hormuz incidents feed into fuel, inflation and the rupee; the RBI has just cited broad-based inflation.</b></p>
+<p class="srcline">Source: Dropsite News (4 Dec), press reports on Brent</p>
 </div>
 </div>
 </div>
@@ -364,17 +383,11 @@
 <div class="section-head"><span class="chip" style="background:var(--reg)">FEMA · RBI</span><h2>Banking &amp; Forex Compliance</h2></div>
 <div class="spine" style="border-color:var(--reg)">
 <div class="card">
-<p class="head"><span class="tag">RBI</span>MPC raises repo rate by 50 bps to 6.00%, stance stays calibrated tightening</p>
-<p class="ctx">Standing Deposit Facility (SDF) rate is 5.75% and the Marginal Standing Facility (MSF) and Bank Rate are 6.25%. Headline CPI rose to 6.1% in October, above the 6% tolerance band for the first time in two years. The RBI raised its FY27 growth forecast to 7.5% (Q2 FY27 actual 7.9%) and its FY27 CPI forecast to 5.3%, with quarterly CPI at 6.3% for Q3 and 6.1% for Q4 FY27. It follows a 25 bps hike in October.</p>
-<p class="sw"><b>So what for you:</b> Floating-rate and repo or external-benchmark-linked borrowings reprice upward at the next reset; fixed-rate debt is unaffected until refinancing. The RBI also expects inflation near or above 6% for three quarters, which keeps further tightening on the table.</p>
-<p class="act">↳ <b>Action: Re-run interest cost and covenant headroom for floating-rate facilities with a further 25 to 50 bps scenario.</b></p>
-<p class="srcline">Source: Business Standard (key takeaways of the MPC statement, secondary report); ETV Bharat. The RBI press release itself was not opened.</p>
-</div>
-<div class="card">
-<p class="head"><span class="tag">LIQUIDITY</span>Liquidity surplus narrows and the RBI will keep the call rate near repo</p>
-<p class="ctx">Average daily surplus liquidity of ₹1.4 trillion in October and November declined on higher currency in circulation, higher government cash balances and RBI operations, lifting short-term rates. Forex reserves cover about 10 months of imports; net FPI inflow was USD 17.8 billion in November (Business Standard summary of the policy statement).</p>
-<p class="sw"><b>So what for you:</b> Tighter liquidity raises short-term borrowing and commercial paper costs for corporates.</p>
-<p class="srcline">Source: Business Standard, 4 Dec</p>
+<p class="head"><span class="tag">RBI</span>RBI raises the repo rate by 50 bps to 6.00% and keeps a calibrated tightening stance</p>
+<p class="ctx">The Monetary Policy Committee (MPC) met on 2 to 4 Dec under Governor Sanjay Malhotra; the hike follows a 25 bps increase in October that took the rate to 5.50%. Reports put the vote at five to one, with one member preferring 25 bps (sources differ on this). The Standing Deposit Facility rate is reported at 5.75% and the Marginal Standing Facility and Bank Rate at 6.25%. FY27 GDP growth is projected at 7.5%, up from 7.1%.</p>
+<p class="sw"><b>So what for you:</b> Loans linked to the repo rate (external benchmark lending rate) reprice upward with the next reset; treasury and finance teams may wish to revisit floating-rate debt cost and cash deployment.</p>
+<p class="act">↳ <b>Action: check which borrowings are repo-linked and their reset dates.</b></p>
+<p class="srcline">Source: press reports (Moneylife, Goodreturns, Taxguru); the RBI press release was not opened. The MPC minutes are due on 18 Dec.</p>
 </div>
 </div>
 </div>
@@ -382,10 +395,22 @@
 <div class="section-head"><span class="chip" style="background:var(--tax)">TAX</span><h2>Income Tax &amp; GST</h2></div>
 <div class="spine" style="border-color:var(--tax)">
 <div class="card">
-<p class="head"><span class="tag">3 DEC</span>CBDT Notification 160/2026 (1 Dec) declares the duplicate New Development Bank notification G.S.R. 1016(E) null and void</p>
-<p class="ctx">Two notifications on the exemption for the New Development Bank, both dated 27 Nov 2026 with identical reporting requirements, were issued together. G.S.R. 1016(E), the Income-tax (Ninth Amendment) Rules, 2026 under section 533 of the Income-tax Act, 2025, stands cancelled and the original notification continues (Taxscan, 3 Dec; the article is partly paywalled).</p>
-<p class="sw"><b>So what for you:</b> Relevant only to those tracking exemption notifications for multilateral institutions; no action for most readers. No CBDT or CBIC notification dated 4 to 5 Dec was found in the sources searched.</p>
-<p class="srcline">Source: Taxscan, 3 Dec</p>
+<p class="head"><span class="tag">INCOME TAX</span>CBDT corrigendum cancels a notification on the New Development Bank; a Gujarat authority is notified</p>
+<p class="ctx">Notification 160/2026 (G.S.R. 1022(E)) dated 1 Dec 2026 is a corrigendum declaring notification G.S.R. 1016(E) of 27 Nov 2026 null and void, without reasons or a replacement. Notification 159/2026 of 1 Dec 2026 notifies the Statue of Unity Area Development and Tourism Governance Authority, Gujarat, under Schedule VII, Sl. No. 42 of the Income-tax Act, 2025 from Tax Year 2026-27, subject to conditions.</p>
+<p class="sw"><b>So what for you:</b> Relevant mainly to bodies tracking exemption notifications; no action for most readers.</p>
+<p class="srcline">Source: Calcguru tax updates and Taxscan-style summaries, 1 Dec; CBDT text not opened. Nothing dated 4 to 5 Dec was found.</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">INCOME TAX</span>CBDT Notification 156/2026 inserts Rule 281B (Form 173B)</p>
+<p class="ctx">Non-residents under notified schemes must file Form 173B every tax year by the return due date to claim the exemption (secondary summary; the date of issue was not given in the source).</p>
+<p class="act">↳ <b>Action: non-resident clients under the notified schemes to be told of the new form.</b></p>
+<p class="srcline">Source: tax-update summary; CBDT notification not opened</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">GST</span>GSTN advisories of 1 Dec: electronic REG-16 cancellation and OTP-based change of principal place of business</p>
+<p class="ctx">GSTN advised that REG-16 cancellation applications are processed electronically and that Rule 14A taxpayers can change the principal place of business (PPoB) through OTP verification. The CBIC had issued eight GST circulars (Nos. 257 to 264/2026-GST) on 26 Oct 2026, including on registration and adjudication.</p>
+<p class="sw"><b>So what for you:</b> Registered persons with a changed address or a registration cancellation pending can use the portal route.</p>
+<p class="srcline">Source: GSTN advisories as summarised by press and tax sites; gst.gov.in could not be opened</p>
 </div>
 </div>
 </div>
@@ -394,38 +419,30 @@
 <div class="ddtools"><button class="cp" type="button" onclick="copyDates(this)">Copy all dates</button><button class="cp" type="button" onclick="dueJPG(this)">Download JPG</button></div>
 <div class="table-wrap"><table>
 <tr><th>Date</th><th>Compliance</th><th>For</th><th>Portal check</th></tr>
-<tr><td><b>7 Dec (Mon)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Deposit of TDS/TCS for November 2026; Form 127</td><td>Deductors and collectors</td><td class="uv">⚠ Two secondary sources agree; confirm on incometax.gov.in</td></tr>
-<tr><td><b>10 Dec (Thu)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-7 (GST TDS) and GSTR-8 (e-commerce TCS) for November</td><td>TDS deductors; e-commerce operators</td><td class="uv">⚠ Two secondary sources agree; confirm on gst.gov.in</td></tr>
-<tr><td><b>10 Dec (Thu)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>Professional Tax for November salaries in Andhra Pradesh, Telangana and Madhya Pradesh</td><td>Employers in those states</td><td class="uv">⚠ Single source (TaxGarden); confirm on state portals</td></tr>
-<tr><td><b>11 Dec (Fri)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-1 for November 2026 (monthly filers)</td><td>Monthly filers</td><td class="uv">⚠ Two secondary sources agree; confirm on gst.gov.in</td></tr>
-<tr><td><b>13 Dec (Sun)</b></td><td><span class="cat" style="background:#0F766E">GST</span>IFF (optional, QRMP), GSTR-5 and GSTR-6 for November</td><td>QRMP taxpayers; non-residents; ISDs</td><td class="uv">⚠ Two secondary sources agree; Sunday date, no extension assumed</td></tr>
-<tr><td><b>15 Dec (Tue)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Third instalment of advance tax for FY 2026-27 (cumulative 75%)</td><td>Advance-tax payers</td><td class="uv">⚠ Two secondary sources agree; confirm on incometax.gov.in</td></tr>
-<tr><td><b>15 Dec (Tue)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Form 132 (October deductions) and Form 137 (November)</td><td>Deductors</td><td class="uv">⚠ Two secondary sources agree; confirm on incometax.gov.in</td></tr>
-<tr><td><b>15 Dec (Tue)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>EPF ECR and contribution; ESI contribution for November; Professional Tax in Maharashtra and Gujarat; Haryana Labour Welfare Fund</td><td>Employers</td><td class="uv">⚠ Two secondary sources agree; confirm on EPFO, ESIC and state portals</td></tr>
-<tr><td><b>20 Dec (Sun)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-3B and GSTR-5A for November 2026</td><td>Monthly filers; OIDAR suppliers</td><td class="uv">⚠ Two secondary sources agree; Sunday date, no extension assumed</td></tr>
-<tr><td><b>20 Dec to 30 Dec</b></td><td><span class="cat" style="background:#B45309">Payroll</span>Professional Tax: Karnataka 20 Dec, West Bengal 21 Dec, Assam and others 28 Dec, Odisha and Punjab 30 Dec</td><td>Employers in those states</td><td class="uv">⚠ Single source (TaxGarden); state dates change by notification</td></tr>
-<tr><td><b>25 Dec (Fri)</b></td><td><span class="cat" style="background:#0F766E">GST</span>PMT-06 for November (QRMP)</td><td>QRMP taxpayers</td><td class="uv">⚠ Two secondary sources agree; confirm on gst.gov.in</td></tr>
-<tr><td><b>28 Dec (Mon)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-11 for November</td><td>UIN holders claiming refund</td><td class="uv">⚠ Two secondary sources agree; confirm on gst.gov.in</td></tr>
-<tr><td><b>30 Dec (Wed)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Form 141 challan-cum-statement for November</td><td>Deductors on specified transactions</td><td class="uv">⚠ Two secondary sources agree; confirm on incometax.gov.in</td></tr>
-<tr><td><b>31 Dec (Thu)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Belated return (s.139(4)) and revised return (s.139(5)) for AY 2026-27 under the 1961 Act; Form 3CEAD</td><td>Eligible taxpayers; international groups</td><td class="uv">⚠ Two secondary sources agree; confirm on incometax.gov.in</td></tr>
-<tr><td><b>31 Dec (Thu)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-9 annual return and GSTR-9C (above ₹5 crore) for FY 2025-26</td><td>Eligible taxpayers</td><td class="uv">⚠ Two secondary sources agree; confirm on gst.gov.in</td></tr>
-<tr><td><b>31 Dec (Thu)</b></td><td><span class="cat" style="background:#9333EA">MCA/ROC</span>AOC-4 and its variants for FY 2025-26 without additional fee (General Circular 05/2026); CRA-4 (General Circular 06/2026)</td><td>Companies; cost-audit companies</td><td class="uv">⚠ Circular summarised by Corpseed and two calendars; MCA circular not opened</td></tr>
-<tr><td><b>31 Jan 2027 (Sun)</b></td><td><span class="cat" style="background:#9333EA">MCA/ROC</span>MGT-7 and MGT-7A for FY 2025-26 without additional fee (General Circular 05/2026)</td><td>Companies</td><td class="uv">⚠ Corpseed summary; MCA circular not opened</td></tr>
+<tr><td><b>7 Dec (Mon)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Deposit of TDS/TCS for November 2026</td><td>Deductors and collectors</td><td class="uv">⚠ Official portal could not be opened; calendar sources agree, no extension found; confirm on incometax.gov.in</td></tr>
+<tr><td><b>10 Dec (Thu)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-7 (GST TDS) for November; GSTR-8 (e-commerce TCS) is shown as 10 Dec by most sources, but one gives 7 Dec</td><td>TDS deductors; e-commerce operators</td><td class="uv">⚠ Official portal could not be opened; sources differ on GSTR-8; confirm on gst.gov.in</td></tr>
+<tr><td><b>11 Dec (Fri)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-1 for November 2026 (monthly filers)</td><td>Monthly filers</td><td class="uv">⚠ Official portal could not be opened; sources agree; confirm on gst.gov.in</td></tr>
+<tr><td><b>13 Dec (Sun)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-6 and IFF (optional, QRMP); one source also lists GSTR-5</td><td>ISDs; QRMP taxpayers</td><td class="uv">⚠ Official portal could not be opened; Sunday date, no extension assumed</td></tr>
+<tr><td><b>15 Dec (Tue)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Third instalment of advance tax for FY 2026-27 (cumulative 75%)</td><td>Advance-tax payers</td><td class="uv">⚠ Official portal could not be opened; calendar sources agree; confirm on incometax.gov.in</td></tr>
+<tr><td><b>15 Dec (Tue)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>EPF ECR and contribution; ESI contribution for November (usual 15th-of-month date)</td><td>Employers</td><td class="uv">⚠ Not confirmed in this run; no source read for December; confirm on EPFO and ESIC portals</td></tr>
+<tr><td><b>20 Dec (Sun)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-3B for November (monthly filers); QRMP filers 22 or 24 Dec by state category</td><td>Monthly and QRMP filers</td><td class="uv">⚠ Official portal could not be opened; Sunday date, no extension assumed</td></tr>
+<tr><td><b>31 Dec (Thu)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-9 annual return for FY 2025-26</td><td>Eligible taxpayers</td><td class="uv">⚠ Official portal could not be opened; third-party calendars only</td></tr>
+<tr><td><b>Check on MCA</b></td><td><span class="cat" style="background:#9333EA">MCA/ROC</span>No MCA/ROC due date could be confirmed this run; check mca.gov.in for any General Circular on annual filings</td><td>Companies</td><td class="uv">⚠ MCA site could not be opened; no circular read</td></tr>
 </table></div>
-<p class="theme-note">Listed in date order from the next due date. The official portals (Income Tax e-Filing calendar, GST portal, MCA, EPFO, ESIC and state portals) could not be opened in this unattended run, so no row is verified on a portal: ⚠ marks every row as taken from secondary compliance calendars (CA Ahuja, TaxGarden) and, for MCA, a Corpseed summary of General Circulars 05/2026 and 06/2026. Notified changes supersede these dates, so please confirm dates from the respective official portals as well. A Sunday due date is not auto-extended unless a notification says so.</p>
+<p class="theme-note">Listed in date order from the next due date. The official portals (Income Tax e-Filing calendar, GST portal, MCA, EPFO, ESIC) could not be opened in this unattended run because the government hosts are not reachable from this environment, so no row is verified on a portal: ⚠ marks every row as taken from third-party compliance calendars (a December 2026 calendar noted no extension of GST, TDS or EPF dates as of 30 Nov). Notified changes supersede these dates, so please confirm dates from the respective official portals as well. A Sunday due date is not auto-extended unless a notification says so.</p>
 </div>
 <div class="section" id="learnings">
 <div class="section-head"><span class="chip" style="background:var(--learn)">LEARNINGS</span><h2>Two Learnings for Today</h2></div>
 <div class="spine" style="border-color:var(--learn)">
 <div class="card">
-<p class="head"><span class="tag">CFO INSTINCT</span>A rate hike is not a currency hedge</p>
-<p class="ctx">The RBI raised the repo rate by 50 bps and the rupee still slipped 3 paise to 93.00 as the dollar held near a multi-month high (HDFC Sky headline). Policy rates move interest cost on the liability side; they do not close the exposure on the foreign-currency side. A treasury view that treats a hawkish central bank as a reason to defer hedging has priced one risk and left the other open.</p>
-<p class="act">↳ <b>How it applies at work: Floating-rate debt cost and USD payables or receivables are two separate lines in the sensitivity table, each with its own trigger level and hedge ratio.</b></p>
+<p class="head"><span class="tag">CFO INSTINCT</span>A rally led by two sectors is not a broad recovery</p>
+<p class="ctx">The Nifty rose 0.20% and Bank Nifty 1.33%, yet 1,559 stocks fell against 1,190 that rose. Headline indices weighted towards a few large names can mask what most of the book is experiencing. Reading both the index and the breadth keeps a rate-hike day from being mistaken for relief.</p>
+<p class="act">↳ <b>How it applies at work: when a single summary figure improves, a second cut (the number of lines, customers or entities that improved) shows whether the change is wide or narrow.</b></p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">SPIRITUALITY</span>Equanimity when sharp moves arrive together</p>
-<p class="ctx">On the same day the Sensex fell more than 400 points and then closed 430 points higher, while Kospi fell 5%. A mind tied to each figure loses the ability to judge the next decision; the Gita describes work done with equal regard for success and failure as yoga.</p>
-<p class="ctx">योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।<br>सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥<br><span style="color:var(--sub);">भगवद्गीता 2.48: हे धनञ्जय, आसक्ति छोड़कर, सिद्धि और असिद्धि में सम होकर, योग में स्थित हुआ कर्म करना चाहिए; यही समता योग कहलाती है।</span></p>
+<p class="head"><span class="tag">SPIRITUALITY</span>Equanimity when policy and prices move at once</p>
+<p class="ctx">On a day of a 50 bps hike, sharp commodity falls and an index that ended slightly higher after a three-day decline, the Gita describes a steady mind that treats gain and loss, victory and defeat alike while doing the work in front of it.</p>
+<p class="ctx">सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ ।<br>ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥<br><span style="color:var(--sub);">भगवद्गीता 2.38: सुख-दुःख, लाभ-हानि और जय-पराजय को समान समझकर कर्तव्य-कर्म में लगने पर पाप नहीं लगता।</span></p>
 </div>
 </div>
 </div>
@@ -435,29 +452,21 @@
 <div class="brief">
 <div class="bt">Today in brief</div>
 <ul>
-<li><b>Geopolitics:</b> Iran's air defences reportedly downed a US F-16 near Hormuz; the pilot was rescued.</li>
-<li><b>India link:</b> the Indian-flagged tanker MT Desh Viraat was hit by a projectile near Hormuz on 5 Dec; all 33 Indian crew are safe.</li>
-<li><b>Business:</b> SpiceJet ran no scheduled flights from 2 to 3 Dec; its board meets on 5 Dec on audited results.</li>
-<li><b>Public safety:</b> at least 11 people died after drinking spurious liquor in Balasore, Odisha (as reported on 3 Dec).</li>
+<li><b>Geopolitics:</b> a US F-16 reportedly went down near the Strait of Hormuz on 4 Dec and the pilot was picked up; the cause is not confirmed.</li>
+<li><b>Business:</b> SpiceJet has sought government permission to pause scheduled flights from 5 to 10 Dec and plans to resume on 11 Dec.</li>
+<li><b>Law:</b> a five-judge Supreme Court Constitution Bench will hear the challenge to the 2023 law on Election Commission appointments on 8 Dec.</li>
 </ul>
 </div>
-<p class="theme-note" style="margin-top:14px">Fewer items than usual: only stories confirmed in dated sources are included, and two items below are from 3 Dec because no later update was found.</p>
+<p class="theme-note" style="margin-top:14px">Fewer items than usual: only stories confirmed in dated sources from the past day or so are included.</p>
 <div class="section" id="bn-geo">
 <div class="section-head"><span class="chip" style="background:var(--bn-geo)">GEOPOLITICS</span><h2>International Relations &amp; Geopolitics</h2></div>
 <div class="spine" style="border-color:var(--bn-geo)">
 <div class="card">
-<p class="head"><span class="tag">WORLD</span>US F-16 reportedly shot down near the Strait of Hormuz; pilot rescued</p>
-<p class="ctx">The Washington Post, citing US officials, reported that Iranian air defences downed the aircraft; the US Central Command said the pilot ejected near Oman on 4 Dec and was rescued, and President Trump said the cause was unclear. Iran's IRGC Navy claimed it seized an unmanned US vessel. Houthi spokesmen threatened Riyadh targets, and Trump said the US naval blockade had halted Iran's oil exports (Gulf News, 5 Dec).</p>
-<p class="act">↳ <b>India impact: Escalation around Hormuz raises crude and shipping insurance costs for India, which imports most of its oil, and keeps pressure on the rupee.</b></p>
+<p class="head"><span class="tag">WORLD</span>US F-16 reportedly down near the Strait of Hormuz; pilot picked up by a drone boat</p>
+<p class="ctx">Air &amp; Space Forces Magazine, citing people familiar with the matter and the Wall Street Journal, reported that a US Air Force F-16 went down near the Strait of Hormuz on 4 Dec and that a US drone boat recovered the pilot. It is not clear whether the jet was shot down or crashed for another reason, and no US Central Command (CENTCOM) statement had been received.</p>
+<p class="act">↳ <b>India impact: any escalation around Hormuz lifts crude, shipping insurance and rupee risk for India, which imports most of its oil.</b></p>
 <div class="pill-row"><span class="pill">World</span></div>
-<p class="srcline">Source: Gulf News (citing the Washington Post, CENTCOM and Iranian state media)</p>
-</div>
-<div class="card">
-<p class="head"><span class="tag">INDIA</span>Indian-flagged tanker MT Desh Viraat hit by an unidentified projectile near Hormuz</p>
-<p class="ctx">India's Ministry of Ports, Shipping and Waterways said the vessel was hit on 5 Dec and all 33 Indian crew members are safe (Gulf News, 5 Dec). The cause and the attacker were not identified in the report read.</p>
-<p class="act">↳ <b>India impact: First reported strike on an Indian-flagged tanker in this brief's coverage; shipping advisories and insurance premiums for Indian vessels are the next things to watch.</b></p>
-<div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: Gulf News, citing India's Ministry of Ports, Shipping and Waterways</p>
+<p class="srcline">Source: Air &amp; Space Forces Magazine (single source; not yet confirmed by CENTCOM)</p>
 </div>
 </div>
 </div>
@@ -465,23 +474,23 @@
 <div class="section-head"><span class="chip" style="background:var(--bn-business)">BUSINESS</span><h2>Business &amp; Corporate</h2></div>
 <div class="spine" style="border-color:var(--bn-business)">
 <div class="card">
-<p class="head"><span class="tag">INDIA</span>SpiceJet runs no scheduled flights as its cash crisis deepens</p>
-<p class="ctx">PTI, citing sources, reported that SpiceJet operated no scheduled flights on 3 Dec (none since 5 pm on 2 Dec), flying only charters to Udaipur and Patna with six operational aircraft. The Directorate General of Civil Aviation (DGCA) issued a show-cause notice on 17 Nov, and DGCA's October data show an 18% cancellation rate and a 1% domestic market share. The board approved raising up to ₹5,500 crore on 18 Nov, but no fresh capital has arrived and shareholder and regulatory approvals are pending; a board meeting on 5 Dec is to consider audited FY26 results (Outlook India).</p>
-<p class="act">↳ <b>India impact: Fewer seats and higher fares on routes SpiceJet served; lessors, banks and employees of the airline carry the credit exposure.</b></p>
+<p class="head"><span class="tag">INDIA</span>SpiceJet seeks to pause scheduled flights from 5 to 10 Dec as its funding crisis deepens</p>
+<p class="ctx">Business Today reported that SpiceJet approached the government for permission to pause scheduled operations from 5 to 10 Dec and aims to resume on 11 Dec; charter flights are expected to continue. Flightradar24 data showed no scheduled flights on 3 Dec and two on 4 Dec. The board was due to meet on 5 Dec on results for the year ended 31 Mar 2026, and the ₹5,500 crore fundraise approved on 18 Nov had not raised money as of 4 Dec. No official announcement from SpiceJet or the DGCA had been seen as of 4 Dec.</p>
+<p class="act">↳ <b>India impact: fewer seats and likely higher fares on routes the airline served; lenders, lessors and employees carry the exposure.</b></p>
 <div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: Business Today and Outlook India (PTI), 3 Dec; the outcome of the 5 Dec board meeting was not found</p>
+<p class="srcline">Source: Business Today, 4 Dec; Khaleej Times; outcome of the 5 Dec board meeting not found</p>
 </div>
 </div>
 </div>
-<div class="section" id="bn-crime">
-<div class="section-head"><span class="chip" style="background:var(--bn-crime)">CRIME &amp; SAFETY</span><h2>Crime &amp; Public Safety</h2></div>
-<div class="spine" style="border-color:var(--bn-crime)">
+<div class="section" id="bn-law">
+<div class="section-head"><span class="chip" style="background:var(--bn-law)">LAW</span><h2>Law &amp; Judiciary</h2></div>
+<div class="spine" style="border-color:var(--bn-law)">
 <div class="card">
-<p class="head"><span class="tag">INDIA</span>At least 11 dead after consuming spurious liquor in Odisha's Balasore district</p>
-<p class="ctx">PTI reported on 3 Dec that at least 11 people died after drinking suspected spurious liquor on Wednesday night in the Ada and Ishwarpur areas under Simulia police station. Chief Minister Mohan Charan Majhi ordered a probe, police detained at least eight people including the prime suspect, and the Odisha Human Rights Commission opened a suo motu inquiry. Officials have not confirmed the cause; the toll may have risen since.</p>
-<p class="act">↳ <b>India impact: Another illicit-liquor tragedy puts excise enforcement in the state under review.</b></p>
+<p class="head"><span class="tag">INDIA</span>Supreme Court forms a five-judge bench on the law governing Election Commission appointments</p>
+<p class="ctx">A Constitution Bench has been constituted to examine the validity of the 2023 law on appointment of the Chief Election Commissioner and other Election Commissioners, with the hearing set for 8 Dec. The law replaced the Anoop Baranwal (2023) arrangement under which the Prime Minister, the Leader of Opposition and the Chief Justice of India chose appointees.</p>
+<p class="act">↳ <b>India impact: the outcome will decide who selects the members of the body that conducts national elections.</b></p>
 <div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: PTI via ThePrint, 3 Dec</p>
+<p class="srcline">Source: India News Network, 5 Dec</p>
 </div>
 </div>
 </div>
@@ -492,39 +501,39 @@
 <div class="section-head"><span class="chip" style="background:var(--vd-gita)">गीता</span><h2>गीता / Bhagavad Gita</h2></div>
 <div class="spine" style="border-color:var(--vd-gita)">
 <div class="card">
-<p class="head"><span class="tag">गीता 2.71</span>कामनाओं की पकड़ छूटने पर शान्ति</p>
-<p class="sk">विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः ।<br>निर्ममो निरहङ्कारः स शान्तिमधिगच्छति ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">विहाय = छोड़कर; कामान् = कामनाओं को; यः = जो; सर्वान् = सभी; पुमान् = पुरुष; चरति = विचरता है; निःस्पृहः = स्पृहा से रहित; निर्मम = ममता से रहित; निरहङ्कारः = अहंकार से रहित; सः = वह; शान्तिम् = शान्ति को; अधिगच्छति = प्राप्त करता है।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> जो सब कामनाओं (desires) को छोड़कर, ममता (possessiveness) और अहंकार (ego) से रहित होकर संसार में चलता है, वही शान्ति पाता है। शान्ति इच्छाओं के पूरा होने से नहीं, उनकी पकड़ ढीली होने से आती है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> 'कितना और चाहिए' के स्थान पर 'कितने से काम चल जाता है' पूछने की आदत से बजट और मन, दोनों में ठहराव दिखता है।</p>
+<p class="head"><span class="tag">गीता 2.47</span>फल की चिन्ता से मुक्त कर्म</p>
+<p class="sk">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।<br>मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">कर्मणि = कर्म में; एव = ही; ते = तेरा; अधिकारः = अधिकार; मा = नहीं; फलेषु = फलों में; कदाचन = कभी भी; मा कर्मफलहेतुः भूः = कर्मफल का कारण मत बन; मा ते सङ्गः अस्तु अकर्मणि = कर्म न करने में तेरी आसक्ति न हो।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> कर्म करना हमारे हाथ में है, उसका फल (result) हमारे हाथ में नहीं। जब मन फल की गिनती में उलझता है तो कर्म की गुणवत्ता घटती है। साथ ही यह श्लोक निष्क्रियता (inaction) का भी समर्थन नहीं करता।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> जब परिणाम की चिन्ता बढ़ती है, तब 'अभी का अगला छोटा कदम क्या है' पूछने से ध्यान फिर कर्म पर लौटता है।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 3.37</span>इच्छा की तृप्ति कभी पूरी नहीं होती</p>
-<p class="sk">काम एष क्रोध एष रजोगुणसमुद्भवः ।<br>महाशनो महापाप्मा विद्ध्येनमिह वैरिणम् ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">कामः = कामना; एषः = यह; क्रोधः = क्रोध; रजोगुणसमुद्भवः = रजोगुण से उत्पन्न; महाशनः = बहुत खाने वाला (कभी न भरने वाला); महापाप्मा = महान् पाप कराने वाला; विद्धि = जानो; एनम् = इसको; इह = इस विषय में; वैरिणम् = शत्रु।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> काम (desire) रजोगुण से जन्म लेता है, भोगने से बुझता नहीं बल्कि बढ़ता है (महाशन), और बाधा आने पर क्रोध बन जाता है। इसलिए इसे साधक का शत्रु कहा गया है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> हर नई चाह के बाद मन में 'अब बस' का अनुभव कितनी देर टिकता है, यह देखने से स्पष्ट होता है कि इच्छा कैसे आगे खिसकती है।</p>
+<p class="head"><span class="tag">गीता 4.39</span>श्रद्धा, संयम और शान्ति</p>
+<p class="sk">श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः ।<br>ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">श्रद्धावान् = श्रद्धायुक्त; लभते = पाता है; ज्ञानम् = ज्ञान; तत्परः = उसमें लगा हुआ; संयतेन्द्रियः = इन्द्रियों को संयम में रखने वाला; लब्ध्वा = पाकर; पराम् = परम; शान्तिम् = शान्ति; अचिरेण = शीघ्र; अधिगच्छति = प्राप्त होता है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> ज्ञान (knowledge) उसे मिलता है जिसमें श्रद्धा (faith) हो, जो उसी में लगा रहे और इन्द्रियों को संयम में रखे। ज्ञान मिलने पर परम शान्ति शीघ्र मिलती है। यहाँ शान्ति का मार्ग जानकारी जमा करना नहीं, समझ का भीतर उतरना है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी एक विषय को सीखने में रोज़ थोड़ा, बिना व्यवधान के, समय देने से समझ गहरी होती है और बेचैनी घटती है।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 4.22</span>जो मिल जाए उसमें सन्तोष</p>
-<p class="sk">यदृच्छालाभसन्तुष्टो द्वन्द्वातीतो विमत्सरः ।<br>समः सिद्धावसिद्धौ च कृत्वापि न निबध्यते ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">यदृच्छा = बिना माँगे/अपने आप; लाभ = प्राप्ति; सन्तुष्टः = सन्तुष्ट; द्वन्द्वातीतः = सुख-दुःख आदि द्वन्द्वों से परे; विमत्सरः = ईर्ष्या से रहित; समः = सम; सिद्धौ = सफलता में; असिद्धौ = असफलता में; कृत्वा अपि = कर्म करके भी; न निबध्यते = नहीं बँधता।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> जो प्रयास के साथ जो मिल जाए उसमें सन्तुष्ट रहता है, द्वन्द्वों (pairs of opposites) से परे और ईर्ष्या से मुक्त है, तथा सफलता और असफलता में सम रहता है, वह कर्म करता हुआ भी कर्म से नहीं बँधता। सन्तोष यहाँ निष्क्रियता नहीं, कर्म के बीच की समता है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> लक्ष्य की ओर पूरे प्रयास के साथ, परिणाम के दिन भी मन का स्तर लगभग वही रहे, इसे अभ्यास का मापदण्ड माना जा सकता है।</p>
+<p class="head"><span class="tag">गीता 6.5</span>मन ही मित्र, मन ही शत्रु</p>
+<p class="sk">उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।<br>आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">उद्धरेत् = उठाए; आत्मना = अपने द्वारा; आत्मानम् = अपने को; न अवसादयेत् = गिराए नहीं; आत्मा एव = मन ही; हि = निश्चय से; आत्मनः बन्धुः = अपना मित्र; रिपुः = शत्रु।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> अपना उद्धार (upliftment) अपने ही प्रयास से होता है, और अपने को गिराना भी अपने ही हाथ में है। नियन्त्रित मन मित्र की तरह काम करता है, अनियन्त्रित मन शत्रु की तरह। यह आत्म-निन्दा नहीं, आत्म-उत्तरदायित्व (self-responsibility) की बात है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> अपने बारे में कठोर आन्तरिक संवाद (self-talk) को पहचान लेने से यह दिखता है कि वह कब सहायता कर रहा है और कब गिरा रहा है।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 12.14</span>निरन्तर सन्तुष्ट योगी</p>
-<p class="sk">सन्तुष्टः सततं योगी यतात्मा दृढनिश्चयः ।<br>मय्यर्पितमनोबुद्धिर्यो मद्भक्तः स मे प्रियः ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">सन्तुष्टः = सन्तुष्ट; सततम् = निरन्तर; योगी = योगी; यतात्मा = संयत मन वाला; दृढनिश्चयः = दृढ़ निश्चय वाला; मयि = मुझमें; अर्पित = समर्पित; मनोबुद्धिः = मन और बुद्धि; यः = जो; मद्भक्तः = मेरा भक्त; सः = वह; मे = मुझे; प्रियः = प्रिय।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> भक्ति के प्रसंग में सन्तोष को एक निरन्तर गुण बताया गया है: मन संयमित (self-controlled), निश्चय दृढ़, और मन-बुद्धि ईश्वर में अर्पित। सन्तोष यहाँ क्षणिक सुख नहीं, स्थायी स्वभाव है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> जब मन किसी एक केन्द्र पर टिका रहता है, तो बाहरी प्राप्तियों के उतार-चढ़ाव से सन्तोष कम हिलता है।</p>
+<p class="head"><span class="tag">गीता 12.13</span>द्वेष-रहित, मैत्री और करुणा</p>
+<p class="sk">अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।<br>निर्ममो निरहङ्कारः समदुःखसुखः क्षमी ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अद्वेष्टा = द्वेष न करने वाला; सर्वभूतानाम् = सब प्राणियों से; मैत्रः = मित्रभाव वाला; करुणः = दयालु; निर्ममः = ममता से रहित; निरहङ्कारः = अहंकार से रहित; समदुःखसुखः = सुख-दुःख में सम; क्षमी = क्षमाशील।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> भक्ति (devotion) के मार्ग पर चलने वाले के लक्षण यहाँ बताए गए हैं: किसी से द्वेष न होना, सबके प्रति मैत्री और करुणा, ममता व अहंकार का ढीला पड़ना, सुख-दुःख में सम रहना और क्षमा। भीतर का द्वेष घटना भक्ति का फल भी है और साधन भी।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी की सफलता सुनकर मन में उठने वाली चुभन के बाद, उसके लिए चुपचाप शुभकामना कह देने से भीतर की जकड़न ढीली होती है।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 16.21</span>काम, क्रोध और लोभ: तीन द्वार</p>
-<p class="sk">त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः ।<br>कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">त्रिविधम् = तीन प्रकार का; नरकस्य = नरक का; इदम् द्वारम् = यह द्वार; नाशनम् = नाश करने वाला; आत्मनः = अपना (आत्मा का); कामः = कामना; क्रोधः = क्रोध; तथा = और; लोभः = लोभ; तस्मात् = इसलिए; एतत् त्रयम् = ये तीनों; त्यजेत् = छोड़ देना चाहिए।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> आसुरी प्रवृत्ति के प्रसंग में कहा गया है कि काम (desire), क्रोध (anger) और लोभ (greed) अपना ही नाश करने वाले तीन द्वार हैं। तीनों जुड़े हैं: चाह लोभ बनती है और बाधा क्रोध।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> लोभ के क्षण में अक्सर बेचैनी या कुछ छूट जाने का भय भी साथ चलता है; इन साथी भावों को पहचानने से लोभ पहचानना आसान हो जाता है।</p>
+<p class="head"><span class="tag">गीता 16.1</span>निर्भयता, पहला दैवी गुण</p>
+<p class="sk">अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः ।<br>दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अभयम् = निर्भयता; सत्त्वसंशुद्धिः = अन्तःकरण की शुद्धि; ज्ञानयोगव्यवस्थितिः = ज्ञान और योग में दृढ़ स्थिति; दानम् = दान; दमः = इन्द्रिय-संयम; यज्ञः = यज्ञ (कर्तव्य-कर्म); स्वाध्यायः = शास्त्र-अध्ययन; तपः = तप; आर्जवम् = सरलता।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> दैवी सम्पत्ति (divine qualities) की सूची में सबसे पहले अभय (fearlessness) आता है। निर्भयता का अर्थ खतरे का अभाव नहीं, बल्कि भीतर की शुद्धि और स्थिर समझ के कारण भय से संचालित न होना है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी कठिन बातचीत से पहले यह पूछने से कि 'सबसे बुरा सम्भव परिणाम क्या है और क्या मैं उसे सह सकता हूँ', भय का आकार प्रायः छोटा दिखता है।</p>
 </div>
 </div>
 </div>
@@ -532,88 +541,117 @@
 <div class="section-head"><span class="chip" style="background:var(--vd-bhag)">भागवतम्</span><h2>श्रीमद्भागवतम् / Shrimad Bhagavatam</h2></div>
 <div class="spine" style="border-color:var(--vd-bhag)">
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 1.2.10</span>कामना का उद्देश्य जीवन-निर्वाह</p>
-<p class="sk">कामस्य नेन्द्रियप्रीतिर्लाभो जीवेत यावता ।<br>जीवस्य तत्त्वजिज्ञासा नार्थो यश्चेह कर्मभिः ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">कामस्य = कामना का; न = नहीं; इन्द्रियप्रीतिः = इन्द्रियों की तृप्ति; लाभः = प्रयोजन; जीवेत यावता = जितने से जीवन चल जाए; जीवस्य = जीव का; तत्त्वजिज्ञासा = परम सत्य की जिज्ञासा; न अर्थः = धन आदि प्राप्ति नहीं; यः च इह कर्मभिः = जो यहाँ कर्मों से मिलता है।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> इच्छाओं का प्रयोजन इन्द्रिय-तृप्ति (sense gratification) नहीं, बल्कि उतना पाना है जितने से जीवन चल जाए। जीवन का वास्तविक प्रयोजन तत्त्व-जिज्ञासा (inquiry into the truth) है, कर्मों से मिलने वाला धन नहीं। लोभ इसी सीमा-रेखा के पार जाने का नाम है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> आय या खर्च का कोई भी बड़ा निर्णय करते समय 'जीवन चलाने के लिए कितना' और 'तुलना के लिए कितना' अलग-अलग गिनने से लोभ का हिस्सा स्पष्ट दिखने लगता है।</p>
-</div>
-<div class="card">
-<p class="head"><span class="tag">भागवतम् 1.2.6</span>वह धर्म जिससे आत्मा प्रसन्न हो</p>
+<p class="head"><span class="tag">भागवत 1.2.6</span>वह धर्म जिससे मन प्रसन्न हो</p>
 <p class="sk">स वै पुंसां परो धर्मो यतो भक्तिरधोक्षजे ।<br>अहैतुक्यप्रतिहता ययात्मा सुप्रसीदति ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">सः = वही; वै = निश्चय ही; पुंसाम् = मनुष्यों का; परः धर्मः = श्रेष्ठ धर्म; यतः = जिससे; भक्तिः = भक्ति; अधोक्षजे = भगवान् में; अहैतुकी = बिना कामना के हेतु; अप्रतिहता = बिना रुकावट; यया = जिससे; आत्मा = आत्मा/मन; सुप्रसीदति = भली-भाँति प्रसन्न होता है।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> मनुष्यों का सर्वोच्च धर्म वही है जिससे भगवान् में अहैतुकी (motiveless) और अप्रतिहत (uninterrupted) भक्ति हो, और जिससे आत्मा पूर्ण रूप से प्रसन्न हो। प्रसन्नता का स्रोत बाहर की प्राप्तियाँ नहीं, भीतर की भक्ति बताई गई है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> जिन कामों में कोई प्राप्ति की शर्त नहीं जुड़ी होती, उनके बाद मन की प्रसन्नता प्रायः अधिक देर टिकती है; इसे अपने अनुभव में जाँचा जा सकता है।</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">सः = वह; वै = निश्चय ही; पुंसाम् = मनुष्यों का; परः धर्मः = श्रेष्ठ धर्म; यतः = जिससे; भक्तिः अधोक्षजे = भगवान में भक्ति; अहैतुकी = निष्काम; अप्रतिहता = बिना रुकावट; यया = जिससे; आत्मा = मन/आत्मा; सुप्रसीदति = पूर्ण रूप से प्रसन्न होता है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> मनुष्य का सर्वोच्च धर्म वह है जिससे भगवान में निष्काम (motiveless) और अटूट भक्ति हो, क्योंकि उसी से आत्मा पूर्ण प्रसन्न होती है। यहाँ कसौटी बाहरी कर्मकाण्ड नहीं, भीतर की प्रसन्नता और भक्ति का निरन्तर बने रहना है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी भी अभ्यास को परखने की सरल कसौटी यह है कि वह भीतर की प्रसन्नता और निरन्तरता बढ़ा रहा है या केवल दिखावा।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 3.25.20</span>आसक्ति: बन्धन भी, मोक्ष का द्वार भी</p>
-<p class="sk">प्रसङ्गमजरं पाशमात्मनः कवयो विदुः ।<br>स एव साधुषु कृतो मोक्षद्वारमपावृतम् ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">प्रसङ्गम् = आसक्ति/संग; अजरम् = जो पुराना नहीं पड़ता, दृढ़; पाशम् = बन्धन; आत्मनः = जीव का; कवयः = ज्ञानीजन; विदुः = जानते हैं; सः एव = वही; साधुषु = साधुओं में; कृतः = किया गया; मोक्षद्वारम् = मोक्ष का द्वार; अपावृतम् = खुला हुआ।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> कपिल मुनि देवहूति से कहते हैं कि विषयों के प्रति आसक्ति जीव का सबसे दृढ़ बन्धन है, पर वही आसक्ति जब साधुओं के संग में लग जाती है तो मोक्ष का द्वार खोल देती है। आसक्ति मिटाई नहीं जाती, उसकी दिशा बदलती है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> जिस संगति में समय बिताने के बाद मन हल्का और सन्तुष्ट लगता है और जिसमें तुलना की चुभन बढ़ती है, इन दोनों का अन्तर देखकर संगति की गुणवत्ता परखी जा सकती है।</p>
+<p class="head"><span class="tag">भागवत 1.2.8</span>कथा में रुचि के बिना केवल परिश्रम</p>
+<p class="sk">धर्मः स्वनुष्ठितः पुंसां विष्वक्सेनकथासु यः ।<br>नोत्पादयेद्यदि रतिं श्रम एव हि केवलम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">धर्मः = धर्म; स्वनुष्ठितः = भलीभाँति किया गया; पुंसाम् = मनुष्यों का; विष्वक्सेन = भगवान; कथासु = कथाओं में; यः = जो; न उत्पादयेत् = उत्पन्न न करे; यदि = यदि; रतिम् = रुचि; श्रमः एव हि केवलम् = केवल परिश्रम ही है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> यदि भलीभाँति किया गया धर्म-पालन भी भगवत्कथा में रुचि (attachment to the Lord) नहीं जगाता, तो वह केवल परिश्रम रह जाता है। श्लोक यह नहीं कहता कि कर्म व्यर्थ है; वह कर्म के लक्ष्य की ओर संकेत करता है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> रोज़ के किसी नियम के बाद यह देखने से कि मन में रुचि और हल्कापन बढ़ा या नहीं, नियम यन्त्रवत् होने से बचता है।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 3.25.25</span>सत्संग से श्रद्धा, रति और भक्ति</p>
+<p class="head"><span class="tag">भागवत 1.2.11</span>एक ही तत्त्व के तीन नाम</p>
+<p class="sk">वदन्ति तत्तत्त्वविदस्तत्त्वं यज्ज्ञानमद्वयम् ।<br>ब्रह्मेति परमात्मेति भगवानिति शब्द्यते ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">वदन्ति = कहते हैं; तत् = उसे; तत्त्वविदः = तत्त्व को जानने वाले; तत्त्वम् = परम सत्य; यत् = जो; ज्ञानम् अद्वयम् = अद्वितीय ज्ञान; ब्रह्म इति, परमात्मा इति, भगवान् इति = ब्रह्म, परमात्मा और भगवान् इन तीन नामों से; शब्द्यते = कहा जाता है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> तत्त्वज्ञ कहते हैं कि परम सत्य एक अद्वितीय ज्ञान (non-dual reality) है, जिसे साधना की दृष्टि के अनुसार ब्रह्म, परमात्मा और भगवान् कहा जाता है। यह श्लोक विभिन्न दृष्टियों के बीच तालमेल दिखाता है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> अलग-अलग विचारों में एक ही मूल प्रश्न खोजने की आदत से बहस कम और समझ अधिक बढ़ती है।</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">भागवत 3.25.15</span>मन ही बन्धन और मुक्ति का कारण</p>
+<p class="sk">चेतः खल्वस्य बन्धाय मुक्तये चात्मनो मतम् ।<br>गुणेषु सक्तं बन्धाय रतं वा पुंसि मुक्तये ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">चेतः = चित्त; खलु = निश्चय ही; अस्य = इस जीव के; बन्धाय = बन्धन के लिए; मुक्तये = मुक्ति के लिए; आत्मनः मतम् = माना गया है; गुणेषु सक्तम् = गुणों (विषयों) में आसक्त; रतं पुंसि = परम पुरुष में अनुरक्त।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> कपिल मुनि देवहूति को बताते हैं कि चित्त (mind) ही जीव के बन्धन और मुक्ति का कारण है: विषयों में आसक्त होने पर बन्धन, और परम पुरुष में अनुरक्त होने पर मुक्ति। दिशा बदलने से वही मन बन्धन से मुक्ति का साधन बन जाता है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> यह देखने से कि दिन भर मन किस ओर सबसे अधिक खिंचता है, उसकी दिशा का अनुमान मिलता है।</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">भागवत 3.25.25</span>सत्संग से श्रद्धा, रुचि और भक्ति</p>
 <p class="sk">सतां प्रसङ्गान्मम वीर्यसंविदो भवन्ति हृत्कर्णरसायनाः कथाः ।<br>तज्जोषणादाश्वपवर्गवर्त्मनि श्रद्धा रतिर्भक्तिरनुक्रमिष्यति ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">सताम् = सन्तों के; प्रसङ्गात् = संग से; मम वीर्यसंविदः = मेरे पराक्रम का बोध कराने वाली; भवन्ति = होती हैं; हृत्कर्णरसायनाः = हृदय और कानों को रस देने वाली; कथाः = कथाएँ; तज्जोषणात् = उनके सेवन से; आशु = शीघ्र; अपवर्गवर्त्मनि = मोक्ष के मार्ग में; श्रद्धा = श्रद्धा; रतिः = रुचि; भक्तिः = भक्ति; अनुक्रमिष्यति = क्रम से उत्पन्न होगी।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> भगवान् कपिल कहते हैं कि सन्तों के संग में मेरी कथाएँ हृदय और कान, दोनों के लिए रसायन बन जाती हैं। उनके सेवन से मोक्ष-मार्ग में क्रमशः श्रद्धा (faith), रति (taste) और भक्ति (devotion) उत्पन्न होती है। सन्तोष का स्वाद भीतर से आता है, इसलिए बाहर के भोग का आकर्षण ढीला पड़ता है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> नियमित रूप से कुछ समय ऐसी कथा या पाठ में लगाने पर मन की रुचि धीरे-धीरे बदलती है; यह बदलाव एक-दो दिन में नहीं, महीनों में दिखता है।</p>
-</div>
-<div class="card">
-<p class="head"><span class="tag">भागवतम् 4.9.36</span>ध्रुव: काँच खोजते हुए रत्न मिल गया</p>
-<p class="sk">स्थानाभिलाषी तपसि स्थितोऽहं त्वां प्राप्तवान्देवमुनीन्द्रगुह्यम् ।<br>काचं विचिन्वन्नपि दिव्यरत्नं स्वामिन्कृतार्थोऽस्मि वरं न याचे ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">स्थानाभिलाषी = पद/स्थान की इच्छा वाला; तपसि स्थितः अहम् = मैं तप में स्थित था; त्वाम् = आपको; प्राप्तवान् = पा लिया; देवमुनीन्द्रगुह्यम् = देवताओं और मुनीन्द्रों के लिए भी गुप्त/दुर्लभ; काचम् = काँच; विचिन्वन् अपि = खोजते हुए भी; दिव्यरत्नम् = दिव्य रत्न; स्वामिन् = हे स्वामी; कृतार्थः अस्मि = मैं कृतार्थ हूँ; वरं न याचे = वर नहीं माँगता।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> बालक ध्रुव राज्य-पद की इच्छा से तप करने गए थे और भगवान् मिल गए। वे कहते हैं कि काँच खोजते हुए दिव्य रत्न मिल गया, अब वर नहीं चाहिए। लोभ से सन्तोष तक की यात्रा का यह सबसे स्पष्ट उदाहरण है: जब श्रेष्ठ मिल जाता है तो छोटी माँग अपने आप गिर जाती है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी लक्ष्य के पूरा होने पर 'अब और क्या' पूछने से पहले 'जो मिला वह उस माँग से बड़ा था या नहीं' देखने से मन अगली दौड़ में कम खिंचता है।</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">सताम् प्रसङ्गात् = साधुओं के संग से; मम वीर्यसंविदः = मेरे पराक्रम का बोध कराने वाली; भवन्ति = होती हैं; हृत्कर्णरसायनाः कथाः = हृदय और कानों को रसायन-सी कथाएँ; तज्जोषणात् = उनके सेवन से; आशु = शीघ्र; अपवर्गवर्त्मनि = मोक्षमार्ग में; श्रद्धा रतिः भक्तिः = श्रद्धा, रुचि और भक्ति; अनुक्रमिष्यति = क्रम से उत्पन्न होंगी।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> कपिल देवहूति से कहते हैं कि साधुओं के संग में भगवान की ऐसी कथाएँ सुनने को मिलती हैं जो हृदय और कान दोनों को रस देती हैं। उनके सेवन से मोक्षमार्ग में क्रम से श्रद्धा (faith), रति (taste) और भक्ति (devotion) बढ़ती हैं। संग का प्रभाव धीरे-धीरे, पर निश्चित रूप से होता है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> जिन लोगों की संगति से मन शान्त और ऊँचा उठता है, उनके साथ नियमित समय बिताना संगति का सबसे सीधा उपयोग है।</p>
 </div>
 </div>
 </div>
 <div class="section" id="v-mind">
-<div class="section-head"><span class="chip" style="background:var(--vd-mind)">मन / MIND</span><h2>मन का विश्लेषण / Mind</h2></div>
-<div class="spine" style="border-color:var(--vd-mind)">
+<div class="section-head"><span class="chip" style="background:var(--vd-mind)">मन / Mind</span><h2>मन / Mind: ईर्ष्या और साहस</h2></div>
 <div class="card">
-<p class="head"><span class="tag">नकारात्मक भाव</span>लोभ / Greed</p>
-<p class="ctx"><b>परिभाषा / Definition</b><br>लोभ (Greed) वह अतृप्त चाह है जिसमें आवश्यकता से अधिक पाने या जमा करने की पकड़ बनी रहती है, चाहे वह धन हो, पद हो या प्रशंसा। इसकी पहचान यह है कि 'पर्याप्त' का बिन्दु कभी आता ही नहीं।<br><i>In short: Greed is wanting more than enough, with no point where enough is felt.</i></p>
-<p class="ctx"><b>मूल कारण और मन की कार्य-प्रणाली / Root cause and mechanism</b><br>मन असुरक्षा (insecurity) और कमी (scarcity) के भाव से बचना चाहता है और उसका उपाय 'और अधिक' में ढूँढता है। हर प्राप्ति के बाद नया स्तर सामान्य बन जाता है (hedonic adaptation), इसलिए सन्तोष का क्षण छोटा और अगली चाह बड़ी होती जाती है।<br><i>In short: The mind buys safety with more, but each gain resets the baseline.</i></p>
-<p class="ctx"><b>ट्रिगर बिन्दु / Triggering points</b><br>दूसरों से तुलना (comparison), अनिश्चितता, अवसर छूट जाने का भय (FOMO), अचानक मिला लाभ या छूट, थकान, और भीड़ का एक ही दिशा में भागना। जब कोई चीज़ सीमित समय के लिए बताई जाए, तब यह और तेज़ होता है।<br><i>In short: Comparison, fear of missing out and sudden gains are the usual starting points.</i></p>
-<p class="ctx"><b>हानि / Harms</b><br>निर्णय: जोखिम की अनदेखी और अत्यधिक दाँव। स्वास्थ्य: तनाव और नींद की कमी। रिश्ते: समय और भरोसे की क़ीमत पर कमाई। धन: जो है उसे भी गँवाने का खतरा। शान्ति: प्राप्ति के बाद भी बेचैनी।<br><i>In short: Greed costs judgement, sleep, relationships and, often, the very money it chases.</i></p>
-<p class="ctx"><b>समाधान / Solution</b><br>जिन लोगों में लोभ घटता दिखता है, वे आमतौर पर 'पर्याप्त' की सीमा (लक्ष्य-राशि, अनुपात, सीमा-तिथि) पहले से लिखकर रखते हैं और उसी सीमा पर निर्णय लेते हैं। बड़े निर्णय से पहले चौबीस घंटे का अन्तर रखने पर यह साफ हो जाता है कि चाह आवश्यकता से आई है या तुलना से। अतिरिक्त प्राप्ति का एक तय हिस्सा दूसरों के लिए अलग रखने से 'और' की गति धीमी पड़ती है।<br><i>In short: A written definition of enough, a day's pause and a share set aside for others slow the pull.</i></p>
-<details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra"><p class="ctx"><b>कैसे दिखता है / How it shows up</b><br>विचार: 'बस थोड़ा और'। शरीर: बेचैनी, बार-बार भाव या खाता देखना। वाणी: अपनी प्राप्तियाँ गिनाना। व्यवहार: जमा करना, हर अवसर का पीछा करना। चेतावनी संकेत: लक्ष्य बार-बार आगे खिसकना।<br><i>In short: A target that keeps moving is the clearest early sign.</i></p>
-<p class="ctx"><b>पूर्वाग्रह / Biases and fallacies</b><br>Hedonic adaptation (प्राप्ति की आदत पड़ना), Social comparison (तुलना), Loss aversion (हानि से अधिक डर), Scarcity mindset (कमी की सोच), Sunk cost fallacy (लगाए हुए को बचाने की ज़िद), Herd behaviour (भीड़ का अनुसरण)।<br><i>In short: Several well-studied biases feed greed at once.</i></p>
-<p class="ctx"><b>लाभ / अनुकूल कार्य / Adaptive function</b><br>स्वस्थ रूप: महत्वाकांक्षा, बचत, सुरक्षा-निधि और भविष्य की तैयारी। विकृत रूप: जब सीमा रहित हो जाए और दूसरों की या अपनी भलाई की क़ीमत पर चले।<br><i>In short: The healthy form is ambition with a limit; the distorted form has none.</i></p>
-<p class="ctx"><b>उदाहरण / Worked example</b><br>एक व्यक्ति ने तय राशि निवेश की और कुछ सप्ताह में बीस प्रतिशत लाभ पाया। 'थोड़ा और' के विचार से उसने पूरा लाभ और कर्ज़ भी उसी में लगा दिया; गिरावट में पूँजी का बड़ा भाग चला गया। पहले से लिखी सीमा पर आधा लाभ निकाल लेने पर परिणाम अलग होता।<br><i>In short: A pre-written exit point would have kept the gain.</i></p>
-<p class="ctx"><b>मिलती-जुलती अवस्थाएँ / Look-alikes</b><br>महत्वाकांक्षा (Ambition) लक्ष्य पर रुकती है, लोभ का लक्ष्य खिसकता है। ईर्ष्या (Envy) दूसरे के पास जो है उसे चाहती है, लोभ अपने पास और अधिक चाहता है। मितव्ययिता (Frugality) विवेक से बचाती है, संग्रह-प्रवृत्ति भय से।<br><i>In short: Ambition stops at a goal; greed moves the goal.</i></p>
-<p class="ctx"><b>कब उचित / When it is legitimate</b><br>जब सचमुच की भावी ज़िम्मेदारी हो, जैसे बच्चों की शिक्षा या सेवानिवृत्ति की निधि। परीक्षण: 'यह राशि किस ठोस आवश्यकता को पूरा करेगी, और उसके बाद क्या?'<br><i>In short: A concrete future need passes the test; a vague 'more' does not.</i></p>
-<p class="ctx"><b>पुनरावृत्ति योजना / Relapse plan</b><br>पहचानना कि लोभ फिर सक्रिय हुआ; नुकसान या अतिरेक की मरम्मत करना; और 'पर्याप्त' की सीमा को फिर से लिखकर निर्णय उसी पर टिकाना।<br><i>In short: Notice, repair, rewrite the limit.</i></p>
-<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical lenses</b><br>Stoic: सेनेका (Letters 2.6): निर्धन वह नहीं जिसके पास कम है, बल्कि वह है जो अधिक चाहता है। Virtue ethics: अरस्तू की उदारता (liberality) का मध्यमार्ग, जहाँ लोभ लेने में अतिरेक है। Vedantic: ईशोपनिषद् 1 'मा गृधः कस्यस्विद्धनम्', किसी के धन की लालसा न हो।<br><i>In short: Three traditions place the remedy in wanting less, not in getting more.</i></p>
-<p class="ctx"><b>आम भूलें और मिथक / Common mistakes and myths</b><br>मिथक: लोभ केवल धन का होता है (यह पद, प्रशंसा और समय का भी होता है)। मिथक: अधिक मिलने पर चैन आएगा। भूल: सन्तोष का अर्थ महत्वाकांक्षा छोड़ना मान लेना।<br><i>In short: Greed is wider than money, and more rarely brings peace.</i></p>
-<p class="ctx"><b>दूसरों में पहचान / Seeing it in others</b><br>बातचीत में हर उपलब्धि के बाद अगला लक्ष्य; सीमा की चर्चा से बचना; तुलना की भाषा। पहचान का उद्देश्य निर्णय देना नहीं, अपने व्यवहार को स्पष्ट देखना है।<br><i>In short: Look for moving goals and avoidance of limits.</i></p>
-<p class="ctx"><b>दो कठिन प्रश्न / Two hard questions</b><br>1. मेरे लिए 'पर्याप्त' कितना है, अंकों में? 2. यदि अगले वर्ष कुछ भी अधिक न मिले, तो क्या जीवन चल जाएगा और क्या मैं ठीक रह पाऊँगा?<br><i>In short: If no number comes to mind, the limit does not exist yet.</i></p>
-<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week micro-practice</b><br>एक सप्ताह का क्रम इस प्रकार चल सकता है: दिन 1 'पर्याप्त' की संख्या लिखना; दिन 2 हर खरीद पर चौबीस घंटे रुकना; दिन 3 तुलना कराने वाले एक स्रोत (ऐप या समूह) से दूरी; दिन 4 अतिरिक्त प्राप्ति का एक हिस्सा अलग रखना; दिन 5 सप्ताह की तीन चीज़ें लिखना जो पहले से पर्याप्त हैं; दिन 6 एक निर्णय सीमा पर रोकना; दिन 7 समीक्षा।<br><i>In short: A small, written routine works better than a resolution.</i></p>
+<p class="head"><span class="tag">नकारात्मक भाव</span>ईर्ष्या / Envy</p>
+<p class="ctx"><b>परिभाषा / Definition</b><br>ईर्ष्या (Envy) वह पीड़ा है जो किसी और के पास वह चीज़ देखकर उठती है जो हमारे पास नहीं है, और उसके साथ अक्सर यह हल्की चाह जुड़ी होती है कि उसके पास भी वह न रहे।<br><i>In short: Envy is pain at another person’s advantage.</i></p>
+<p class="ctx"><b>मूल कारण और मन की कार्य-प्रणाली / Root Cause &amp; Mechanism</b><br>मन अपनी कीमत (self-worth) की रक्षा करना चाहता है। तुलना (comparison) से जब लगता है कि हम पीछे हैं, तो यह घाव ईर्ष्या बनकर उठता है। यह तब अधिक बढ़ती है जब तुलना अपने जैसे लोगों से हो, यानी उम्र, क्षेत्र या पृष्ठभूमि में नज़दीकी वालों से।<br><i>In short: Envy is the mind guarding its self-worth after an upward comparison.</i></p>
+<p class="ctx"><b>ट्रिगर बिन्दु / Triggering Points</b><br>किसी की उपलब्धि की खबर, सोशल मीडिया की चुनी हुई तस्वीरें, तारीफ़ का किसी और को मिलना, थकान, अनिश्चितता (uncertainty) और अचानक मिली खबर इसे जगाती हैं।<br><i>In short: Comparison, fatigue and uncertainty switch envy on.</i></p>
+<p class="ctx"><b>हानि / Harms</b><br>निर्णय जल्दबाज़ी या दिखावे से प्रभावित होते हैं; नींद और ऊर्जा घटती है; रिश्तों में दूरी या कटाक्ष आता है; धन दिखावे पर खर्च हो सकता है; और मन की शान्ति तुलना की लगातार गिनती में चली जाती है।<br><i>In short: Envy bends decisions, drains energy and strains relationships.</i></p>
+<p class="ctx"><b>समाधान / Solution</b><br>ईर्ष्या को नाम देकर पहचान लेने से उसकी पकड़ ढीली पड़ती है। जिस गुण या उपलब्धि की चाह जगी है उसे अपने अगले एक छोटे कदम में बदल देने से वही ऊर्जा काम में लगती है, और दूसरे की सफलता पर मन ही मन बधाई कह देने का अभ्यास तुलना की धार कम करता है।<br><i>In short: Naming envy, turning it into one small step and sincerely congratulating loosens its grip.</i></p>
+<details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra">
+<p class="ctx"><b>यह कैसे दिखती है / How it shows up</b><br>विचार: 'उसे ही क्यों'; शरीर: सीने में कसाव, बेचैनी; वाणी: व्यंग्य और कमियाँ गिनाना; व्यवहार: बार-बार किसी की प्रोफ़ाइल देखना। किसी की खबर पर मन में चुभन उठना शुरुआती संकेत है।<br><i>In short: Early signs are a sting at others’ news, sarcasm and repeated checking.</i></p>
+<p class="ctx"><b>पूर्वाग्रह और भ्रान्तियाँ / Biases and fallacies</b><br>सामाजिक तुलना (Social comparison), ध्यान का भ्रम (Focusing illusion: दूसरे की एक चीज़ पूरी ज़िन्दगी जैसी लगना) और शून्य-योग सोच (Zero-sum thinking: उसका लाभ मेरी हानि)।<br><i>In short: Comparison, focusing illusion and zero-sum thinking feed envy.</i></p>
+<p class="ctx"><b>लाभ / Benefits</b><br>शोध (van de Ven, Zeelenberg &amp; Pieters, 2009) में सौम्य ईर्ष्या (benign envy) प्रेरणा और सुधार की ओर ले जाती है, जबकि द्वेषपूर्ण ईर्ष्या (malicious envy) दूसरे को गिराने की ओर। भाव एक है, दिशा अलग।<br><i>In short: Benign envy can motivate; malicious envy tears down.</i></p>
+<p class="ctx"><b>उदाहरण / Worked example</b><br>दो मित्रों में से एक को पदोन्नति (promotion) मिली। पहले मन में कसक और 'उसकी तो किस्मत है' जैसी बात उठी। फिर नाम देकर देखा कि चाह असल में मान्यता (recognition) की है; उसने मित्र से बधाई के साथ सीखने की बात की और अपना एक लक्ष्य लिखा। कसक घटी, रिश्ता बचा।<br><i>In short: Naming the real wish converted envy into a goal and kept the friendship.</i></p>
+<p class="ctx"><b>मिलते-जुलते भाव / Look-alikes</b><br>जलन (Jealousy) में किसी तीसरे के कारण कुछ खोने का भय होता है; प्रशंसा (Admiration) में दूसरे की सफलता से प्रसन्नता होती है; आक्रोश (Resentment) में अन्याय का भाव होता है। ईर्ष्या में 'वह मेरे पास भी हो' की पीड़ा है।<br><i>In short: Envy is wanting what another has; jealousy is fear of losing; admiration is pleasure.</i></p>
+<p class="ctx"><b>कब उचित है / When it is legitimate</b><br>जब वास्तविक अनुचित लाभ (unfair advantage) दिखे, तब भीतर की चुभन अक्सर न्याय-बोध होती है। परीक्षण: क्या किसी नियम या प्रक्रिया का उल्लंघन हुआ? यदि नहीं, तो वह ईर्ष्या ही है।<br><i>In short: If a rule was broken it is a sense of justice; if not, it is envy.</i></p>
+<p class="ctx"><b>पुनरावृत्ति योजना / Relapse plan</b><br>स्वीकार: 'फिर ईर्ष्या आई'; सुधार: जिसके प्रति कटाक्ष हुआ, उसके लिए एक सच्चा अच्छा शब्द; समायोजन: उस स्रोत (जैसे बार-बार देखी जाने वाली फ़ीड) से दूरी।<br><i>In short: Acknowledge, repair with one honest kind word, adjust the trigger.</i></p>
+<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical lenses</b><br>Stoic: एपिक्टेटस के अनुसार जो हमारे नियन्त्रण में नहीं (दूसरे का भाग्य), उस पर पीड़ा व्यर्थ है। Virtue Ethics: अरस्तू ने ईर्ष्या को दोष और अनुकरण-भाव (emulation) को सद्गुण की ओर प्रेरक माना। Vedantic: गीता 4.22 में साधक 'विमत्सर' (ईर्ष्या-रहित) बताया गया है और 12.13 में 'अद्वेष्टा'।<br><i>In short: Stoics: do not suffer over what is not yours to control. Aristotle: emulation is better than envy. Gita 4.22 names the seeker as free from envy.</i></p>
+<p class="ctx"><b>सामान्य गलतियाँ और मिथक / Common mistakes and myths</b><br>मिथक: ईर्ष्या हमेशा बुरी है; मिथक: सफल लोग ईर्ष्या नहीं करते; मिथक: दबा लेने से वह चली जाती है। दबाई हुई ईर्ष्या अक्सर कटाक्ष या दूरी बनकर निकलती है।<br><i>In short: Suppressed envy tends to leak out as sarcasm or distance.</i></p>
+<p class="ctx"><b>दूसरों में पहचान / Seeing it in others</b><br>अचानक कटाक्ष, उपलब्धि की चर्चा से बचना, या बात बदल देना। ऐसे में बिना निर्णय सुनना और अपनी सफलता को जताने से बचना उपयोगी रहता है।<br><i>In short: Sudden sarcasm or topic-changing can signal envy; listen without judging.</i></p>
+<p class="ctx"><b>दो कठिन प्रश्न / Two hard questions</b><br>1. मुझे असल में उसकी कौन-सी चीज़ चाहिए, और क्या वह सचमुच मेरे मूल्यों से मेल खाती है? 2. यदि यही वस्तु मिल जाए, तो छह महीने बाद मेरा मन किसकी ओर देखेगा?<br><i>In short: Ask what exactly is wanted, and whether getting it would end the comparing.</i></p>
+<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week micro-practice</b><br>दिन 1: ईर्ष्या के तीन क्षण लिखना; दिन 2: प्रत्येक के पीछे की असली चाह खोजना; दिन 3: एक छोटा कदम तय करना; दिन 4: किसी को सच्ची बधाई देना; दिन 5: एक ट्रिगर-स्रोत सीमित करना; दिन 6: अपनी तीन उपलब्धियाँ लिखना; दिन 7: पूरे सप्ताह का अवलोकन।<br><i>In short: A week of naming, understanding and acting on envy builds the habit.</i></p>
 </div></details>
-<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><p class="ctx"><b>Full English version.</b> Definition: greed is an insatiable wish for more than is needed, in money, status or praise, marked by the absence of any point called enough. Mechanism: the mind tries to escape insecurity and a sense of scarcity by acquiring, and hedonic adaptation resets the baseline after every gain. Triggers: comparison, uncertainty, fear of missing out, sudden gains or discounts, fatigue and herd movement. Harms: reckless decisions, stress and poor sleep, strained relationships, loss of existing wealth and no lasting peace. Solution: a written limit for enough, a one-day pause before large decisions and a fixed share of any extra gain set aside for others. How it shows up: thoughts of just a little more, restlessness, counting achievements, hoarding, and goals that keep moving. Biases: hedonic adaptation, social comparison, loss aversion, scarcity mindset, sunk cost, herd behaviour. Adaptive function: ambition, saving and preparation, which turn distorted when limits vanish. Example: an investor who booked no profit at a pre-set level and added debt lost most of the capital in a fall. Look-alikes: ambition stops at a goal, envy wants what others hold, frugality is reasoned and hoarding is fear-driven. When legitimate: for a concrete future obligation. Relapse plan: notice, repair, rewrite the limit. Lenses: Seneca (Letters 2.6), Aristotle on liberality, Isha Upanishad 1. Myths: greed is not only about money and more does not guarantee calm. Seeing it in others: moving goals and avoided limits. Hard questions: what is enough in numbers, and could life be fine with no further gain next year. Micro-practice: write the number, pause purchases, reduce one comparison source, set aside a share, list what is already enough, stop one decision at its limit, review.</p>
+<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra">
+<p class="ctx"><b>Definition.</b> Envy is the pain of seeing another person hold what we lack, often joined to a faint wish that they did not have it. In short: pain at another’s advantage.</p>
+<p class="ctx"><b>Root cause and mechanism.</b> The mind guards its self-worth; an upward comparison reads as being behind, and the hurt rises as envy, especially against people close to us. In short: self-worth under threat.</p>
+<p class="ctx"><b>Triggers.</b> News of others’ success, curated social media, praise going to someone else, fatigue, uncertainty and sudden news. In short: comparison plus low reserves.</p>
+<p class="ctx"><b>Harms.</b> Rushed or showy decisions, poor sleep, distance in relationships, status spending and lost inner peace. In short: it costs judgement and calm.</p>
+<p class="ctx"><b>Solution.</b> Naming the feeling loosens it; converting the wish into one small step uses the energy; sincerely congratulating the other person blunts comparison. In short: name it, act, congratulate.</p>
+<p class="ctx"><b>How it shows up.</b> Thoughts of “why him”, tightness in the chest, sarcasm, repeated checking of someone’s profile; a sting at others’ news is the early warning. In short: watch the sting.</p>
+<p class="ctx"><b>Biases.</b> Social comparison, focusing illusion and zero-sum thinking. In short: three distortions feed envy.</p>
+<p class="ctx"><b>Benefits.</b> Benign envy can motivate self-improvement, while malicious envy aims to pull others down (van de Ven, Zeelenberg and Pieters, 2009). In short: same feeling, different direction.</p>
+<p class="ctx"><b>Worked example.</b> A friend’s promotion first brings a sting; naming the real wish (recognition) leads to a warm congratulation, a learning conversation and one written goal. In short: envy turned into a goal.</p>
+<p class="ctx"><b>Look-alikes.</b> Jealousy fears losing something to a third party; admiration feels pleasure in another’s success; resentment concerns perceived injustice. In short: envy wants what another has.</p>
+<p class="ctx"><b>When legitimate.</b> When an unfair advantage exists the sting may be a sense of justice; the test is whether a rule or process was broken. In short: test for a broken rule.</p>
+<p class="ctx"><b>Relapse plan.</b> Acknowledge it, repair with one honest kind word, and adjust the trigger source. In short: acknowledge, repair, adjust.</p>
+<p class="ctx"><b>Philosophical lenses.</b> Stoics: do not grieve over what is outside your control. Aristotle: emulation is a better response than envy. Vedanta: Gita 4.22 describes the seeker as free from envy. In short: three traditions point the same way.</p>
+<p class="ctx"><b>Myths.</b> Envy is not always bad, successful people do feel it, and suppressing it does not remove it. In short: suppression leaks.</p>
+<p class="ctx"><b>Seeing it in others.</b> Sudden sarcasm or topic-changing may signal envy; listening without judging helps. In short: listen, do not compete.</p>
+<p class="ctx"><b>Two hard questions.</b> What exactly do I want from this person’s life, and would getting it end the comparing? In short: find the real wish.</p>
+<p class="ctx"><b>One-week micro-practice.</b> Write three envy moments, find the real wish, set one step, congratulate someone, limit a trigger source, list three achievements, review. In short: a week builds the habit.</p>
 </div></details>
 </div>
 <div class="card">
-<p class="head"><span class="tag">सकारात्मक भाव</span>सन्तोष / Contentment</p>
-<p class="ctx"><b>परिभाषा / Definition</b><br>सन्तोष (Contentment) जो है उसमें पर्याप्तता का बोध है, और यह प्रयास छोड़े बिना आता है। इसमें मन आगे के लक्ष्य रखता है पर वर्तमान की कमी के भाव से नहीं चलता।<br><i>In short: Contentment is feeling that what one has is enough, without giving up effort.</i></p>
-<p class="ctx"><b>स्रोत / Source</b><br>सन्तोष तुलना से ढीली पकड़, कृतज्ञता (gratitude), 'पर्याप्त' की स्पष्ट सीमा और भीतर की स्थिरता से आता है। पतंजलि योगसूत्र 2.42 में कहा गया है: 'सन्तोषादनुत्तमः सुखलाभः', सन्तोष से सर्वोत्तम सुख की प्राप्ति होती है।<br><i>In short: It comes from loosened comparison, gratitude and a defined sense of enough.</i></p>
-<p class="ctx"><b>लाभ और प्रमाण / Benefits and evidence</b><br>Brickman और Campbell (1971) ने hedonic treadmill की अवधारणा रखी: जीवन-स्थिति सुधरने पर भी सुख का स्तर प्रायः पुराने स्तर पर लौट आता है, इसलिए प्राप्ति से स्थायी सुख की आशा सीमित है। Kasser और Ryan (1993) के अध्ययनों में धन और प्रतिष्ठा-केन्द्रित लक्ष्यों वाले लोगों में कल्याण (well-being) का स्तर कम पाया गया। ये सहसम्बन्ध हैं, कारण-सिद्ध प्रमाण नहीं।<br><i>In short: Research suggests gains fade and money-centred goals correlate with lower well-being.</i></p>
-<p class="ctx"><b>कैसे विकसित हो / How to cultivate</b><br>तुलना के स्रोत घटाना, 'पर्याप्त' की एक लिखित परिभाषा रखना, दिन के अन्त में तीन चीज़ें लिखना जो पहले से जीवन में हैं, और किसी इच्छा को पूरा करने से पहले उसके बाद के सुख की अवधि का अनुमान लगाना।<br><i>In short: Less comparison, a written enough, and a daily record of what already exists.</i></p>
-<p class="ctx"><b>कैसे बनाए रखें और आनन्द लें / How to sustain and savour</b><br>किसी उपलब्धि या सुविधा के बाद कुछ मिनट रुककर उसका अनुभव करना (savouring, Bryant और Veroff 2007) उसके सुख को लम्बा करता है। नई चीज़ को कुछ समय तक नई बनाए रखने का तरीका है उसे धीमे और सोच-समझकर बरतना।<br><i>In short: Pausing to savour a gain makes its pleasure last longer.</i></p>
-<details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra"><p class="ctx"><b>अति या दिखावा / Overdoing and performative risk</b><br>सन्तोष का नाम लेकर आलस्य, टालमटोल या ज़रूरी सुधार से बचना सन्तोष नहीं है। 'मैं तो सन्तुष्ट हूँ' का सार्वजनिक प्रदर्शन भी दिखावा बन सकता है। परीक्षण: क्या मैं उचित माँग और प्रयास भी रोक रहा हूँ?<br><i>In short: Contentment that avoids effort or turns into display has stopped being contentment.</i></p>
-<p class="ctx"><b>दूसरों तक कैसे पहुँचे / How to spread it</b><br>दूसरों की उपलब्धि पर तुलना किए बिना खुश होना, अपनी स्थिति की तुलना थोपने से बचना, और जो है उसे साझा करना। इन व्यवहारों से आसपास का वातावरण भी तुलना से हल्का होता है।<br><i>In short: Sharing and non-comparison make the surrounding climate lighter.</i></p>
-<p class="ctx"><b>उदाहरण / Worked example</b><br>एक परिवार नए वाहन की योजना बना रहा था क्योंकि पड़ोस में सबने बदल लिया था। जब उन्होंने 'वर्तमान वाहन से कौन-सी ज़रूरत पूरी नहीं हो रही' लिखा, तो सूची खाली निकली। उन्होंने खरीद टाल दी, रखरखाव ठीक कराया, और बची राशि बच्चों की शिक्षा-निधि में गई।<br><i>In short: Naming the unmet need can show that there is none.</i></p>
-<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical lenses</b><br>Stoic: एपिक्टेटस और सेनेका की शिक्षा कि सुख इच्छाओं को घटाने से मिलता है, उन्हें पूरा करते जाने से नहीं। Virtue ethics: अरस्तू के यहाँ संयम (moderation) और eudaimonia का सम्बन्ध। Vedantic: गीता 4.22 में यदृच्छालाभ-सन्तोष और योगसूत्र 2.42।<br><i>In short: Stoic, Aristotelian and Vedantic lenses all tie happiness to wanting less.</i></p>
-<p class="ctx"><b>मिथक / Common myths</b><br>मिथक: सन्तोष का अर्थ महत्वाकांक्षा छोड़ना है। मिथक: सन्तोष भाग्यवाद है। मिथक: सन्तुष्ट व्यक्ति हमेशा मुस्कुराता है। वास्तव में सन्तोष कर्म के साथ चलता है और भावनाओं की पूरी श्रेणी को स्वीकार करता है।<br><i>In short: Contentment travels with effort and with the full range of feelings.</i></p>
-<p class="ctx"><b>दो कठिन प्रश्न / Two hard questions</b><br>1. जिस चीज़ की कमी आज सबसे अधिक खलती है, वह किस तुलना से आई है? 2. यदि वह मिल जाए, तो छह महीने बाद मेरा सुख कितना बदला होगा?<br><i>In short: Tracing a want back to its comparison often shrinks it.</i></p>
-<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week micro-practice</b><br>एक सप्ताह का क्रम इस प्रकार चल सकता है: दिन 1 तीन चीज़ें लिखना जो पहले से हैं; दिन 2 एक तुलना-स्रोत की सूचना बन्द; दिन 3 किसी सुविधा का पाँच मिनट सोचकर उपयोग; दिन 4 किसी की उपलब्धि पर सच्चे मन से प्रसन्नता प्रकट करना; दिन 5 'पर्याप्त' की परिभाषा पढ़ना; दिन 6 एक अनावश्यक खरीद टालना; दिन 7 सप्ताह की समीक्षा।<br><i>In short: A week of small, specific steps is enough to see a shift.</i></p>
+<p class="head"><span class="tag">सकारात्मक भाव</span>साहस / Courage</p>
+<p class="ctx"><b>परिभाषा / Definition</b><br>साहस (Courage) भय या असुविधा की उपस्थिति में भी, किसी मूल्य के लिए, सोच-समझकर कदम उठाने की क्षमता है। यह भय का अभाव नहीं, भय के साथ चलने की सामर्थ्य है।<br><i>In short: Courage is acting for a value while afraid.</i></p>
+<p class="ctx"><b>स्रोत / Source</b><br>साहस का स्रोत स्पष्ट मूल्य (values), छोटे-छोटे सफल अनुभव, भरोसेमन्द सहयोग और भय को पहचान पाने की क्षमता है। जब 'क्यों' स्पष्ट होता है, तो 'कैसे' कठिनाई सहने योग्य लगता है।<br><i>In short: Courage grows from clear values, small wins and support.</i></p>
+<p class="ctx"><b>लाभ और प्रमाण / Benefits and evidence</b><br>अल्बर्ट बैंडुरा (Albert Bandura, 1977) के आत्म-प्रभावकारिता (self-efficacy) सिद्धान्त में सबसे सशक्त स्रोत स्वयं के सफल अनुभव (mastery experiences) हैं, जो आगे के कठिन कार्यों में टिके रहने की क्षमता बढ़ाते हैं।<br><i>In short: Bandura’s work shows small mastery experiences build confidence to face harder tasks.</i></p>
+<p class="ctx"><b>कैसे विकसित हो / How to cultivate</b><br>भय को छोटे चरणों में बाँटकर क्रमशः सामना करना, हर बार एक मूल्य से जोड़ना, तैयारी करना और प्रयास के बाद उसे स्वीकारना। यह धीरे-धीरे 'आराम-क्षेत्र' (comfort zone) की सीमा बढ़ाता है।<br><i>In short: Face fear in small graded steps tied to a value.</i></p>
+<p class="ctx"><b>कैसे बनाए रखें और आनन्द लें / How to sustain and savour</b><br>हर साहसिक कदम के बाद कुछ क्षण रुककर उसे स्वीकारना (savouring), और प्रक्रिया को परिणाम से अलग देखना। इससे अगला कदम सहज होता है।<br><i>In short: Savour each brave step and judge the process, not only the outcome.</i></p>
+<details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra">
+<p class="ctx"><b>अति या दिखावा / Overdoing and performative risk</b><br>साहस का रूप बिगड़ने पर दुस्साहस (recklessness) बन जाता है, जिसमें जोखिम का आकलन नहीं होता; या दिखावटी साहस, जो दूसरों के सामने प्रमाण देने के लिए होता है। अरस्तू के अनुसार साहस भीरुता और दुस्साहस के बीच का मार्ग है।<br><i>In short: Courage sits between cowardice and recklessness.</i></p>
+<p class="ctx"><b>दूसरों तक कैसे पहुँचे / How to spread it</b><br>किसी के प्रयास को परिणाम से पहले सराहना, अपने भय को खुलकर बताना, और सुरक्षित वातावरण बनाना। इससे दूसरों में भी हिम्मत जागती है।<br><i>In short: Honest vulnerability and praise for effort spread courage.</i></p>
+<p class="ctx"><b>उदाहरण / Worked example</b><br>एक व्यक्ति मंच पर बोलने से डरता था। पहले उसने टालने की आदत बनाई। फिर पाँच लोगों के सामने दो मिनट बोला, उसके बाद दस लोगों के सामने। हर बार कुछ घबराहट रही, पर कदम पूरा हुआ और अगला कदम सरल लगा।<br><i>In short: Graded exposure turned avoidance into a skill.</i></p>
+<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical lenses</b><br>Stoic: सेनेका के अनुसार साहस कठिनाई से मिलने पर बढ़ता है। Virtue Ethics: अरस्तू के अनुसार यह साहस का मध्यम मार्ग है। Vedantic: गीता 16.1 में 'अभयम्' पहला दैवी गुण है, और भय का मूल देह-आसक्ति की पकड़ मानी जाती है।<br><i>In short: Seneca: courage grows through difficulty. Aristotle: the mean between extremes. Gita 16.1 lists fearlessness first.</i></p>
+<p class="ctx"><b>मिथक / Common myths</b><br>मिथक: साहसी व्यक्ति को डर नहीं लगता; मिथक: साहस जन्मजात है; मिथक: साहस का अर्थ हर जोखिम उठाना है। वास्तव में साहस सीखा जा सकता है और विवेक के साथ चलता है।<br><i>In short: Courage is learnable and works with judgement.</i></p>
+<p class="ctx"><b>दो कठिन प्रश्न / Two hard questions</b><br>1. वह कौन-सा कदम है जिसे मैं भय के कारण टाल रहा हूँ, जबकि मेरे मूल्य उसे माँगते हैं? 2. यदि भय कम होने का इन्तज़ार न करूँ, तो आज सबसे छोटा कदम क्या होगा?<br><i>In short: Which step am I avoiding, and what is the smallest one today?</i></p>
+<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week micro-practice</b><br>दिन 1: एक टाली हुई बात लिखना; दिन 2: उसे पाँच छोटे चरणों में बाँटना; दिन 3 से 5: रोज़ एक चरण; दिन 6: अनुभव का लेखा; दिन 7: अगला लक्ष्य तय करना।<br><i>In short: A week of graded steps builds courage.</i></p>
 </div></details>
-<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><p class="ctx"><b>Full English version.</b> Definition: contentment is the sense that what one has is enough, reached without abandoning effort. Source: loosened comparison, gratitude, a defined limit for enough and inner steadiness; Yoga Sutra 2.42 says santosha brings the highest happiness. Benefits and evidence: Brickman and Campbell (1971) described the hedonic treadmill, where well-being returns to baseline after improvements; Kasser and Ryan (1993) found lower well-being among people with money and image-centred goals; these are correlations, not proof of cause. How to cultivate: reduce comparison sources, keep a written definition of enough, note three existing things daily. How to sustain and savour: pausing to savour gains (Bryant and Veroff, 2007) lengthens their pleasure. Overdoing: contentment must not become inertia or public display. Spreading it: rejoice in others' achievements without comparing and share what one has. Example: a family dropped a car purchase after writing down the unmet need and found none. Lenses: Stoics, Aristotle on moderation, Gita 4.22 and Yoga Sutra 2.42. Myths: it is not giving up ambition, fatalism or constant smiling. Hard questions: where does my sharpest want come from, and how would I feel six months after getting it. Micro-practice: list three things, mute a comparison source, use one comfort deliberately, celebrate someone else, reread the definition of enough, defer one purchase, review.</p>
+<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra">
+<p class="ctx"><b>Definition.</b> Courage is the ability to act on a value while afraid or uncomfortable; it is not the absence of fear. In short: acting despite fear.</p>
+<p class="ctx"><b>Source.</b> Clear values, small wins, trusted support and the ability to name fear. In short: values and small wins.</p>
+<p class="ctx"><b>Benefits and evidence.</b> Bandura (1977) identified mastery experiences as the strongest source of self-efficacy, which helps people persist at harder tasks. In short: small wins build confidence.</p>
+<p class="ctx"><b>How to cultivate.</b> Break the fear into small steps, tie each to a value, prepare, and acknowledge the effort afterwards. In short: graded steps.</p>
+<p class="ctx"><b>How to sustain and savour.</b> Pause after each brave step to savour it, and judge the process rather than only the outcome. In short: savour the step.</p>
+<p class="ctx"><b>Overdoing and performative risk.</b> Courage can slide into recklessness or into performance for an audience; Aristotle places it between cowardice and rashness. In short: courage needs judgement.</p>
+<p class="ctx"><b>How to spread it.</b> Praise effort before outcomes, speak honestly about fear and create safe settings. In short: vulnerability is contagious.</p>
+<p class="ctx"><b>Worked example.</b> A person afraid of speaking moved from two minutes before five people to ten people, each step completing despite nerves. In short: small exposures work.</p>
+<p class="ctx"><b>Philosophical lenses.</b> Seneca: courage grows through difficulty. Aristotle: the mean between cowardice and rashness. Vedanta: Gita 16.1 lists fearlessness first among divine qualities. In short: three lenses agree.</p>
+<p class="ctx"><b>Myths.</b> Brave people do feel fear, courage can be learned, and it is not taking every risk. In short: courage is skill plus judgement.</p>
+<p class="ctx"><b>Two hard questions.</b> Which step am I avoiding that my values ask for, and what is the smallest step today? In short: name the avoided step.</p>
+<p class="ctx"><b>One-week micro-practice.</b> List a postponed task, split it into five steps, do one step a day, review, set the next goal. In short: a week of steps.</p>
 </div></details>
 </div>
-<p class="theme-note" style="margin-top:12px;">आज का सूत्र: लोभ की दौड़ में मन पाने की संख्या गिनता है, सन्तोष में मन पाए हुए का स्वाद लेता है; गीता 4.22 (यदृच्छालाभसन्तुष्टः) दोनों के बीच का सेतु दिखाती है। <br>Today in one line: greed counts what is still missing, contentment tastes what has arrived, and Gita 4.22 describes working fully while staying even in gain and loss.</p>
-</div>
+<p class="theme-note" style="margin-top:12px;">आज का सूत्र: ईर्ष्या में नज़र दूसरे की थाली पर रहती है, साहस में अपने अगले कर्म पर; गीता 2.47 दोनों को जोड़ती है, क्योंकि कर्म पर अधिकार और फल से अनासक्ति ही तुलना को ढीला करती है और हिम्मत देती है।<br><i>Envy looks at another’s plate, courage looks at one’s own next action; Gita 2.47 links the two by placing the right on action, not on results.</i></p>
 </div>
 </div>
 </div>
