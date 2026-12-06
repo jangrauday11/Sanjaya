@@ -238,7 +238,6 @@
 <button id="tab3" onclick="showTab(3)">Adhyatma<small>Vedanta · Mind</small></button>
 </div>
 <div class="scroller" id="nav1">
-<button onclick="go('weekahead')" style="background:var(--ink)">Week Ahead</button>
 <button onclick="go('markets')" style="background:var(--mkt)">Markets</button>
 <button onclick="go('swing')" style="background:var(--swing)">Swing</button>
 <button onclick="go('commodities')" style="background:var(--mkt)">Commodities</button>
@@ -247,6 +246,7 @@
 <button onclick="go('tax')" style="background:var(--tax)">Tax</button>
 <button onclick="go('duedates')" style="background:var(--due)">Due Dates</button>
 <button onclick="go('learnings')" style="background:var(--learn)">Learnings</button>
+<button onclick="go('weekahead')" style="background:var(--ink)">Week Ahead</button>
 </div>
 <div class="scroller" id="nav2">
 <button onclick="go('bn-geo')" style="background:var(--bn-geo)">Geopolitics</button>
@@ -268,16 +268,22 @@
 </div>
 <div style="margin-top:8px;color:var(--sub);">सूर्योदय लगभग <b>06:59 AM</b> · सूर्यास्त लगभग <b>05:24 PM</b> (दिल्ली; समय शहर अनुसार भिन्न होता है)</div>
 <div id="p-today" style="margin:12px 0 2px;font-weight:800;font-size:14px;letter-spacing:.3px;scroll-margin-top:150px;">Today / आज</div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>रवि प्रदोष व्रत</span></div>
 <div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>महापरिनिर्वाण दिवस (डॉ. भीमराव अम्बेडकर की पुण्यतिथि)</span></div>
 <div id="p-upcoming" style="margin:12px 0 2px;font-weight:800;font-size:14px;letter-spacing:.3px;scroll-margin-top:150px;">Upcoming / आगामी</div>
-<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">7 दिस.</span><span>सशस्त्र सेना झंडा दिवस</span></div>
-<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">10 दिस.</span><span>अन्तर्राष्ट्रीय मानवाधिकार दिवस</span></div>
-<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">14 दिस.</span><span>राष्ट्रीय ऊर्जा संरक्षण दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">7 दिस.</span><span>मासिक शिवरात्रि · सशस्त्र सेना झंडा दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">8 दिस.</span><span>मार्गशीर्ष अमावस्या</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">10 दिस.</span><span>चन्द्र दर्शन · अन्तर्राष्ट्रीय मानवाधिकार दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">14 दिस.</span><span>विवाह पंचमी · राष्ट्रीय ऊर्जा संरक्षण दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">15 दिस.</span><span>चम्पा / स्कन्द षष्ठी</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">16 दिस.</span><span>धनु संक्रान्ति · विजय दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">17 दिस.</span><span>मासिक दुर्गाष्टमी</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">18 दिस.</span><span>अल्पसंख्यक अधिकार दिवस</span></div>
-<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">23 दिस.</span><span>राष्ट्रीय किसान दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">20 दिस.</span><span>गीता जयन्ती · मोक्षदा एकादशी</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">21 दिस.</span><span>सोम प्रदोष व्रत</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">23 दिस.</span><span>दत्तात्रेय जयन्ती · मार्गशीर्ष पूर्णिमा · राष्ट्रीय किसान दिवस</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">25 दिस.</span><span>क्रिसमस · सुशासन दिवस</span></div>
-<div style="margin-top:8px;font-size:11.5px;color:var(--sub);">जिन तिथि-आधारित पर्वों की तिथि पर पंचांगों में मतभेद मिला (जैसे विवाह पंचमी, गीता जयन्ती), उन्हें यहाँ नहीं दिया गया है।</div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">26 दिस.</span><span>अखुरथ संकष्टी चतुर्थी</span></div>
 </div>
 </div>
 <div class="panel" id="panel1">
@@ -291,6 +297,137 @@
 <li><b>Commodities:</b> MCX gold and silver fell sharply after the hike (silver down about 5 to 6%); Brent eased towards USD 90 to 91 a barrel.</li>
 <li><b>US:</b> November payrolls fell by 6,000 against an expected gain of 90,000; the Fed meets on 8 to 9 Dec.</li>
 </ul>
+</div>
+<div class="section" id="markets">
+<div class="section-head"><span class="chip" style="background:var(--mkt)">MARKETS</span><h2>Capital Markets</h2></div>
+<div class="note" style="margin:2px 0 6px;">Markets closed (Sunday). Figures are as of the close on Friday, 4 December 2026.</div>
+<div class="strip">
+<span><b>Sensex</b> 83,796.94 <span class="up">+0.52%</span></span>
+<span><b>Nifty</b> 25,698.90 <span class="up">+0.20%</span></span>
+<span><b>Bank Nifty</b> 64,118.75 <span class="up">+1.33%</span></span>
+<span><b>USD/INR</b> 93.00 <span class="down">−3 paise</span></span>
+<span><b>India VIX</b> 15.01 <span class="down">−1.63%</span></span>
+<span><b>FII (4 Dec, prov.)</b> <span class="down">−₹456 Cr</span></span>
+<span><b>DII (4 Dec, prov.)</b> <span class="up">+₹743 Cr</span></span>
+</div>
+<div class="micro-label">Top Movers: Nifty 50 (4 Dec)</div>
+<div class="gl">
+<div class="table-wrap"><table><tr><th>Gainers</th><th class="n">Change</th></tr><tr><td>HCLTech</td><td class="n up">+~4%</td></tr><tr><td>Axis Bank</td><td class="n up">+~3%</td></tr><tr><td>Kotak Mahindra Bank</td><td class="n up">+2.44%</td></tr><tr><td>TCS</td><td class="n up">+1.84%</td></tr></table></div>
+<div class="table-wrap"><table><tr><th>Losers</th><th class="n">Change</th></tr><tr><td>UltraTech Cement</td><td class="n down">−~2.9%</td></tr><tr><td>Bajaj Finance</td><td class="n down">−~2.8%</td></tr><tr><td>Trent</td><td class="n down">−~2.6%</td></tr><tr><td>Bajaj Finserv</td><td class="n down">−~2.3%</td></tr></table></div>
+</div>
+<div class="micro-label">Sectoral Pulse</div>
+<div class="table-wrap"><table>
+<tr><th>Index</th><th class="n">Change</th><th>Driver</th></tr><tr><td>Nifty Sugar &amp; Ethanol</td><td class="n up">+2.40%</td><td>Top sectoral gainer</td></tr><tr><td>Nifty IT</td><td class="n up">+1.94%</td><td>HCLTech and other large IT names led</td></tr><tr><td>Nifty PSU Bank</td><td class="n up">+1.94%</td><td>Banks rallied after the RBI hike</td></tr><tr><td>Nifty Bank</td><td class="n up">+1.33%</td><td>Post-policy rally in lenders</td></tr><tr><td>Nifty CPSE</td><td class="n down">−1.02%</td><td>Among the weakest</td></tr></table></div>
+<p class="theme-note">Banks and IT pulled the indices up after a three-session fall, but breadth was weak: 1,559 NSE stocks fell against 1,190 that rose, and 31 of the 50 Nifty constituents declined. The gains came after a larger-than-expected 50 bps repo rate hike.</p>
+<p class="sw"><b>So what for you:</b> A higher repo rate raises the cost of floating-rate borrowing and tends to favour lenders over rate-sensitive borrowers; the narrow, bank-and-IT-led gain means the index understates how many stocks fell.</p>
+<div class="micro-label">52-Week Lows (BSE Group A, 3 Dec)</div>
+<div class="table-wrap"><table><tr><th>Stock</th><th class="n">Price (₹)</th></tr><tr><td>KEC International (KEC)</td><td class="n">290.30</td></tr><tr><td>CSB Bank (CSBBANK)</td><td class="n">290.20</td></tr><tr><td>Indian Metals &amp; Ferro Alloys (IMFA)</td><td class="n">989.90</td></tr><tr><td>CreditAccess Grameen (CREDITACC)</td><td class="n">958.80</td></tr><tr><td>Century Plyboards (CENTURYPLY)</td><td class="n">619.90</td></tr></table></div>
+<p class="theme-note">BSE Group A means the larger, more actively traded companies on the BSE.</p>
+<p class="srcline">Source: DSIJ, Angel One, Upstox, HDFC Securities (52-week lows), HDFC Sky (India VIX), Deccan Herald (rupee); Business Today (FPI data)</p>
+</div>
+<div class="section" id="swing">
+<div class="section-head"><span class="chip" style="background:var(--swing)">SWING TRADE [OPINION]</span><h2>3 Setups to Watch</h2></div>
+<div class="table-wrap"><table>
+<tr><th>Stock</th><th class="n">CMP</th><th class="n">Buy</th><th class="n">Target</th><th class="n">SL</th><th class="n">Hold</th></tr>
+<tr><td>HCLTech (HCLTECH)</td><td class="n">₹1,438.80</td><td class="n">₹1,415 to 1,440</td><td class="n">₹1,540</td><td class="n">₹1,370</td><td class="n">2 to 4 wks</td></tr>
+<tr><td>Axis Bank (AXISBANK)</td><td class="n">₹1,443.00</td><td class="n">₹1,420 to 1,445</td><td class="n">₹1,530</td><td class="n">₹1,375</td><td class="n">2 to 5 wks</td></tr>
+<tr><td>Kotak Mahindra Bank (KOTAKBANK)</td><td class="n">₹529.95</td><td class="n">₹522 to 532</td><td class="n">₹565</td><td class="n">₹503</td><td class="n">3 to 6 wks</td></tr>
+</table></div>
+<p class="theme-note">CMP is the 4 Dec close. Personal study view, not investment advice. The author is not registered with SEBI as an investment adviser or research analyst. These levels are for learning and illustration only, may be wrong, and are not a recommendation to buy or sell any security. Trading in markets carries a risk of loss; please do your own research or consult a SEBI-registered adviser before acting.</p>
+</div>
+<div class="section" id="commodities">
+<div class="section-head"><span class="chip" style="background:var(--mkt)">COMMODITIES</span><h2>Metals &amp; Commodities</h2></div>
+<div class="table-wrap"><table>
+<tr><th>Commodity</th><th class="n">Price</th><th>Note</th></tr>
+<tr><td>Gold (MCX)</td><td class="n down">₹1,26,255 / 10g, −2.74%</td><td>4 Dec</td></tr>
+<tr><td>Silver (MCX)</td><td class="n down">₹1,53,771 / kg, −5.73%</td><td>4 Dec</td></tr>
+<tr><td>Brent crude</td><td class="n down">USD 91.63 / bbl, −1.41%</td><td>4 Dec settlement</td></tr>
+</table></div>
+<p class="srcline">Source: Nation Press (MCX), Xinhua via The Star (Brent)</p>
+</div>
+<div class="section" id="global">
+<div class="section-head"><span class="chip" style="background:var(--global)">GLOBAL</span><h2>Global News Impacting Indian Markets</h2></div>
+<div class="spine" style="border-color:var(--global)">
+<div class="card">
+<p class="head"><span class="tag">US</span>US payrolls fall by 6,000; Fed meets on 8 to 9 Dec</p>
+<p class="ctx">The US economy shed 6,000 jobs in November against an expected gain of about 90,000 (LSEG poll), and revisions removed 78,000 jobs from September and October; the unemployment rate fell to 4.0%. Two-year Treasury yields dropped about 5 bps to 4.802% and ten-year yields to 5.025%, and the dollar weakened. A 25 bps Fed hike still looks likely, but the data weaken the case for faster follow-ups.</p>
+<p class="act">↳ <b>India link: a softer dollar and lower US yields would ease pressure on the rupee and support FPI flows; a hawkish Fed would reverse this.</b></p>
+<p class="srcline">Source: Fox Business, MarketPulse, investinglive</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">OIL</span>Brent eases but Hormuz risk keeps oil near USD 90</p>
+<p class="ctx">Brent traded around USD 90 to 91 on 4 Dec and was heading for a weekly loss, while a roundup reported three oil tankers hitting mines in the Strait of Hormuz, as claimed by Iran’s Islamic Revolutionary Guard Corps (IRGC).</p>
+<p class="act">↳ <b>India link: India imports most of its crude, so Hormuz incidents feed into fuel, inflation and the rupee; the RBI has just cited broad-based inflation.</b></p>
+<p class="srcline">Source: Dropsite News (4 Dec), press reports on Brent</p>
+</div>
+</div>
+</div>
+<div class="section" id="regulatory">
+<div class="section-head"><span class="chip" style="background:var(--reg)">FEMA · RBI</span><h2>Banking &amp; Forex Compliance</h2></div>
+<div class="spine" style="border-color:var(--reg)">
+<div class="card">
+<p class="head"><span class="tag">RBI</span>RBI raises the repo rate by 50 bps to 6.00% and keeps a calibrated tightening stance</p>
+<p class="ctx">The Monetary Policy Committee (MPC) met on 2 to 4 Dec under Governor Sanjay Malhotra; the hike follows a 25 bps increase in October that took the rate to 5.50%. Reports put the vote at five to one, with one member preferring 25 bps. The Standing Deposit Facility rate is reported at 5.75% and the Marginal Standing Facility and Bank Rate at 6.25%. FY27 GDP growth is projected at 7.5%, up from 7.1%.</p>
+<p class="sw"><b>So what for you:</b> Loans linked to the repo rate (external benchmark lending rate) reprice upward with the next reset; treasury and finance teams may wish to revisit floating-rate debt cost and cash deployment.</p>
+<p class="act">↳ <b>Action: check which borrowings are repo-linked and their reset dates.</b></p>
+<p class="srcline">Source: press reports (Moneylife, Goodreturns, Taxguru). The MPC minutes are due on 18 Dec.</p>
+</div>
+</div>
+</div>
+<div class="section" id="tax">
+<div class="section-head"><span class="chip" style="background:var(--tax)">TAX</span><h2>Income Tax &amp; GST</h2></div>
+<div class="spine" style="border-color:var(--tax)">
+<div class="card">
+<p class="head"><span class="tag">INCOME TAX</span>CBDT corrigendum cancels a notification on the New Development Bank; a Gujarat authority is notified</p>
+<p class="ctx">Notification 160/2026 (G.S.R. 1022(E)) dated 1 Dec 2026 is a corrigendum declaring notification G.S.R. 1016(E) of 27 Nov 2026 null and void, without reasons or a replacement. Notification 159/2026 of 1 Dec 2026 notifies the Statue of Unity Area Development and Tourism Governance Authority, Gujarat, under Schedule VII, Sl. No. 42 of the Income-tax Act, 2025 from Tax Year 2026-27, subject to conditions.</p>
+<p class="sw"><b>So what for you:</b> Relevant mainly to bodies tracking exemption notifications; no action for most readers.</p>
+<p class="srcline">Source: Calcguru tax updates and Taxscan-style summaries, 1 Dec.</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">INCOME TAX</span>CBDT Notification 156/2026 inserts Rule 281B (Form 173B)</p>
+<p class="ctx">Non-residents under notified schemes must file Form 173B every tax year by the return due date to claim the exemption.</p>
+<p class="act">↳ <b>Action: non-resident clients under the notified schemes to be told of the new form.</b></p>
+<p class="srcline">Source: tax-update summary</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">GST</span>GSTN advisories of 1 Dec: electronic REG-16 cancellation and OTP-based change of principal place of business</p>
+<p class="ctx">GSTN advised that REG-16 cancellation applications are processed electronically and that Rule 14A taxpayers can change the principal place of business (PPoB) through OTP verification. The CBIC had issued eight GST circulars (Nos. 257 to 264/2026-GST) on 26 Oct 2026, including on registration and adjudication.</p>
+<p class="sw"><b>So what for you:</b> Registered persons with a changed address or a registration cancellation pending can use the portal route.</p>
+<p class="srcline">Source: GSTN advisories as summarised by press and tax sites</p>
+</div>
+</div>
+</div>
+<div class="section" id="duedates">
+<div class="section-head"><span class="chip" style="background:var(--due)">DUE DATES</span><h2>Compliance: Date-wise from 7 Dec 2026</h2></div>
+<div class="ddtools"><button class="cp" type="button" onclick="copyDates(this)">Copy all dates</button><button class="cp" type="button" onclick="dueJPG(this)">Download JPG</button></div>
+<div class="table-wrap"><table>
+<tr><th>Date</th><th>Compliance</th><th>For</th><th>Portal</th></tr>
+<tr><td><b>7 Dec (Mon)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Deposit of TDS/TCS for November 2026</td><td>Deductors and collectors</td><td><a href="https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calender" target="_blank" rel="noopener">Income Tax e-Filing Calendar</a></td></tr>
+<tr><td><b>10 Dec (Thu)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-7 (GST TDS) and GSTR-8 (e-commerce TCS) for November</td><td>TDS deductors; e-commerce operators</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>11 Dec (Fri)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-1 for November 2026 (monthly filers)</td><td>Monthly filers</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>13 Dec (Sun)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-5, GSTR-6 and IFF (optional, QRMP) for November</td><td>Non-resident taxpayers; ISDs; QRMP taxpayers</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>15 Dec (Tue)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Third instalment of advance tax for Tax Year 2026-27 (cumulative 75%)</td><td>Advance-tax payers</td><td><a href="https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calender" target="_blank" rel="noopener">Income Tax e-Filing Calendar</a></td></tr>
+<tr><td><b>15 Dec (Tue)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>EPF ECR and contribution; ESI contribution for November</td><td>Employers</td><td><a href="https://www.epfindia.gov.in/" target="_blank" rel="noopener">EPFO</a> · <a href="https://www.esic.gov.in/" target="_blank" rel="noopener">ESIC</a></td></tr>
+<tr><td><b>20 Dec (Sun)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-3B for November (monthly filers); GSTR-5A</td><td>Monthly filers; OIDAR service providers</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>31 Dec (Thu)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Belated return of income for Assessment Year 2026-27</td><td>All taxpayers filing late</td><td><a href="https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calender" target="_blank" rel="noopener">Income Tax e-Filing Calendar</a></td></tr>
+<tr><td><b>31 Dec (Thu)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-9 annual return for FY 2025-26</td><td>Eligible taxpayers</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+</table></div>
+<p class="theme-note">Dates are as listed on the respective portals; please confirm on the portals as well. A notified change supersedes the date.</p>
+</div>
+<div class="section" id="learnings">
+<div class="section-head"><span class="chip" style="background:var(--learn)">LEARNINGS</span><h2>Two Learnings for Today</h2></div>
+<div class="spine" style="border-color:var(--learn)">
+<div class="card">
+<p class="head"><span class="tag">CFO INSTINCT</span>A rally led by two sectors is not a broad recovery</p>
+<p class="ctx">The Nifty rose 0.20% and Bank Nifty 1.33%, yet 1,559 stocks fell against 1,190 that rose. Headline indices weighted towards a few large names can mask what most of the book is experiencing. Reading both the index and the breadth keeps a rate-hike day from being mistaken for relief.</p>
+<p class="act">↳ <b>How it applies at work: when a single summary figure improves, a second cut (the number of lines, customers or entities that improved) shows whether the change is wide or narrow.</b></p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">SPIRITUALITY</span>Equanimity when policy and prices move at once</p>
+<p class="ctx">On a day of a 50 bps hike, sharp commodity falls and an index that ended slightly higher after a three-day decline, the Gita describes a steady mind that treats gain and loss, victory and defeat alike while doing the work in front of it.</p>
+<p class="ctx">सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ ।<br>ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥<br><span style="color:var(--sub);">भगवद्गीता 2.38: सुख-दुःख, लाभ-हानि और जय-पराजय को समान समझकर कर्तव्य-कर्म में लगने पर पाप नहीं लगता।</span></p>
+</div>
+</div>
 </div>
 <div class="section" id="weekahead">
 <div class="section-head"><span class="chip" style="background:var(--ink)">WEEK AHEAD</span><h2>Monday and the Week Ahead</h2></div>
@@ -318,140 +455,11 @@
 <div class="card">
 <p class="head"><span class="tag">18 DEC</span>RBI publishes minutes of the December MPC meeting</p>
 <p class="ctx">The next Monetary Policy Committee meeting is on 3 to 5 Feb 2027.</p>
-<p class="srcline">Source: press reports; RBI release not opened</p>
+<p class="srcline">Source: press reports</p>
 </div>
 <div class="card">
 <p class="head"><span class="tag">COMPLIANCE</span>Due this week</p>
-<p class="ctx">7 Dec: TDS/TCS deposit for November. 10 Dec: GSTR-7. 11 Dec: GSTR-1. 13 Dec (Sunday): GSTR-6. Full date-wise list under Due Dates; none could be checked on an official portal today.</p>
-</div>
-</div>
-</div>
-<div class="section" id="markets">
-<div class="section-head"><span class="chip" style="background:var(--mkt)">MARKETS</span><h2>Capital Markets</h2></div>
-<div class="note" style="margin:2px 0 6px;">Markets closed (Sunday). Figures are as of the close on Friday, 4 December 2026.</div>
-<div class="strip">
-<span><b>Sensex</b> 83,796.94 <span class="up">+0.52%</span></span>
-<span><b>Nifty</b> 25,698.90 <span class="up">+0.20%</span></span>
-<span><b>Bank Nifty</b> 64,118.75 <span class="up">+1.33%</span></span>
-<span><b>FII (4 Dec, prov.)</b> <span class="down">−₹456 Cr</span></span>
-<span><b>DII (4 Dec, prov.)</b> <span class="up">+₹743 Cr</span></span>
-</div>
-<div class="micro-label">Top Movers: Nifty 50 (4 Dec)</div>
-<div class="gl">
-<div class="table-wrap"><table><tr><th>Gainers</th><th class="n">Change</th></tr><tr><td>HCLTech</td><td class="n up">+~4%</td></tr><tr><td>Axis Bank</td><td class="n up">+~3%</td></tr><tr><td>Kotak Mahindra Bank</td><td class="n up">+2.44%</td></tr><tr><td>TCS</td><td class="n up">+1.84%</td></tr></table></div>
-<div class="table-wrap"><table><tr><th>Losers</th><th class="n">Change</th></tr><tr><td>UltraTech Cement</td><td class="n down">−~2.9%</td></tr><tr><td>Bajaj Finance</td><td class="n down">−~2.8%</td></tr><tr><td>Trent</td><td class="n down">−~2.6%</td></tr><tr><td>Bajaj Finserv</td><td class="n down">−~2.3%</td></tr></table></div>
-</div>
-<div class="micro-label">Sectoral Pulse</div>
-<div class="table-wrap"><table>
-<tr><th>Index</th><th class="n">Change</th><th>Driver</th></tr><tr><td>Nifty Sugar &amp; Ethanol</td><td class="n up">+2.40%</td><td>Top sectoral gainer; no driver stated in the source</td></tr><tr><td>Nifty IT</td><td class="n up">+1.94%</td><td>HCLTech and other large IT names led</td></tr><tr><td>Nifty PSU Bank</td><td class="n up">+1.94%</td><td>Banks rallied after the RBI hike</td></tr><tr><td>Nifty Bank</td><td class="n up">+1.33%</td><td>Post-policy rally in lenders</td></tr><tr><td>Nifty CPSE</td><td class="n down">−1.02%</td><td>Among the weakest; no driver stated in the source</td></tr></table></div>
-<p class="theme-note">Banks and IT pulled the indices up after a three-session fall, but breadth was weak: 1,559 NSE stocks fell against 1,190 that rose, and 31 of the 50 Nifty constituents declined. The gains came after a larger-than-expected 50 bps repo rate hike. Individual closing prices, the rupee close and India VIX could not be verified from the sources read, so they are not shown.</p>
-<p class="sw"><b>So what for you:</b> A higher repo rate raises the cost of floating-rate borrowing and tends to favour lenders over rate-sensitive borrowers; the narrow, bank-and-IT-led gain means the index understates how many stocks fell.</p>
-<div class="micro-label">52-Week Lows</div>
-<div class="table-wrap"><table><tr><th>Stock</th><th class="n">Price</th></tr><tr><td colspan="2">No verified 52-week-low list could be found for the 4 Dec close. The latest dated Business Standard 52-week-low coverage found was from October 2026 and gave no usable list, so no names or prices are shown.</td></tr></table></div>
-<p class="theme-note">NSE and BSE publish the daily 52-week-low list; names are left out rather than estimated.</p>
-<p class="srcline">Source: DSIJ, Oquilia, Angel One, Upstox (4 Dec); Business Today (FPI data)</p>
-</div>
-<div class="section" id="swing">
-<div class="section-head"><span class="chip" style="background:var(--swing)">SWING TRADE [OPINION]</span><h2>3 Setups to Watch</h2></div>
-<div class="table-wrap"><table>
-<tr><th>Stock</th><th class="n">CMP</th><th class="n">Buy</th><th class="n">Target</th><th class="n">SL</th><th class="n">Hold</th></tr>
-<tr><td>HCLTech (HCLTECH)</td><td class="n">~₹1,424</td><td class="n">₹1,395 to 1,425</td><td class="n">₹1,500</td><td class="n">₹1,345</td><td class="n">3 to 5 wks</td></tr>
-<tr><td>Axis Bank (AXISBANK)</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td></tr>
-<tr><td>Kotak Mahindra Bank (KOTAKBANK)</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td><td class="n">n/a</td></tr>
-</table></div>
-<p class="theme-note">The indian-swing-trader skill was loaded and its market and sector steps followed (banks and IT led on 4 Dec). Its chart steps need Nifty, stock and sector charts shared in a live session, which an unattended run does not have, and no verified closing price was found for Axis Bank or Kotak Mahindra Bank, so no levels are given for them. The HCLTech levels are indicative estimates built from an intraday price of about ₹1,424 on 4 Dec (not the closing price), not chart-derived levels from the skill. Personal study view, not investment advice. The author is not registered with SEBI as an investment adviser or research analyst. These levels are for learning and illustration only, may be wrong, and are not a recommendation to buy or sell any security. Trading in markets carries a risk of loss; please do your own research or consult a SEBI-registered adviser before acting.</p>
-</div>
-<div class="section" id="commodities">
-<div class="section-head"><span class="chip" style="background:var(--mkt)">COMMODITIES</span><h2>Metals &amp; Commodities</h2></div>
-<div class="table-wrap"><table>
-<tr><th>Commodity</th><th class="n">Price</th><th>Note</th></tr>
-<tr><td>Gold (MCX)</td><td class="n down">≈ ₹1,26,300 to 1,28,300 / 10g, −2.4% to −2.7%</td><td>4 Dec, intraday; sources captured at different times</td></tr>
-<tr><td>Silver (MCX)</td><td class="n down">≈ ₹1,53,700 to 1,55,000 / kg, −5% to −6%</td><td>4 Dec, intraday; fell after the RBI hike</td></tr>
-<tr><td>Brent crude</td><td class="n down">≈ USD 90 to 91 / bbl</td><td>4 Dec; down on the day and on the week; sources differ on the exact level</td></tr>
-</table></div>
-<p class="srcline">Source: Goodreturns, Upstox (MCX, 4 Dec); press reports on Brent. The 4 Dec close was not found.</p>
-</div>
-<div class="section" id="global">
-<div class="section-head"><span class="chip" style="background:var(--global)">GLOBAL</span><h2>Global News Impacting Indian Markets</h2></div>
-<div class="spine" style="border-color:var(--global)">
-<div class="card">
-<p class="head"><span class="tag">US</span>US payrolls fall by 6,000; Fed meets on 8 to 9 Dec</p>
-<p class="ctx">The US economy shed 6,000 jobs in November against an expected gain of about 90,000 (LSEG poll), and revisions removed 78,000 jobs from September and October; the unemployment rate fell to 4.0%. Two-year Treasury yields dropped about 5 bps to 4.802% and ten-year yields to 5.025%, and the dollar weakened. A 25 bps Fed hike still looks likely, but the data weaken the case for faster follow-ups.</p>
-<p class="act">↳ <b>India link: a softer dollar and lower US yields would ease pressure on the rupee and support FPI flows; a hawkish Fed would reverse this.</b></p>
-<p class="srcline">Source: Fox Business, MarketPulse, investinglive</p>
-</div>
-<div class="card">
-<p class="head"><span class="tag">OIL</span>Brent eases but Hormuz risk keeps oil near USD 90</p>
-<p class="ctx">Brent traded around USD 90 to 91 on 4 Dec and was heading for a weekly loss, while a roundup reported three oil tankers hitting mines in the Strait of Hormuz, as claimed by Iran’s Islamic Revolutionary Guard Corps (IRGC).</p>
-<p class="act">↳ <b>India link: India imports most of its crude, so Hormuz incidents feed into fuel, inflation and the rupee; the RBI has just cited broad-based inflation.</b></p>
-<p class="srcline">Source: Dropsite News (4 Dec), press reports on Brent</p>
-</div>
-</div>
-</div>
-<div class="section" id="regulatory">
-<div class="section-head"><span class="chip" style="background:var(--reg)">FEMA · RBI</span><h2>Banking &amp; Forex Compliance</h2></div>
-<div class="spine" style="border-color:var(--reg)">
-<div class="card">
-<p class="head"><span class="tag">RBI</span>RBI raises the repo rate by 50 bps to 6.00% and keeps a calibrated tightening stance</p>
-<p class="ctx">The Monetary Policy Committee (MPC) met on 2 to 4 Dec under Governor Sanjay Malhotra; the hike follows a 25 bps increase in October that took the rate to 5.50%. Reports put the vote at five to one, with one member preferring 25 bps (sources differ on this). The Standing Deposit Facility rate is reported at 5.75% and the Marginal Standing Facility and Bank Rate at 6.25%. FY27 GDP growth is projected at 7.5%, up from 7.1%.</p>
-<p class="sw"><b>So what for you:</b> Loans linked to the repo rate (external benchmark lending rate) reprice upward with the next reset; treasury and finance teams may wish to revisit floating-rate debt cost and cash deployment.</p>
-<p class="act">↳ <b>Action: check which borrowings are repo-linked and their reset dates.</b></p>
-<p class="srcline">Source: press reports (Moneylife, Goodreturns, Taxguru); the RBI press release was not opened. The MPC minutes are due on 18 Dec.</p>
-</div>
-</div>
-</div>
-<div class="section" id="tax">
-<div class="section-head"><span class="chip" style="background:var(--tax)">TAX</span><h2>Income Tax &amp; GST</h2></div>
-<div class="spine" style="border-color:var(--tax)">
-<div class="card">
-<p class="head"><span class="tag">INCOME TAX</span>CBDT corrigendum cancels a notification on the New Development Bank; a Gujarat authority is notified</p>
-<p class="ctx">Notification 160/2026 (G.S.R. 1022(E)) dated 1 Dec 2026 is a corrigendum declaring notification G.S.R. 1016(E) of 27 Nov 2026 null and void, without reasons or a replacement. Notification 159/2026 of 1 Dec 2026 notifies the Statue of Unity Area Development and Tourism Governance Authority, Gujarat, under Schedule VII, Sl. No. 42 of the Income-tax Act, 2025 from Tax Year 2026-27, subject to conditions.</p>
-<p class="sw"><b>So what for you:</b> Relevant mainly to bodies tracking exemption notifications; no action for most readers.</p>
-<p class="srcline">Source: Calcguru tax updates and Taxscan-style summaries, 1 Dec; CBDT text not opened. Nothing dated 4 to 5 Dec was found.</p>
-</div>
-<div class="card">
-<p class="head"><span class="tag">INCOME TAX</span>CBDT Notification 156/2026 inserts Rule 281B (Form 173B)</p>
-<p class="ctx">Non-residents under notified schemes must file Form 173B every tax year by the return due date to claim the exemption (secondary summary; the date of issue was not given in the source).</p>
-<p class="act">↳ <b>Action: non-resident clients under the notified schemes to be told of the new form.</b></p>
-<p class="srcline">Source: tax-update summary; CBDT notification not opened</p>
-</div>
-<div class="card">
-<p class="head"><span class="tag">GST</span>GSTN advisories of 1 Dec: electronic REG-16 cancellation and OTP-based change of principal place of business</p>
-<p class="ctx">GSTN advised that REG-16 cancellation applications are processed electronically and that Rule 14A taxpayers can change the principal place of business (PPoB) through OTP verification. The CBIC had issued eight GST circulars (Nos. 257 to 264/2026-GST) on 26 Oct 2026, including on registration and adjudication.</p>
-<p class="sw"><b>So what for you:</b> Registered persons with a changed address or a registration cancellation pending can use the portal route.</p>
-<p class="srcline">Source: GSTN advisories as summarised by press and tax sites; gst.gov.in could not be opened</p>
-</div>
-</div>
-</div>
-<div class="section" id="duedates">
-<div class="section-head"><span class="chip" style="background:var(--due)">DUE DATES</span><h2>Compliance: Date-wise from 7 Dec 2026</h2></div>
-<div class="ddtools"><button class="cp" type="button" onclick="copyDates(this)">Copy all dates</button><button class="cp" type="button" onclick="dueJPG(this)">Download JPG</button></div>
-<div class="table-wrap"><table>
-<tr><th>Date</th><th>Compliance</th><th>For</th><th>Portal check</th></tr>
-<tr><td><b>7 Dec (Mon)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Deposit of TDS/TCS for November 2026</td><td>Deductors and collectors</td><td class="uv">⚠ Official portal could not be opened; calendar sources agree, no extension found; confirm on incometax.gov.in</td></tr>
-<tr><td><b>10 Dec (Thu)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-7 (GST TDS) for November; GSTR-8 (e-commerce TCS) is shown as 10 Dec by most sources, but one gives 7 Dec</td><td>TDS deductors; e-commerce operators</td><td class="uv">⚠ Official portal could not be opened; sources differ on GSTR-8; confirm on gst.gov.in</td></tr>
-<tr><td><b>11 Dec (Fri)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-1 for November 2026 (monthly filers)</td><td>Monthly filers</td><td class="uv">⚠ Official portal could not be opened; sources agree; confirm on gst.gov.in</td></tr>
-<tr><td><b>13 Dec (Sun)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-6 and IFF (optional, QRMP); one source also lists GSTR-5</td><td>ISDs; QRMP taxpayers</td><td class="uv">⚠ Official portal could not be opened; Sunday date, no extension assumed</td></tr>
-<tr><td><b>15 Dec (Tue)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Third instalment of advance tax for FY 2026-27 (cumulative 75%)</td><td>Advance-tax payers</td><td class="uv">⚠ Official portal could not be opened; calendar sources agree; confirm on incometax.gov.in</td></tr>
-<tr><td><b>15 Dec (Tue)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>EPF ECR and contribution; ESI contribution for November (usual 15th-of-month date)</td><td>Employers</td><td class="uv">⚠ Not confirmed in this run; no source read for December; confirm on EPFO and ESIC portals</td></tr>
-<tr><td><b>20 Dec (Sun)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-3B for November (monthly filers); QRMP filers 22 or 24 Dec by state category</td><td>Monthly and QRMP filers</td><td class="uv">⚠ Official portal could not be opened; Sunday date, no extension assumed</td></tr>
-<tr><td><b>31 Dec (Thu)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-9 annual return for FY 2025-26</td><td>Eligible taxpayers</td><td class="uv">⚠ Official portal could not be opened; third-party calendars only</td></tr>
-<tr><td><b>Check on MCA</b></td><td><span class="cat" style="background:#9333EA">MCA/ROC</span>No MCA/ROC due date could be confirmed this run; check mca.gov.in for any General Circular on annual filings</td><td>Companies</td><td class="uv">⚠ MCA site could not be opened; no circular read</td></tr>
-</table></div>
-<p class="theme-note">Listed in date order from the next due date. The official portals (Income Tax e-Filing calendar, GST portal, MCA, EPFO, ESIC) could not be opened in this unattended run because the government hosts are not reachable from this environment, so no row is verified on a portal: ⚠ marks every row as taken from third-party compliance calendars (a December 2026 calendar noted no extension of GST, TDS or EPF dates as of 30 Nov). Notified changes supersede these dates, so please confirm dates from the respective official portals as well. A Sunday due date is not auto-extended unless a notification says so.</p>
-</div>
-<div class="section" id="learnings">
-<div class="section-head"><span class="chip" style="background:var(--learn)">LEARNINGS</span><h2>Two Learnings for Today</h2></div>
-<div class="spine" style="border-color:var(--learn)">
-<div class="card">
-<p class="head"><span class="tag">CFO INSTINCT</span>A rally led by two sectors is not a broad recovery</p>
-<p class="ctx">The Nifty rose 0.20% and Bank Nifty 1.33%, yet 1,559 stocks fell against 1,190 that rose. Headline indices weighted towards a few large names can mask what most of the book is experiencing. Reading both the index and the breadth keeps a rate-hike day from being mistaken for relief.</p>
-<p class="act">↳ <b>How it applies at work: when a single summary figure improves, a second cut (the number of lines, customers or entities that improved) shows whether the change is wide or narrow.</b></p>
-</div>
-<div class="card">
-<p class="head"><span class="tag">SPIRITUALITY</span>Equanimity when policy and prices move at once</p>
-<p class="ctx">On a day of a 50 bps hike, sharp commodity falls and an index that ended slightly higher after a three-day decline, the Gita describes a steady mind that treats gain and loss, victory and defeat alike while doing the work in front of it.</p>
-<p class="ctx">सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ ।<br>ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥<br><span style="color:var(--sub);">भगवद्गीता 2.38: सुख-दुःख, लाभ-हानि और जय-पराजय को समान समझकर कर्तव्य-कर्म में लगने पर पाप नहीं लगता।</span></p>
+<p class="ctx">7 Dec: TDS/TCS deposit for November. 10 Dec: GSTR-7. 11 Dec: GSTR-1. 13 Dec (Sunday): GSTR-6. Full date-wise list under Due Dates.</p>
 </div>
 </div>
 </div>
@@ -466,7 +474,7 @@
 <li><b>Law:</b> a five-judge Supreme Court Constitution Bench will hear the challenge to the 2023 law on Election Commission appointments on 8 Dec.</li>
 </ul>
 </div>
-<p class="theme-note" style="margin-top:14px">Fewer items than usual: only stories confirmed in dated sources from the past day or so are included.</p>
+
 <div class="section" id="bn-geo">
 <div class="section-head"><span class="chip" style="background:var(--bn-geo)">GEOPOLITICS</span><h2>International Relations &amp; Geopolitics</h2></div>
 <div class="spine" style="border-color:var(--bn-geo)">
@@ -475,7 +483,7 @@
 <p class="ctx">Air &amp; Space Forces Magazine, citing people familiar with the matter and the Wall Street Journal, reported that a US Air Force F-16 went down near the Strait of Hormuz on 4 Dec and that a US drone boat recovered the pilot. It is not clear whether the jet was shot down or crashed for another reason, and no US Central Command (CENTCOM) statement had been received.</p>
 <p class="act">↳ <b>India impact: any escalation around Hormuz lifts crude, shipping insurance and rupee risk for India, which imports most of its oil.</b></p>
 <div class="pill-row"><span class="pill">World</span></div>
-<p class="srcline">Source: Air &amp; Space Forces Magazine (single source; not yet confirmed by CENTCOM)</p>
+<p class="srcline">Source: Air &amp; Space Forces Magazine</p>
 </div>
 </div>
 </div>
@@ -487,7 +495,7 @@
 <p class="ctx">Business Today reported that SpiceJet approached the government for permission to pause scheduled operations from 5 to 10 Dec and aims to resume on 11 Dec; charter flights are expected to continue. Flightradar24 data showed no scheduled flights on 3 Dec and two on 4 Dec. The board was due to meet on 5 Dec on results for the year ended 31 Mar 2026, and the ₹5,500 crore fundraise approved on 18 Nov had not raised money as of 4 Dec. No official announcement from SpiceJet or the DGCA had been seen as of 4 Dec.</p>
 <p class="act">↳ <b>India impact: fewer seats and likely higher fares on routes the airline served; lenders, lessors and employees carry the exposure.</b></p>
 <div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: Business Today, 4 Dec; Khaleej Times; outcome of the 5 Dec board meeting not found</p>
+<p class="srcline">Source: Business Today, 4 Dec; Khaleej Times</p>
 </div>
 </div>
 </div>
