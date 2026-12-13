@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sanjaya Briefing</title>
-
 <meta name="theme-color" content="#15192B">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -228,11 +227,11 @@
 <div class="wrap">
 <header>
 <h1>Sanjaya</h1>
-<div class="date">12 December 2026 · Saturday</div>
+<div class="date">13 December 2026 · Sunday</div>
 <button class="hdrbtn" type="button" onclick="doPrint(this,'cur')">PDF · this tab</button> <button class="hdrbtn" type="button" onclick="doPrint(this,'all')">PDF · all tabs</button>
 </header>
 <div class="sticky">
-<div class="datebar" id="datebar"><span><b>Sanjaya</b> · 12 Dec 2026 · Saturday</span><button type="button" onclick="doPrint(this,'cur')">PDF</button></div>
+<div class="datebar" id="datebar"><span><b>Sanjaya</b> · 13 Dec 2026 · Sunday</span><button type="button" onclick="doPrint(this,'cur')">PDF</button></div>
 <div class="tabs">
 <button id="tab0" class="active" onclick="showTab(0)">Panchang<small>Tithi · Festivals</small></button>
 <button id="tab1" onclick="showTab(1)">Artha<small>Finance · Tax · Markets</small></button>
@@ -252,7 +251,7 @@
 </div>
 <div class="scroller" id="nav2">
 <button onclick="go('bn-geo')" style="background:var(--bn-geo)">Geopolitics</button>
-<button onclick="go('bn-economy')" style="background:var(--bn-economy)">Economy</button>
+<button onclick="go('bn-tech')" style="background:var(--bn-tech)">Tech</button>
 <button onclick="go('ai')" style="background:var(--bn-tech)">AI</button>
 </div>
 <div class="scroller" id="nav3">
@@ -266,15 +265,13 @@
 <div class="card" style="margin:6px 0 10px;padding:12px 14px;font-size:13px;line-height:1.55;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;">
 <div><span style="color:var(--sub);font-weight:800;">मास · पक्ष</span><br><b>मार्गशीर्ष</b> · <b>शुक्ल</b></div>
-<div><span style="color:var(--sub);font-weight:800;">तिथि</span><br><b>तृतीया</b> (12 दिसम्बर को लगभग 2:07 PM तक), फिर चतुर्थी</div>
+<div><span style="color:var(--sub);font-weight:800;">तिथि</span><br><b>चतुर्थी</b> (13 दिसम्बर को लगभग 4:47 PM तक), फिर पञ्चमी</div>
 </div>
-<div style="margin-top:8px;color:var(--sub);">सूर्योदय लगभग <b>07:04 AM</b> · सूर्यास्त लगभग <b>05:25 PM</b> (दिल्ली; समय शहर अनुसार भिन्न होता है)</div>
+<div style="margin-top:8px;color:var(--sub);">सूर्योदय लगभग <b>07:05 AM</b> · सूर्यास्त लगभग <b>05:25 PM</b> (दिल्ली; समय शहर अनुसार भिन्न होता है)</div>
 <div id="p-today" style="margin:12px 0 2px;font-weight:800;font-size:14px;letter-spacing:.3px;scroll-margin-top:150px;">Today / आज</div>
-<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>मार्गशीर्ष शुक्ल तृतीया</span></div>
-<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>सार्वभौमिक स्वास्थ्य कवरेज दिवस (Universal Health Coverage Day)</span></div>
-<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>अन्तर्राष्ट्रीय तटस्थता दिवस (International Day of Neutrality)</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>मार्गशीर्ष शुक्ल चतुर्थी</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>विनायक चतुर्थी (क्रिच्छ्र चतुर्थी)</span></div>
 <div id="p-upcoming" style="margin:12px 0 2px;font-weight:800;font-size:14px;letter-spacing:.3px;scroll-margin-top:150px;">Upcoming / आगामी</div>
-<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">13 दिस.</span><span>विनायक चतुर्थी</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">14 दिस.</span><span>विवाह पंचमी · राष्ट्रीय ऊर्जा संरक्षण दिवस</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">15 दिस.</span><span>स्कन्द षष्ठी</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">16 दिस.</span><span>धनु संक्रान्ति · विजय दिवस</span></div>
@@ -296,11 +293,11 @@
 <div class="brief">
 <div class="bt">Today in brief</div>
 <ul>
-<li><b>Markets:</b> Sensex 84,605.19 (+0.91%) and Nifty 25,921.80 (+0.79%) rebounded; Axis Bank (+3.05%), IndiGo (+2.75%) and Bajaj Auto (+2.20%) led the gainers, while Dr Reddy's (−3.47%) and Infosys (−1.95%) led the losers.</li>
-<li><b>Rupee:</b> closed at 92.51 against the dollar, up 22 paise, as crude oil fell more than 4% and foreign funds flowed in.</li>
-<li><b>Breadth:</b> 100 of 146 NSE equity indices rose, but stocks were mixed with 1,248 advances against 1,715 declines.</li>
-<li><b>Tax:</b> CBDT Notification No. 166/2026 (9 Dec) and customs Circulars 53/2026 and 54/2026 are the latest notified items.</li>
-<li><b>Volatility:</b> India VIX closed at 14.85, 15.43% lower than a month ago.</li>
+<li><b>Markets:</b> Sensex 84,605.19 (+0.91%) and Nifty 25,921.80 (+0.79%) closed Friday higher; Axis Bank (+3.05%), IndiGo (+2.75%) and Bajaj Auto (+2.20%) led the gainers, while Dr Reddy's (−3.47%) and Infosys (−1.95%) led the losers. Markets reopen on Monday.</li>
+<li><b>US rates:</b> the US Federal Reserve raised its policy range by 25 basis points to 4.00 to 4.25% on 9 Dec and signalled further hikes in 2027, a headwind for foreign flows and the rupee.</li>
+<li><b>Trade:</b> US Secretary of State Marco Rubio said no India-US trade deal announcement is scheduled at the Miami G20 on 14 and 15 Dec, though talks are close.</li>
+<li><b>Rupee:</b> closed Friday at 92.51 against the dollar, up 22 paise, as crude fell and foreign funds flowed in.</li>
+<li><b>Tax:</b> CBDT Notification No. 166/2026 (9 Dec) and customs Circulars 53/2026 and 54/2026 are the latest notified items; advance tax is due on 15 Dec.</li>
 </ul>
 </div>
 <div class="section" id="markets">
@@ -362,9 +359,9 @@
 <div class="section-head"><span class="chip" style="background:var(--swing)">SWING TRADE · OPINION</span><h2>Setups to Watch</h2></div>
 <div class="table-wrap"><table>
 <tr><th>Stock</th><th class="n">CMP</th><th class="n">Buy</th><th class="n">Target</th><th class="n">SL</th><th class="n">Hold</th></tr>
-<tr><td>Axis Bank (AXISBANK)</td><td class="n">₹1,467.50</td><td class="n">₹1,455</td><td class="n">₹1,540</td><td class="n">₹1,404</td><td class="n">2 to 4 wks</td></tr>
-<tr><td>Mahindra &amp; Mahindra (M&amp;M)</td><td class="n">₹3,480.00</td><td class="n">₹3,455</td><td class="n">₹3,680</td><td class="n">₹3,340</td><td class="n">3 to 5 wks</td></tr>
-<tr><td>Bajaj Auto (BAJAJ-AUTO)</td><td class="n">₹10,450.00</td><td class="n">₹10,420</td><td class="n">₹11,000</td><td class="n">₹10,180</td><td class="n">3 to 5 wks</td></tr>
+<tr><td>IndiGo (INDIGO)</td><td class="n">₹5,820.00</td><td class="n">₹5,820</td><td class="n">₹6,200</td><td class="n">₹5,600</td><td class="n">2 to 4 wks</td></tr>
+<tr><td>TVS Motor (TVSMOTOR)</td><td class="n">₹4,480.00</td><td class="n">₹4,485</td><td class="n">₹4,720</td><td class="n">₹4,270</td><td class="n">3 to 5 wks</td></tr>
+<tr><td>Federal Bank (FEDERALBNK)</td><td class="n">₹345.90</td><td class="n">₹346</td><td class="n">₹378</td><td class="n">₹336</td><td class="n">3 to 5 wks</td></tr>
 </table></div>
 <p class="theme-note">CMP is the 11 Dec close. Personal study view, not investment advice. The author is not registered with SEBI as an investment adviser or research analyst. These levels are for learning and illustration only, may be wrong, and are not a recommendation to buy or sell any security. Trading in markets carries a risk of loss; please do your own research or consult a SEBI-registered adviser before acting.</p>
 </div>
@@ -396,16 +393,22 @@
 <div class="section-head"><span class="chip" style="background:var(--global)">GLOBAL</span><h2>Global News Impacting Indian Markets</h2></div>
 <div class="spine" style="border-color:var(--global)">
 <div class="card">
+<p class="head"><span class="tag">GLOBAL</span>US Federal Reserve raises rates by 25 basis points to 4.00 to 4.25% and signals more hikes in 2027</p>
+<p class="ctx">The Federal Open Market Committee voted 12-0 on 9 Dec to lift the target range from 3.75 to 4.00%, with a higher dot plot pointing to at least two further hikes in 2027. The 10-year Treasury yield eased about 5.5 basis points to near 4.96% after the decision, and US equities recovered from an early fall. A wider US-India yield gap tends to draw on foreign portfolio flows and the rupee, and weighs on rate-sensitive sectors; the Nifty nonetheless rose 0.79% on 11 Dec.</p>
+<p class="sw"><b>So what for you:</b> Dollar borrowings and unhedged payables carry more cost if foreign flows slow; treasury teams should revisit the hedge ratio before year-end.</p>
+<p class="srcline">Source: press reports (investingLive, XTB)</p>
+</div>
+<div class="card">
 <p class="head"><span class="tag">GLOBAL</span>Rupee gains 22 paise to 92.51 as crude oil slides more than 4% and foreign funds flow in</p>
-<p class="ctx">The rupee closed at 92.51 against the US dollar on Friday, 11 Dec, up from 92.73 the previous day, on softer crude prices and robust foreign fund inflows. Provisional figures from another report put the close at 92.45. India imports most of its crude, so a fall in oil prices lowers the import bill, eases pressure on the rupee and supports oil-marketing, aviation and consumption-linked sectors; Nifty Transportation &amp; Logistics rose 1.45%.</p>
+<p class="ctx">The rupee closed at 92.51 against the US dollar on Friday, 11 Dec, up from 92.73 the previous day, on softer crude prices and robust foreign fund inflows. India imports most of its crude, so a fall in oil prices lowers the import bill, eases pressure on the rupee and supports oil-marketing, aviation and consumption-linked sectors; Nifty Transportation &amp; Logistics rose 1.45%.</p>
 <p class="sw"><b>So what for you:</b> Import-heavy cost lines and dollar payables benefit if the move holds; exporters see a thinner currency tailwind, which fits the weakness in information technology.</p>
 <p class="srcline">Source: Daily Excelsior; PTI (via press reports)</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">GLOBAL</span>Commerce Minister says the interim India-US trade agreement is nearly done, with no signing deadline</p>
-<p class="ctx">Commerce Minister Piyush Goyal said on 8 and 9 Dec that most key points of the interim trade agreement with the United States are settled and the nitty-gritties are nearing completion, adding that there is no deadline for signing and that farmers, fishermen and MSMEs must be protected. The Prime Minister is in the United States for the G20 summit in Miami on 14 and 15 Dec, where a bilateral meeting is possible but not officially confirmed.</p>
-<p class="sw"><b>So what for you:</b> Exporters in textiles, engineering goods and seafood should watch for a tariff-rate announcement, which would feed straight into order books and the rupee.</p>
-<p class="srcline">Source: press reports (Business Today, Tribune)</p>
+<p class="head"><span class="tag">GLOBAL</span>US says no India trade deal is scheduled for announcement at the Miami G20, though talks are close</p>
+<p class="ctx">Secretary of State Marco Rubio said that as of now no India-US trade deal announcement is scheduled for the G20 summit on 14 and 15 Dec, that significant progress has been made and that a few more weeks of work remain on the open points. Commerce Minister Piyush Goyal had earlier said most key points of the interim agreement are settled with no signing deadline. The Prime Minister is expected to meet President Trump on the margins of the summit.</p>
+<p class="sw"><b>So what for you:</b> Exporters in textiles, engineering goods and seafood should not budget for a tariff cut before January; an announcement would feed straight into order books and the rupee.</p>
+<p class="srcline">Source: press reports (ThePrint, Outlook India, WION)</p>
 </div>
 </div>
 </div>
@@ -470,14 +473,14 @@
 <div class="section-head"><span class="chip" style="background:var(--learn)">LEARNINGS</span><h2>Two Learnings for Today</h2></div>
 <div class="spine" style="border-color:var(--learn)">
 <div class="card">
-<p class="head"><span class="tag">CFO INSTINCT</span>A rebound led by rate-sensitive sectors while dollar earners fall is the market pricing the rupee, not the economy</p>
-<p class="ctx">On 11 Dec banks, autos and airlines rose while IT and metals fell, the day the rupee gained 22 paise and crude slid. When a rally is led by the sectors that gain from a stronger rupee and cheaper oil, the signal is about currency and input costs rather than demand, and it can reverse as fast as those two inputs. For a business, the read-across is to separate the part of margin that comes from the operating model from the part that comes from the currency and commodity tape.</p>
-<p class="act">↳ <b>How it applies at work: restating the last quarter's margin at the rupee and crude levels of three months ago shows how much of the improvement is structural before it is built into the budget.</b></p>
+<p class="head"><span class="tag">CFO INSTINCT</span>A strong rupee on a one-day crude dip is a tailwind to use, not a base case to plan on</p>
+<p class="ctx">The rupee gained 22 paise on 11 Dec as crude fell, even as the Federal Reserve signalled two more hikes in 2027. Two forces are pulling in opposite directions, one temporary (oil) and one structural (US rates). Treasury decisions made on the temporary force, such as leaving payables unhedged, are the ones that look careless when the structural force reasserts itself.</p>
+<p class="act">↳ <b>How it applies at work: use a favourable rate to lock in a defined share of next-quarter dollar payables, and size the hedge to the structural view, not to the day's move.</b></p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">SPIRITUALITY</span>Equanimity in gain and loss is the discipline, whatever the day's index move</p>
-<p class="ctx">The Sensex fell 0.80% on one day and rose 0.91% the next. The Gita points to samatva, an even mind in success and failure, as the very meaning of yoga: act with full effort, give up attachment to the result, and treat gain and loss alike.</p>
-<p class="ctx">योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।<br>सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥<br><span style="color:var(--sub);">भगवद्गीता 2.48 · अर्थ: आसक्ति छोड़कर, सिद्धि और असिद्धि में सम रहकर कर्म करना; इसी समत्व को योग कहा गया है।</span></p>
+<p class="head"><span class="tag">SPIRITUALITY</span>Full effort on the work, an open hand on the outcome</p>
+<p class="ctx">A rate decision in Washington moves a rupee price in Mumbai within hours, and no amount of preparation controls it. The Gita places the field of action in the doing and not in the result: responsibility ends at the quality of the effort, and the fruit is not what drives the action.</p>
+<p class="ctx">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।<br>मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥<br><span style="color:var(--sub);">भगवद्गीता 2.47 · अर्थ: कर्म करने में ही तेरा अधिकार है, फलों में कभी नहीं; तू कर्मफल का हेतु न बन और अकर्म में भी तेरी आसक्ति न हो।</span></p>
 </div>
 </div>
 </div>
@@ -486,7 +489,7 @@
 <div class="spine" style="border-color:var(--ink)">
 <div class="card">
 <p class="head"><span class="tag">MARKET SENTIMENT</span>Broad advance across indices, mixed stock breadth, volatility just above its one-year average</p>
-<p class="ctx">Nifty 50 closed at 25,921.80 (+0.79%), with the Nifty Midcap 100 up 0.13% and the Smallcap 100 down 0.40%. 100 of 146 NSE equity indices rose (68.5%), a broad advance, while 1,248 stocks advanced against 1,715 declines (41.5% advancing), a mixed reading. India VIX closed at 14.85, 1.39% lower over a week and 15.43% lower over a month, against a one-year average of 14.76. The next key events are the Prime Minister's G20 visit on 14 and 15 Dec and the rupee and crude reaction when markets reopen on Monday.</p>
+<p class="ctx">Nifty 50 closed at 25,921.80 (+0.79%), with the Nifty Midcap 100 up 0.13% and the Smallcap 100 down 0.40%. 100 of 146 NSE equity indices rose (68.5%), a broad advance, while 1,248 stocks advanced against 1,715 declines (41.5% advancing), a mixed reading. India VIX closed at 14.85, 1.39% lower over a week and 15.43% lower over a month, against a one-year average of 14.76. The next key events are the Prime Minister's G20 visit on 14 and 15 Dec, the market reaction on Monday to the Federal Reserve's hike and the rupee and crude moves.</p>
 <p class="srcline">Source: NSE Bhavcopy (11 Dec close)</p>
 </div>
 <div class="card">
@@ -512,8 +515,8 @@
 <div class="brief">
 <div class="bt">Today in brief</div>
 <ul>
-<li><b>Diplomacy:</b> the Prime Minister's four-nation tour (10 to 17 Dec) reaches the United States for the G20 Leaders' Summit in Miami on 14 and 15 Dec, with a possible meeting with President Trump.</li>
-<li><b>Policy:</b> the Union Cabinet's continuation of North Eastern Region schemes into the 16th Finance Commission cycle, with ₹20,000 crore initial outlay.</li>
+<li><b>Diplomacy:</b> the Prime Minister's four-nation tour (10 to 17 Dec) reaches the Miami G20 on 14 and 15 Dec; the US says no India trade deal announcement is scheduled there.</li>
+<li><b>Technology policy:</b> the Department of Telecommunications has dropped the plan to make messaging apps stop working when the registered SIM is removed, moving to a phased approach.</li>
 <li><b>AI:</b> open-weight model releases continue from China and the United States, and ICAI's AI Hackathon finale is on 18 Dec.</li>
 </ul>
 </div>
@@ -521,20 +524,20 @@
 <div class="section-head"><span class="chip" style="background:var(--bn-geo)">GEOPOLITICS</span><h2>International Relations &amp; Geopolitics</h2></div>
 <div class="spine" style="border-color:var(--bn-geo)">
 <div class="card">
-<p class="head">Prime Minister to attend the G20 Leaders' Summit in Miami on 14 and 15 Dec as part of a four-nation tour</p>
-<p class="ctx">The Ministry of External Affairs announced a tour from 10 to 17 Dec covering the Czech Republic, Canada, the United States and Belgium. Foreign Secretary Vikram Misri said the Prime Minister will speak in all three G20 sessions, his 13th G20 summit, and will present the priorities of developing countries: affordable finance, debt sustainability, access to technology, and food and energy security. The summit at Trump National Doral Miami ends on 15 Dec with the handover of the G20 chair to the United Kingdom. Sources: press reports of 8 to 11 Dec.</p>
-<p class="act">↳ <b>India impact: the summit is the setting for India-US talks on the interim trade agreement and for the Global South agenda on debt and technology access; a bilateral meeting with President Trump is possible but not officially confirmed.</b></p>
+<p class="head">Prime Minister heads to the Miami G20 on 14 and 15 Dec; US says no India trade deal announcement is scheduled</p>
+<p class="ctx">The Ministry of External Affairs announced a tour from 10 to 17 Dec covering the Czech Republic, Canada, the United States and Belgium, with the Prime Minister to speak in all three G20 sessions on affordable finance, debt sustainability, technology access and food and energy security. US Secretary of State Marco Rubio said no India trade deal announcement is scheduled at the summit, though significant progress has been made and a few more weeks of work remain. A bilateral meeting with President Trump is expected on the margins. Sources: press reports of 8 to 12 Dec.</p>
+<p class="act">↳ <b>India impact: the summit is the setting for India-US talks on the interim trade agreement and the Global South agenda; a tariff announcement is unlikely before January.</b></p>
 <div class="pill-row"><span class="pill">India</span><span class="pill">World</span></div>
 </div>
 </div>
 </div>
-<div class="section" id="bn-economy">
-<div class="section-head"><span class="chip" style="background:var(--bn-economy)">ECONOMY</span><h2>Economy &amp; Policy</h2></div>
-<div class="spine" style="border-color:var(--bn-economy)">
+<div class="section" id="bn-tech">
+<div class="section-head"><span class="chip" style="background:var(--bn-tech)">TECH &amp; AI</span><h2>Technology &amp; AI</h2></div>
+<div class="spine" style="border-color:var(--bn-tech)">
 <div class="card">
-<p class="head">Cabinet continues North Eastern Region development schemes into the 16th Finance Commission cycle with a ₹20,000 crore initial outlay</p>
-<p class="ctx">The Union Cabinet on 9 Dec approved continuing the Ministry of Development of North Eastern Region (MDoNER) central sector schemes, merging three of them into PM-DevINE 2.0. The initial outlay is ₹20,000 crore, including ₹10,000 crore of committed liabilities, and a further ₹10,000 crore can be approved in the third year, for a possible total of ₹30,000 crore. Source: government release as summarised in press reports.</p>
-<p class="act">↳ <b>India impact: the scheme funds infrastructure and social projects in the eight North Eastern states, and contractors and project-finance lenders in the region are the direct beneficiaries.</b></p>
+<p class="head">Telecom department drops mandatory SIM binding for WhatsApp and other messaging apps, and the six-hour web logout rule</p>
+<p class="ctx">After feedback from technology companies, the Department of Telecommunications has dropped the proposal that messaging apps stop working when the registered SIM is removed, and the requirement to log users out of web sessions every six hours. Platforms are now asked to apply SIM binding to the extent feasible in graded steps, in place of the earlier 31 Dec 2026 deadline. Sources: Reuters-based and other press reports of 10 Dec.</p>
+<p class="act">↳ <b>India impact: more than a billion messaging users avoid a forced change from 1 Jan 2027, while the fraud-prevention aim remains and a gradual rollout is still expected.</b></p>
 <div class="pill-row"><span class="pill">India</span></div>
 </div>
 </div>
@@ -544,15 +547,15 @@
 <div class="spine" style="border-color:var(--bn-tech)">
 <div class="card">
 <p class="head"><span class="tag">BEING BUILT</span>Anthropic's next flagship model reported delayed, with pretraining now set to start in January 2027</p>
-<p class="ctx">A model-release tracker reports that pretraining of Anthropic's next flagship model has been pushed back by at least six weeks, to January 2027. A weekly roundup for 1 to 8 Dec records no new frontier model from OpenAI or Anthropic that week.</p>
+<p class="ctx">A model-release tracker reports that pretraining of Anthropic's next flagship model has been pushed back by at least six weeks, to January 2027, and a weekly roundup records no new frontier model from OpenAI or Anthropic in the week to 8 Dec. Trackers note that a further OpenAI model has not been announced.</p>
 <p class="act">↳ <b>Relevance for finance: planning for newer models in finance workflows can assume the current generation for the next quarter.</b></p>
-<p class="srcline">Source: AI model-release tracker and weekly roundup (week of 8 Dec)</p>
+<p class="srcline">Source: AI model-release trackers (December 2026)</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">WHAT IS NEW</span>Alibaba announces Qwen4-35B-A3B, an open-weight model; Amazon releases Ergo, an open-weights reasoning model for software engineering</p>
-<p class="ctx">Alibaba announced Qwen4-35B-A3B on 4 Dec, with the weights not yet released, and Amazon released the open-weights reasoning model Ergo on 1 Dec. The same roundup lists new speech models from Cohere, Microsoft and Google.</p>
-<p class="act">↳ <b>India impact: open-weight models let Indian firms run models inside their own environment, which matters for confidential financial data.</b></p>
-<p class="srcline">Source: AI weekly roundup (week of 8 Dec)</p>
+<p class="head"><span class="tag">WHAT IS NEW</span>Alibaba's Qwen4-35B-A3B and Google's Nano Banana 3 image model arrive; OpenAI retires its GPT-5 family from the API on 11 Dec</p>
+<p class="ctx">Alibaba announced the open-weight Qwen4-35B-A3B on 4 Dec, MiniMax announced its M4 model on 3 Dec, and Nano Banana 3 shipped on 8 Dec. Trackers also list the shutdown of the gpt-5 and o3 model families in the OpenAI API on 11 Dec.</p>
+<p class="act">↳ <b>India impact: open-weight models let Indian firms run models inside their own environment, and API model retirements mean any finance automation still calling retired models needs migrating.</b></p>
+<p class="srcline">Source: AI release trackers (qcode.cc, nocode.mba)</p>
 </div>
 <div class="card">
 <p class="head"><span class="tag">COMING UP</span>ICAI AI Hackathon Season 6 grand finale on 18 Dec</p>
@@ -561,12 +564,12 @@
 <p class="srcline">Source: icai.org</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">AI TOOL OF THE DAY</span>ChatGPT (OpenAI): matching bank and ledger entries and drafting a reconciliation note</p>
-<p class="ctx"><b>Maker and use:</b> ChatGPT is an AI assistant from OpenAI that reads uploaded spreadsheets, documents and text, and drafts analysis, summaries and checks that a reviewer then verifies.</p>
-<p class="ctx"><b>Usage for a finance task (monthly bank reconciliation):</b><br>1. Export the bank statement and the ledger for the month as two spreadsheets with date, amount and narration columns.<br>2. Paste or upload both and ask for the unmatched items in a table, grouped by likely reason (timing difference, bank charge, duplicate, missing entry).<br>3. Ask for a draft reconciliation note listing each unmatched item with a suggested next step, marking guesses as assumptions.<br>4. Verify every amount against the source files and clear the exceptions in the books.<br>5. Save the prompt as a template so the next month's reconciliation starts from the same structure.</p>
-<p class="ctx"><b>Price tier:</b> a free tier and paid plans are offered; business use normally needs a paid business plan.</p>
-<p class="act">↳ <b>Caution: bank statements and ledgers are confidential, so use only an account whose data-handling terms the organisation has approved and remove account numbers and personal identifiers before uploading.</b></p>
-<p class="srcline">Source: openai.com</p>
+<p class="head"><span class="tag">AI TOOL OF THE DAY</span>Microsoft Copilot in Excel: variance analysis and draft MIS commentary</p>
+<p class="ctx"><b>Maker and use:</b> Copilot in Excel is Microsoft's AI assistant inside Excel that reads tables in a workbook, answers questions about the data, suggests formulas, highlights patterns and drafts summaries that a reviewer then verifies.</p>
+<p class="ctx"><b>Usage for a finance task (monthly budget-versus-actual variance):</b><br>1. Put actuals and budget in one Excel table with clear column headings and no merged cells.<br>2. Open Copilot from the Home tab and ask it to add a variance and variance-percent column and list the five largest unfavourable variances.<br>3. Ask for a short commentary on each large variance, marking any reason it cannot see in the data as an assumption.<br>4. Check every formula and total against the source and replace assumed reasons with confirmed ones from the business.<br>5. Save the prompts so the next month's pack starts from the same structure.</p>
+<p class="ctx"><b>Price tier:</b> paid; Copilot needs a Microsoft 365 Copilot licence in addition to a Microsoft 365 subscription.</p>
+<p class="act">↳ <b>Caution: confirm with the IT team that the tenant's data-protection settings permit finance files to be processed by Copilot, and keep restricted workbooks out of scope.</b></p>
+<p class="srcline">Source: microsoft.com</p>
 </div>
 </div>
 </div>
@@ -577,39 +580,39 @@
 <div class="section-head"><span class="chip" style="background:var(--vd-gita)">गीता</span><h2>गीता / Bhagavad Gita</h2></div>
 <div class="spine" style="border-color:var(--vd-gita)">
 <div class="card">
-<p class="head"><span class="tag">गीता 4.36</span>ज्ञान की नौका से सबसे बड़े अपराध-बोध का समुद्र भी पार हो जाता है</p>
-<p class="sk">अपि चेदसि पापेभ्यः सर्वेभ्यः पापकृत्तमः ।<br>सर्वं ज्ञानप्लवेनैव वृजिनं सन्तरिष्यसि ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अपि चेत् = यदि भी; असि = तू है; पापेभ्यः सर्वेभ्यः = सब पापियों से; पापकृत्तमः = अधिक पाप करने वाला; सर्वम् = सब; ज्ञानप्लवेन = ज्ञान की नौका से; एव = ही; वृजिनम् = पाप-समुद्र; सन्तरिष्यसि = भली-भाँति पार कर जाएगा।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> श्रीकृष्ण कहते हैं कि कोई कितना भी बड़ा अपराधी क्यों न हो, सही ज्ञान (right understanding) की नौका उसे पाप-सागर से पार करा देती है। भाव यह है कि बीते कर्म का बोझ स्थायी नहीं है; समझ बदलती है तो दिशा बदलती है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी पुरानी भूल पर बार-बार लौटने के बजाय यह लिखना कि उससे क्या सीखा और अब कौन-सा एक कदम अलग रखना है।</p>
+<p class="head"><span class="tag">गीता 2.11</span>जो बीत चुका या जो अनिवार्य है, उस पर पण्डित शोक नहीं करते</p>
+<p class="sk">अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे ।<br>गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अशोच्यान् = जिनके लिए शोक उचित नहीं; अन्वशोचः = तू शोक करता है; त्वम् = तू; प्रज्ञावादान् = ज्ञान की बातें; च भाषसे = और बोलता है; गतासून् = जिनके प्राण चले गए; अगतासून् = जिनके प्राण नहीं गए; च = और; न अनुशोचन्ति = शोक नहीं करते; पण्डिताः = ज्ञानीजन।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> श्रीकृष्ण अर्जुन से कहते हैं कि समझदार व्यक्ति उस बात पर विलाप नहीं करता जो हाथ से निकल चुकी है। यह शोक (grief) और पछतावे (regret) का सीधा उत्तर है: जो हो चुका उस पर मन को बाँधे रखने से वर्तमान का कर्तव्य छूट जाता है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी बीती बात पर मन लौटे तो पूछना कि क्या आज उसमें कोई कदम उठाया जा सकता है; यदि नहीं, तो उसे यहीं छोड़कर अगला काम चुनना।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 9.30</span>जो सच्चे मन से लौट आए, उसे साधु ही माना जाए</p>
-<p class="sk">अपि चेत्सुदुराचारो भजते मामनन्यभाक् ।<br>साधुरेव स मन्तव्यः सम्यग्व्यवसितो हि सः ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अपि चेत् = यदि भी; सुदुराचारः = अत्यन्त दुराचारी; भजते = भजता है; माम् = मुझे; अनन्यभाक् = अनन्य भाव से; साधुः एव = साधु ही; सः = वह; मन्तव्यः = मानना चाहिए; सम्यक् = भली-भाँति; व्यवसितः = निश्चय वाला; हि = क्योंकि।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> यहाँ कर्म के इतिहास से अधिक वर्तमान का निश्चय (resolve) महत्त्वपूर्ण बताया गया है। जिसने सच्चे मन से दिशा बदल ली, उसे उसके अतीत के आधार पर स्थायी रूप से दोषी ठहराना इस श्लोक की भावना के विपरीत है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> अपने या किसी और के पुराने दोष पर अन्तिम निर्णय देने से पहले यह देखना कि आज की दिशा क्या है।</p>
+<p class="head"><span class="tag">गीता 2.14</span>सुख-दुःख आते-जाते हैं, उन्हें सहना सीखो</p>
+<p class="sk">मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः ।<br>आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">मात्रास्पर्शाः = इन्द्रियों के विषयों से संयोग; कौन्तेय = हे अर्जुन; शीतोष्णसुखदुःखदाः = सर्दी-गर्मी, सुख-दुःख देने वाले; आगमापायिनः = आने-जाने वाले; अनित्याः = अस्थायी; तान् = उन्हें; तितिक्षस्व = सहन कर; भारत = हे भरतवंशी।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> गीता बताती है कि अनुकूल और प्रतिकूल अनुभव, दोनों आते और जाते हैं। इन्हें सहने का अभ्यास (tolerance) ही मन को स्थिर करता है। जब कोई भावना स्थायी लगे, तब यह श्लोक याद दिलाता है कि वह भी गुज़र जाने वाली है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी तीव्र भाव के क्षण में मन ही मन कहना कि यह भी गुज़रेगा, और उसके उतरने तक कोई बड़ा निर्णय टाल देना।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 18.66</span>शरणागति से शोक का भार उतरता है</p>
-<p class="sk">सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज ।<br>अहं त्वां सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">सर्वधर्मान् = सब आश्रयों को; परित्यज्य = छोड़कर; माम् एकम् = केवल मेरी; शरणम् = शरण में; व्रज = आ; अहम् = मैं; त्वाम् = तुझे; सर्वपापेभ्यः = सब पापों से; मोक्षयिष्यामि = मुक्त कर दूँगा; मा शुचः = शोक मत कर।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> गीता का समापन-उपदेश: जब मनुष्य अपने बल, तर्क और आत्म-निन्दा के सभी सहारे छोड़कर ईश्वर की शरण लेता है, तब शोक और ग्लानि का भार हल्का होता है। यह कर्तव्य छोड़ने का नहीं, कर्तापन का बोझ उतारने का आमन्त्रण है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> दिन के अन्त में थोड़ी देर रुककर दिन की भूलें और चिन्ताएँ मन ही मन सौंप देना और अगली सुबह नए सिरे से आरम्भ करना।</p>
+<p class="head"><span class="tag">गीता 2.56</span>दुःख में उद्विग्न न होना, सुख में लालसा न रखना, यही स्थिर बुद्धि है</p>
+<p class="sk">दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः ।<br>वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">दुःखेषु = दुःखों में; अनुद्विग्नमनाः = जिसका मन विचलित नहीं होता; सुखेषु = सुखों में; विगतस्पृहः = इच्छा-रहित; वीतरागभयक्रोधः = राग, भय और क्रोध से मुक्त; स्थितधीः = स्थिर बुद्धि वाला; मुनिः = मननशील; उच्यते = कहा जाता है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> स्थितप्रज्ञ (steady wisdom) का लक्षण यह है कि बाहर की घटनाएँ भीतर की शान्ति को नहीं हिलातीं। यहाँ शान्ति का अर्थ भावनाओं का अभाव नहीं, बल्कि राग, भय और क्रोध की पकड़ का ढीला होना है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> दिन में एक बार देखना कि किस बात से मन सबसे अधिक हिला, और उसमें राग, भय या क्रोध में से कौन-सा काम कर रहा था।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 12.13</span>द्वेष-रहित, मैत्री और करुणा से भरा मन प्रिय है</p>
-<p class="sk">अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।<br>निर्ममो निरहङ्कारः समदुःखसुखः क्षमी ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अद्वेष्टा = द्वेष न रखने वाला; सर्वभूतानाम् = सब प्राणियों से; मैत्रः = मित्र-भाव वाला; करुणः = दयालु; एव च = और भी; निर्ममः = ममता-रहित; निरहङ्कारः = अहंकार-रहित; समदुःखसुखः = सुख-दुःख में सम; क्षमी = क्षमाशील।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> भक्त के लक्षणों में सबसे पहले द्वेष का अभाव, मैत्री और करुणा गिनाई गई हैं। यही गुण प्रेम (love) का व्यावहारिक रूप हैं: दूसरे के प्रति कोमलता और स्वयं के प्रति भी क्षमाशीलता।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> दिन में एक व्यक्ति के प्रति मन की कठोरता पहचानकर उसकी जगह एक दयालु शब्द या कार्य चुनना।</p>
+<p class="head"><span class="tag">गीता 2.70</span>समुद्र की तरह, जिसमें इच्छाएँ समाकर भी उसे विचलित नहीं करतीं</p>
+<p class="sk">आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत् ।<br>तद्वत्कामा यं प्रविशन्ति सर्वे स शान्तिमाप्नोति न कामकामी ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">आपूर्यमाणम् = भरता हुआ; अचलप्रतिष्ठम् = अचल स्थित; समुद्रम् = समुद्र में; आपः = जल; प्रविशन्ति = प्रवेश करते हैं; यद्वत् = जैसे; तद्वत् = वैसे; कामाः = इच्छाएँ; यम् = जिसमें; सर्वे = सब; सः = वह; शान्तिम् आप्नोति = शान्ति पाता है; न कामकामी = इच्छाओं के पीछे दौड़ने वाला नहीं।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> नदियाँ समुद्र में गिरती रहती हैं और वह अपनी मर्यादा में रहता है। इसी प्रकार जिसका मन इच्छाओं के आने पर भी उनके पीछे नहीं बहता, उसे शान्ति (peace) मिलती है। शान्ति इच्छाओं को पूरा करने से नहीं, उनसे बहे न जाने से आती है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> कोई नई इच्छा उठे तो तुरन्त पूरी करने के बजाय चौबीस घण्टे रुककर देखना कि वह तब भी उतनी ही प्रबल है या नहीं।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 6.5</span>मन ही मित्र है और मन ही शत्रु</p>
-<p class="sk">उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।<br>आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">उद्धरेत् = ऊपर उठाए; आत्मना = अपने द्वारा; आत्मानम् = स्वयं को; न अवसादयेत् = गिराए नहीं; आत्मा एव = मन ही; हि = निश्चय ही; आत्मनः बन्धुः = अपना मित्र; रिपुः = शत्रु।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> अपना उद्धार स्वयं करना है; स्वयं को आत्म-निन्दा में गिराना नहीं है। मन का झुकाव अपनी ओर कठोर हो तो वह शत्रु जैसा काम करता है, और सहायक हो तो मित्र जैसा। ग्लानि से सुधार तभी निकलता है जब मन स्वयं का मित्र बने।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> अपने आप से वही वाक्य कहना जो किसी निकट मित्र से कहा जाता, कठोर पर ईमानदार और सुधार की ओर इशारा करता हुआ।</p>
+<p class="head"><span class="tag">गीता 6.35</span>चंचल मन अभ्यास और वैराग्य से वश में होता है</p>
+<p class="sk">असंशयं महाबाहो मनो दुर्निग्रहं चलम् ।<br>अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">असंशयम् = निःसन्देह; महाबाहो = हे महाबाहु; मनः = मन; दुर्निग्रहम् = कठिनाई से वश में होने वाला; चलम् = चंचल; अभ्यासेन = अभ्यास से; तु = परन्तु; कौन्तेय = हे अर्जुन; वैराग्येण = वैराग्य से; च = और; गृह्यते = वश में किया जाता है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> अर्जुन के सन्देह को श्रीकृष्ण स्वीकार करते हैं कि मन चंचल है और उसे वश में करना कठिन है। फिर दो उपाय बताते हैं: निरन्तर अभ्यास (practice) और आसक्ति से हटने का भाव (detachment)। शान्ति एक दिन का परिणाम नहीं, दोहराए गए अभ्यास का फल है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> रोज़ एक निश्चित समय पर पाँच मिनट शान्त बैठकर साँस गिनना, और मन भटके तो बिना झुँझलाए लौट आना।</p>
 </div>
 </div>
 </div>
@@ -617,85 +620,85 @@
 <div class="section-head"><span class="chip" style="background:var(--vd-bhag)">भागवतम्</span><h2>श्रीमद्भागवतम् / Shrimad Bhagavatam</h2></div>
 <div class="spine" style="border-color:var(--vd-bhag)">
 <div class="card">
-<p class="head"><span class="tag">भागवत 1.2.6</span>वही धर्म श्रेष्ठ है जिससे मन पूर्ण प्रसन्न हो</p>
-<p class="sk">स वै पुंसां परो धर्मो यतो भक्तिरधोक्षजे ।<br>अहैतुक्यप्रतिहता ययात्मा सुप्रसीदति ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">सः वै = वही; पुंसाम् = मनुष्यों का; परः धर्मः = श्रेष्ठ धर्म; यतः = जिससे; भक्तिः = भक्ति; अधोक्षजे = इन्द्रियातीत भगवान् में; अहैतुकी = कामना-रहित; अप्रतिहता = बाधा-रहित; यया = जिससे; आत्मा = मन; सुप्रसीदति = भली-भाँति प्रसन्न होता है।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> भागवत का आरम्भिक सूत्र: श्रेष्ठ धर्म वह है जो बिना किसी स्वार्थ (अहैतुकी) और बिना बाधा के भक्ति जगाए, क्योंकि उसी से मन सच्ची प्रसन्नता (contentment) पाता है। प्रेम का शुद्ध रूप वही है जिसमें बदले की माँग न हो।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी एक सम्बन्ध या कार्य को आज बिना किसी बदले की अपेक्षा के निभाकर देखना।</p>
+<p class="head"><span class="tag">भागवत 1.2.8</span>जिस धर्म-पालन से भगवत्-कथा में रुचि न जागे, वह केवल श्रम है</p>
+<p class="sk">धर्मः स्वनुष्ठितः पुंसां विष्वक्सेनकथासु यः ।<br>नोत्पादयेद्यदि रतिं श्रम एव हि केवलम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">धर्मः = धर्म; स्वनुष्ठितः = भली-भाँति आचरित; पुंसाम् = मनुष्यों का; विष्वक्सेनकथासु = भगवान् की कथाओं में; यः = जो; न उत्पादयेत् = उत्पन्न न करे; यदि = यदि; रतिम् = रुचि; श्रमः एव = केवल परिश्रम; हि केवलम् = निश्चय ही केवल।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> भागवत का मापदण्ड यह है कि कोई भी साधना या कर्तव्य तभी सार्थक है जब वह भीतर रुचि और शान्ति जगाए। यदि सब कुछ ठीक करने पर भी भीतर खालीपन और बेचैनी रहे, तो यह श्लोक दिशा पर पुनर्विचार का संकेत देता है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> अपने किसी नियमित कार्य या अभ्यास पर पूछना कि वह मुझे शान्त और जीवन्त बना रहा है या केवल थका रहा है।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवत 1.2.17</span>कथा का श्रवण हृदय में बैठे अशुभ को धो देता है</p>
-<p class="sk">शृण्वतां स्वकथाः कृष्णः पुण्यश्रवणकीर्तनः ।<br>हृद्यन्तःस्थो ह्यभद्राणि विधुनोति सुहृत्सताम् ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">शृण्वताम् = सुनने वालों के; स्वकथाः = अपनी कथाएँ; कृष्णः = श्रीकृष्ण; पुण्यश्रवणकीर्तनः = जिनका श्रवण-कीर्तन पुण्यकारी है; हृदि अन्तःस्थः = हृदय के भीतर स्थित; अभद्राणि = अशुभ वासनाएँ; विधुनोति = धो देते हैं; सुहृत् सताम् = सज्जनों के मित्र।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> सुनना (श्रवण) केवल जानकारी नहीं, शुद्धि की प्रक्रिया है: जो बात हृदय में उतरती है, वह भीतर की मैल को धीरे-धीरे धोती है। मन की ग्लानि और कठोरता भी बार-बार सही बात सुनने से कम होती है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> दिन में दस मिनट कोई शान्त करने वाली कथा या पाठ बिना फ़ोन के सुनना।</p>
+<p class="head"><span class="tag">भागवत 1.2.11</span>सत्य एक है, ज्ञानी उसे ब्रह्म, परमात्मा और भगवान् कहते हैं</p>
+<p class="sk">वदन्ति तत्तत्त्वविदस्तत्त्वं यज्ज्ञानमद्वयम् ।<br>ब्रह्मेति परमात्मेति भगवानिति शब्द्यते ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">वदन्ति = कहते हैं; तत्तत्त्वविदः = तत्त्व को जानने वाले; तत्त्वम् = परम सत्य; यत् ज्ञानम् अद्वयम् = जो अद्वितीय ज्ञान है; ब्रह्म इति = ब्रह्म; परमात्मा इति = परमात्मा; भगवान् इति = भगवान्; शब्द्यते = कहा जाता है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> तत्त्वज्ञ कहते हैं कि परम सत्य अद्वितीय (non-dual) ज्ञान है, जिसे साधक की दृष्टि के अनुसार ब्रह्म, परमात्मा या भगवान् कहा जाता है। यह श्लोक बताता है कि अलग-अलग नाम और मार्ग एक ही सत्य की ओर संकेत करते हैं।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी भिन्न विचार या मार्ग वाले व्यक्ति से मिलते समय पहले यह खोजना कि वह किस साझा सत्य की ओर इशारा कर रहा है।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवत 1.2.21</span>भीतर की गाँठ और संशय कटते हैं</p>
-<p class="sk">भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः ।<br>क्षीयन्ते चास्य कर्माणि दृष्ट एवात्मनीश्वरे ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">भिद्यते = टूटती है; हृदयग्रन्थिः = हृदय की गाँठ; छिद्यन्ते = कटते हैं; सर्वसंशयाः = सब संशय; क्षीयन्ते = क्षीण होते हैं; च अस्य कर्माणि = और इसके कर्म-बन्धन; दृष्टे एव = देख लेने पर ही; आत्मनि ईश्वरे = अपने भीतर के ईश्वर के।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> जब मनुष्य को अपने भीतर के परम सत्य का बोध होता है, तब अहंकार और “मैं कर्ता हूँ” की गाँठ ढीली पड़ती है, संशय कटते हैं और पुराने कर्मों का बोझ घटता है। ग्लानि का एक बड़ा कारण यही कर्तापन की गाँठ है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी चिन्ता या दोष-भावना पर पूछना: इसमें कितना सचमुच मेरे हाथ में था और कितना परिस्थितियों में।</p>
+<p class="head"><span class="tag">भागवत 1.2.20</span>प्रसन्न मन में भगवत्-तत्त्व का ज्ञान प्रकट होता है</p>
+<p class="sk">एवं प्रसन्नमनसो भगवद्भक्तियोगतः ।<br>भगवत्तत्त्वविज्ञानं मुक्तसङ्गस्य जायते ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">एवम् = इस प्रकार; प्रसन्नमनसः = प्रसन्न मन वाले का; भगवद्भक्तियोगतः = भक्ति-योग से; भगवत्तत्त्वविज्ञानम् = भगवान् के तत्त्व का विशेष ज्ञान; मुक्तसङ्गस्य = आसक्ति से मुक्त का; जायते = उत्पन्न होता है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> जब मन प्रसन्न और आसक्ति से मुक्त होता है, तब सत्य की समझ स्पष्ट होती है। अर्थात् स्पष्ट दृष्टि (clarity) शान्त मन से आती है, उद्विग्न मन से नहीं।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> कोई कठिन निर्णय लेने से पहले कुछ देर शान्त होकर मन को हल्का करना, क्योंकि स्पष्टता उसी स्थिति में बनती है।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवत 3.25.15</span>चित्त ही बन्धन भी है और मुक्ति भी</p>
-<p class="sk">चेतः खल्वस्य बन्धाय मुक्तये चात्मनो मतम् ।<br>गुणेषु सक्तं बन्धाय रतं वा पुंसि मुक्तये ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">चेतः = चित्त; खलु = निश्चय ही; अस्य = इस जीव के; बन्धाय = बन्धन के लिए; मुक्तये = मुक्ति के लिए; आत्मनः मतम् = माना गया है; गुणेषु सक्तम् = विषयों में आसक्त; बन्धाय = बन्धन; रतम् = अनुरक्त; पुंसि = परमपुरुष में; मुक्तये = मुक्ति।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> कपिल मुनि माता देवहूति से कहते हैं: बन्धन और मुक्ति दोनों का कारण चित्त ही है। वही चित्त विषयों में चिपके तो बाँधता है, और परमात्मा (सर्वोच्च प्रेम) में लगे तो छुड़ाता है। प्रेम की दिशा तय करती है कि वह बन्धन बनेगा या मुक्ति।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> दिन में दो बार देखना कि मन किस चीज़ से चिपका हुआ है और क्या उसकी जगह कोई ऊँचा लक्ष्य रखा जा सकता है।</p>
+<p class="head"><span class="tag">भागवत 3.25.16</span>अहंकार और ममता से उपजे मल हटने पर मन शुद्ध और सम हो जाता है</p>
+<p class="sk">अहंममाभिमानोत्थैः कामलोभादिभिर्मलैः ।<br>वीतं यदा मनः शुद्धमदुःखमसुखं समम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अहंममाभिमानोत्थैः = “मैं” और “मेरा” के अभिमान से उपजे; कामलोभादिभिः = काम, लोभ आदि; मलैः = मलों से; वीतम् = रहित; यदा = जब; मनः = मन; शुद्धम् = शुद्ध; अदुःखम् असुखम् = न दुःख, न सुख; समम् = सम।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> कपिल मुनि बताते हैं कि मन की अशान्ति का मूल “मैं” और “मेरा” का अभिमान है, जिससे काम और लोभ जैसे मल उठते हैं। जब ये हटते हैं, तब मन शुद्ध और सम (equanimous) हो जाता है, जो सुख-दुःख के झोंकों से डगमगाता नहीं।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी बेचैनी पर देखना कि उसके पीछे कौन-सा “मेरा” (मेरी राय, मेरी छवि, मेरा लाभ) पकड़ा हुआ है।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवत 3.25.25</span>सत्संग से कथाएँ रस देती हैं और श्रद्धा, रुचि, भक्ति क्रम से आती है</p>
-<p class="sk">सतां प्रसङ्गान्मम वीर्यसंविदो भवन्ति हृत्कर्णरसायनाः कथाः ।<br>तज्जोषणादाश्वपवर्गवर्त्मनि श्रद्धा रतिर्भक्तिरनुक्रमिष्यति ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">सताम् = साधुओं के; प्रसङ्गात् = संग से; मम = मेरे; वीर्यसंविदः = पराक्रम का बोध कराने वाली; भवन्ति = होती हैं; हृत्कर्णरसायनाः = हृदय और कानों को रस देने वाली; कथाः = कथाएँ; तज्जोषणात् = उनके सेवन से; आशु = शीघ्र; अपवर्गवर्त्मनि = मोक्ष-मार्ग में; श्रद्धा रतिः भक्तिः = श्रद्धा, रुचि और भक्ति; अनुक्रमिष्यति = क्रम से होगी।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> कपिल मुनि बताते हैं कि अच्छे लोगों के संग में सुनी बातों से पहले श्रद्धा (faith), फिर रुचि और फिर भक्ति (प्रेम) उगती है। प्रेम एकाएक नहीं आता; वह संग, श्रवण और अभ्यास के क्रम से पनपता है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> सप्ताह में एक बार किसी ऐसे व्यक्ति के साथ समय बिताना जिसके संग से मन शान्त और ऊँचा रहता हो।</p>
+<p class="head"><span class="tag">भागवत 3.25.20</span>आसक्ति सबसे अटूट बन्धन है, वही सत्संग में लगे तो मुक्ति का द्वार</p>
+<p class="sk">प्रसङ्गमजरं पाशमात्मनः कवयो विदुः ।<br>स एव साधुषु कृतो मोक्षद्वारमपावृतम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">प्रसङ्गम् = आसक्ति; अजरम् = जो जीर्ण नहीं होता; पाशम् = बन्धन; आत्मनः = जीव का; कवयः = ज्ञानीजन; विदुः = जानते हैं; सः एव = वही; साधुषु कृतः = साधुओं में लगाया गया; मोक्षद्वारम् = मुक्ति का द्वार; अपावृतम् = खुला हुआ।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> कपिल मुनि कहते हैं कि आसक्ति अत्यन्त दृढ़ बन्धन है, पर वही आसक्ति जब अच्छे लोगों और ऊँचे विचारों की ओर मुड़ती है तो मुक्ति का द्वार खोल देती है। मन की पकड़ को मिटाना कठिन है, पर उसकी दिशा बदली जा सकती है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी बीती बात से चिपके मन को उसी ऊर्जा से किसी शान्त, ऊँचे संग या सार्थक काम की ओर मोड़ना।</p>
 </div>
 </div>
 </div>
 <div class="section" id="v-mind">
-<div class="section-head"><span class="chip" style="background:var(--vd-mind)">मन / Mind</span><h2>मन का विश्लेषण / Mind: Guilt and Love</h2></div>
+<div class="section-head"><span class="chip" style="background:var(--vd-mind)">मन / Mind</span><h2>मन का विश्लेषण / Mind: Regret and Serenity</h2></div>
 <div class="spine" style="border-color:var(--vd-mind)">
 <div class="card">
-<p class="head"><span class="tag">नकारात्मक भाव / Negative emotion</span>अपराध-बोध (Guilt)</p>
-<p class="ctx"><b>परिभाषा / Definition</b><br>अपराध-बोध (Guilt) वह पीड़ादायक भाव है जो तब उठता है जब व्यक्ति मानता है कि उसने अपने ही मूल्यों के विरुद्ध कुछ किया, या कुछ करना छोड़ दिया, और उससे किसी को चोट पहुँची। इसका केन्द्र कार्य है, व्यक्ति नहीं: “मैंने गलत किया”, न कि “मैं गलत हूँ”।<br><i>In short: guilt is the pain of having acted against my own values.</i></p>
-<p class="ctx"><b>मूल कारण और मन की कार्य-प्रणाली / Root Cause &amp; Mechanism</b><br>मन अपने मूल्यों और आचरण के बीच अन्तर को खटकने वाले संकेत की तरह पकड़ता है, ताकि सम्बन्ध और विश्वास सुरक्षित रहें। जब सुधार का रास्ता नहीं दिखता या भूल बार-बार याद की जाती है, तब यही संकेत मन में चक्कर (rumination) बन जाता है।<br><i>In short: guilt is the mind's alarm that conduct and values have drifted apart.</i></p>
-<p class="ctx"><b>ट्रिगर बिन्दु / Triggering Points</b><br>किसी को चोट पहुँचाना, वादा तोड़ना, अपेक्षा पूरी न कर पाना, किसी दूसरे की सफलता या कष्ट देखकर “मैं और कर सकता था” लगना, थकान, देर रात का अकेलापन और अचानक मिली कोई सूचना।<br><i>In short: broken promises, hurting someone, fatigue and late-night solitude trigger guilt.</i></p>
-<p class="ctx"><b>हानि / Harms</b><br>निर्णय उलझते हैं (over-compensation), नींद और भूख बिगड़ती है, व्यक्ति अत्यधिक माफ़ी माँगने या बचने लगता है, सम्बन्धों में सहजता घटती है, और बिना सुधार का अपराध-बोध उदासी और थकान में बदल सकता है।<br><i>In short: unresolved guilt drains sleep, energy and ease in relationships.</i></p>
-<p class="ctx"><b>समाधान / Solution</b><br>स्पष्ट पूछना कि वास्तव में क्या हुआ और मेरी कितनी ज़िम्मेदारी थी, फिर यदि चोट पहुँची है तो सीधा और संक्षिप्त सुधार करना (माफ़ी, क्षतिपूर्ति या आगे का बदलाव) और उसके बाद उस घटना को एक पाठ की तरह रख देना। यदि भाव हफ्तों तक भारी बना रहे तो किसी भरोसेमन्द व्यक्ति या विशेषज्ञ से बात करना ठीक है।<br><i>In short: own the share, repair concretely, then let the lesson stand instead of the verdict.</i></p>
-<details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra"><p class="ctx"><b>यह कैसे दिखता है / How It Shows Up</b><br>विचार: “मुझे वैसा नहीं करना चाहिए था”; शरीर: सीने या पेट में भारीपन; वाणी: बार-बार सफ़ाई या माफ़ी; व्यवहार: उस व्यक्ति से बचना या ज़रूरत से ज़्यादा उपहार/सेवा देना।<br><i>In short: guilt shows as replaying, heaviness, over-apology and avoidance.</i></p>
-<p class="ctx"><b>पक्षपात और भ्रान्तियाँ / Biases &amp; Fallacies</b><br>पश्चदृष्टि पक्षपात (hindsight bias: “मुझे पहले से पता था”), व्यक्तिकरण (personalisation), और अत्यधिक ज़िम्मेदारी लेना (inflated responsibility)।<br><i>In short: hindsight bias and inflated responsibility make guilt heavier than the facts warrant.</i></p>
-<p class="ctx"><b>लाभ / Benefits and Adaptive Function</b><br>स्वस्थ अपराध-बोध नैतिक दिशा-सूचक है: यह क्षमा माँगने, सुधार करने और सम्बन्ध बचाने की ओर धकेलता है। जून टैंग्नी (June Tangney) के शोध में अपराध-बोध की प्रवृत्ति सुधारात्मक कार्य से और शर्म की प्रवृत्ति पीछे हटने से जुड़ी दिखी।<br><i>In short: healthy guilt points toward repair; shame points toward hiding.</i></p>
-<p class="ctx"><b>उदाहरण / Worked Example</b><br>एक व्यक्ति ने व्यस्तता में एक मित्र का फ़ोन कई दिन अनुत्तरित छोड़ा और रात भर स्वयं को कोसता रहा। पुनः देखने पर: उसने अगली सुबह संक्षेप में माफ़ी माँगी, बात करने का समय तय किया और इस पर आगे से एक साप्ताहिक समय रखा। भाव हल्का हुआ, सम्बन्ध मज़बूत हुआ।<br><i>In short: a short, concrete repair beats a night of self-blame.</i></p>
-<p class="ctx"><b>मिलते-जुलते भाव / Look-alikes</b><br>शर्म (shame) स्वयं को दोषी ठहराती है; पछतावा (regret) विकल्प के चूक जाने का दुःख है, जिसमें किसी को चोट नहीं भी हो सकती; ग्लानि का एक रूप “आत्म-दण्ड” है जो सुधार के बिना केवल कष्ट देता है।<br><i>In short: guilt concerns an act, shame concerns the self, regret concerns a missed option.</i></p>
-<p class="ctx"><b>कब उचित है / When It Is Legitimate</b><br>जब वास्तविक चोट या मूल्य-उल्लंघन हुआ हो। कसौटी: क्या यह भाव मुझे सुधार और क्षमा-याचना की ओर ले जा रहा है, या केवल भीतर घुमा रहा है?<br><i>In short: the test is whether the feeling produces repair or only rumination.</i></p>
-<p class="ctx"><b>दोबारा लौटने पर / Relapse Plan</b><br>जब वही भाव लौटे तो पहले उसे स्वीकारें (acknowledge), यदि कुछ सुधार बाकी हो तो वह करें (repair), और फिर एक छोटा व्यवहारगत बदलाव चुनें (adjust)।<br><i>In short: acknowledge, repair, adjust.</i></p>
-<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक (Stoic): मार्कस ऑरेलियस के अनुसार भूल को स्वीकार कर आगे का आचरण सुधारना ही उत्तर है। सद्गुण-नीति (Virtue Ethics): चरित्र आदत से बनता है, एक भूल से नहीं। वेदान्त (Vedantic): गीता 4.36 ज्ञान की नौका से पाप-सागर पार होने की बात कहती है, और गीता 6.5 मन को अपना मित्र बनाने की।<br><i>In short: Stoic, virtue and Vedantic lenses all point to repair and learning, not self-punishment.</i></p>
-<p class="ctx"><b>सामान्य भूलें और मिथक / Common Mistakes &amp; Myths</b><br>मिथक: जितना कष्ट, उतना प्रायश्चित; मिथक: अपराध-बोध न होना हल्कापन है; भूल: माफ़ी माँगने के बजाय बार-बार स्पष्टीकरण देना।<br><i>In short: suffering is not repair.</i></p>
-<p class="ctx"><b>दूसरों में पहचान / Seeing It in Others</b><br>अत्यधिक माफ़ी, बार-बार उपहार, किसी विषय पर अचानक चुप्पी या रक्षात्मक गुस्सा।<br><i>In short: over-apology and sudden defensiveness can signal guilt.</i></p>
-<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) मैंने वास्तव में क्या किया, और उसमें से कितना मेरी ज़िम्मेदारी है? 2) यदि यही बात किसी मित्र ने की होती, तो मैं उसे क्या सुधार सुझाता?<br><i>In short: separating fact from verdict is the first step.</i></p>
-<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>रोज़ पाँच मिनट: एक भारी विचार को तथ्य के रूप में लिखना, उसके सामने “सुधार की एक छोटी कार्रवाई” लिखना, और उसे अगले दिन तक पूरा करना।<br><i>In short: one fact, one small repair, done within a day.</i></p>
+<p class="head"><span class="tag">नकारात्मक भाव / Negative emotion</span>पछतावा (Regret)</p>
+<p class="ctx"><b>परिभाषा / Definition</b><br>पछतावा (Regret) वह पीड़ा है जो तब उठती है जब मन सोचता है कि कोई और चुनाव करने पर परिणाम बेहतर होता। इसका केन्द्र “यदि मैंने अलग किया होता” वाला तुलनात्मक विचार (counterfactual thinking) है।<br><i>In short: regret is the pain of imagining a better outcome from a different choice.</i></p>
+<p class="ctx"><b>मूल कारण और मन की कार्य-प्रणाली / Root Cause &amp; Mechanism</b><br>मन भविष्य के निर्णय सुधारने के लिए बीते निर्णयों का पुनरीक्षण करता है, ताकि वही भूल न दोहराई जाए। जब वह पुनरीक्षण बदलने योग्य बात पर नहीं, बदल चुकी बात पर अटक जाता है, तब वह चिन्तन-चक्र (rumination) बन जाता है। नील रोज़ (Neal Roese) के शोध में प्रतितथ्यात्मक सोच सीखने में सहायक भी दिखी और दुःखदायी भी।<br><i>In short: regret is a learning signal that turns into a loop when it dwells on what cannot change.</i></p>
+<p class="ctx"><b>ट्रिगर बिन्दु / Triggering Points</b><br>दूसरों की सफलता से तुलना, कोई मौक़ा चूक जाना, धन या समय का नुक़सान, किसी सम्बन्ध में अनकही बात, थकान और रात का अकेलापन, और अचानक मिली कोई सूचना।<br><i>In short: comparison, missed chances, fatigue and night-time quiet often trigger regret.</i></p>
+<p class="ctx"><b>हानि / Harms</b><br>अतीत में अटकने से वर्तमान का ध्यान घटता है, निर्णय डर के कारण टलते हैं (decision paralysis), नींद और उत्साह घटते हैं, और बीते निर्णय की भरपाई के लिए जोखिम भरे दाँव लगाने की प्रवृत्ति बनती है।<br><i>In short: dwelling on the past drains attention, sleep and decision quality.</i></p>
+<p class="ctx"><b>समाधान / Solution</b><br>पहले उस निर्णय को उसी समय की जानकारी के आधार पर परखना, फिर एक बात लिखना जो अगली बार अलग की जाएगी, और यदि कोई भरपाई सम्भव हो तो एक छोटा कदम उसी सप्ताह उठाना। बाक़ी हिस्से को बदलने योग्य न मानकर छोड़ देना। यदि भाव हफ्तों तक भारी बना रहे तो किसी भरोसेमन्द व्यक्ति या विशेषज्ञ से बात करना सहायक होता है।<br><i>In short: judge the choice by what was known then, extract one lesson, take one repair step, and let the rest go.</i></p>
+<details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra"><p class="ctx"><b>यह कैसे दिखता है / How It Shows Up</b><br>विचार: “काश…”; शरीर: सीने में भारीपन, नींद में बाधा; वाणी: बार-बार वही कथा दोहराना; व्यवहार: पुराने निर्णय को बार-बार खँगालना या नए निर्णय से बचना।<br><i>In short: replaying, “if only” phrases and avoiding new decisions are early signs.</i></p>
+<p class="ctx"><b>पक्षपात और भ्रान्तियाँ / Biases &amp; Fallacies</b><br>पश्चदृष्टि पक्षपात (hindsight bias: “यह तो साफ़ था”), परिणाम-पक्षपात (outcome bias: अच्छे निर्णय को बुरे परिणाम से आँकना), और डूबी लागत भ्रान्ति (sunk cost fallacy)।<br><i>In short: hindsight and outcome bias make past choices look worse than they were.</i></p>
+<p class="ctx"><b>लाभ / Benefits and Adaptive Function</b><br>स्वस्थ पछतावा सीख, क्षमा-याचना और बेहतर योजना की ओर ले जाता है। थॉमस गिलोविच और विक्टोरिया मेडवेक (Gilovich and Medvec, 1995) के अध्ययन में दीर्घकाल में लोगों को अधिक पछतावा उन कार्यों का रहा जो उन्होंने नहीं किए, उनकी तुलना में जो किए।<br><i>In short: regret is useful when it teaches; long-run regret often concerns what was not tried.</i></p>
+<p class="ctx"><b>उदाहरण / Worked Example</b><br>एक व्यक्ति ने बरसों पहले एक अवसर इसलिए छोड़ा कि उसे जोखिम बड़ा लगा, और अब उसी क्षेत्र में दूसरों को आगे देखकर रातों को सोचता है। पुनः देखने पर: उसने लिखा कि तब कौन-सी जानकारी थी, आज उस क्षेत्र में एक छोटा कदम (एक कोर्स या एक बातचीत) उठाया, और बाक़ी को अतीत मान लिया।<br><i>In short: a small step in the present converts regret into movement.</i></p>
+<p class="ctx"><b>मिलते-जुलते भाव / Look-alikes</b><br>अपराध-बोध (guilt) किसी को चोट पहुँचाने से जुड़ा है; शर्म (shame) स्वयं को दोषी ठहराती है; शोक (grief) हानि पर दुःख है; पछतावा चुने हुए रास्ते की तुलना से उपजता है।<br><i>In short: guilt is about harm, shame about the self, regret about the road not taken.</i></p>
+<p class="ctx"><b>कब उचित है / When It Is Legitimate</b><br>जब निर्णय सचमुच उपलब्ध जानकारी के विरुद्ध या लापरवाही से लिया गया हो। कसौटी: क्या यह भाव कोई ठोस अगला कदम सुझा रहा है, या केवल घुमा रहा है?<br><i>In short: the test is whether regret yields a next step or only a loop.</i></p>
+<p class="ctx"><b>दोबारा लौटने पर / Relapse Plan</b><br>जब वही विचार लौटे तो पहचानें कि यह पुराना चक्र है (acknowledge), उसमें कोई सुधार-योग्य बात हो तो करें (repair), और एक छोटा बदलाव अगले निर्णय में जोड़ें (adjust)।<br><i>In short: acknowledge, repair, adjust.</i></p>
+<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक (Stoic): एपिक्टेटस के अनुसार जो हमारे वश में नहीं, उस पर दुःख अनावश्यक है। सद्गुण-नीति (Virtue Ethics): चरित्र आगे के चुनावों से बनता है। वेदान्त (Vedantic): गीता 2.11 बीते पर शोक न करने की बात कहती है और गीता 2.14 सुख-दुःख को आने-जाने वाला बताती है।<br><i>In short: Stoic, virtue and Vedantic lenses all turn attention from the past to the next choice.</i></p>
+<p class="ctx"><b>सामान्य भूलें और मिथक / Common Mistakes &amp; Myths</b><br>मिथक: जितना पछतावा, उतनी सीख; मिथक: पछतावा न होना लापरवाही है; भूल: आज की जानकारी से कल के निर्णय को आँकना।<br><i>In short: more suffering does not mean more learning.</i></p>
+<p class="ctx"><b>दूसरों में पहचान / Seeing It in Others</b><br>किसी पुराने निर्णय का बार-बार ज़िक्र, “मैंने तब ही कहा था”, और नए अवसरों पर अत्यधिक हिचक।<br><i>In short: repeated retelling and hesitation can signal regret.</i></p>
+<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) उस समय मेरे पास कौन-सी जानकारी थी, और उसमें मैंने क्या उचित किया? 2) आज का कौन-सा एक कदम इस पछतावे को सार्थक बना सकता है?<br><i>In short: separating then-knowledge from now-knowledge is the first honest step.</i></p>
+<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>रोज़ पाँच मिनट: एक पछतावे को एक वाक्य में लिखना, उसके सामने “अगली बार” की एक पंक्ति और “आज का एक कदम” लिखना, और अगले दिन उसे पूरा करना।<br><i>In short: one regret, one lesson, one step each day.</i></p>
 </div></details>
-<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> guilt is the pain of having acted against my own values and caused harm; it is about the act, not the self. <b>Root cause:</b> the mind flags a gap between conduct and values to protect trust; it becomes rumination when no repair path is seen. <b>Triggers:</b> hurting someone, broken promises, fatigue, late-night solitude. <b>Harms:</b> sleep loss, over-compensation, avoidance, low mood. <b>Solution:</b> clarify what happened and my share, repair concretely, then keep the lesson without the verdict. <b>How it shows up:</b> replaying, heaviness, over-apology. <b>Biases:</b> hindsight bias, inflated responsibility. <b>Benefits:</b> guides repair; Tangney links guilt to reparative action. <b>Look-alikes:</b> shame, regret. <b>Legitimate when:</b> real harm occurred, and it leads to repair. <b>Relapse plan:</b> acknowledge, repair, adjust. <b>Lenses:</b> Stoic, Virtue Ethics, Vedantic (Gita 4.36, 6.5). <b>Myths:</b> suffering equals atonement. <b>In others:</b> over-apology, defensiveness. <b>Hard questions:</b> what exactly did I do, and what would I advise a friend? <b>Practice:</b> one fact and one small repair daily for a week. If the feeling stays heavy for weeks, speaking with a trusted person or professional helps.</div></details>
+<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> regret is the pain of imagining a better outcome from a different choice. <b>Root cause:</b> the mind reviews past choices to improve future ones; it becomes rumination when it fixes on what cannot change (Neal Roese on counterfactual thinking). <b>Triggers:</b> comparison, missed chances, losses, fatigue, night-time quiet. <b>Harms:</b> lost attention, decision paralysis, poor sleep, risky catch-up bets. <b>Solution:</b> judge the choice by what was known then, extract one lesson, take one repair step, let the rest go. <b>How it shows up:</b> “if only”, replaying, avoidance. <b>Biases:</b> hindsight bias, outcome bias, sunk cost fallacy. <b>Benefits:</b> learning; Gilovich and Medvec (1995) found long-run regrets often concern inaction. <b>Look-alikes:</b> guilt, shame, grief. <b>Legitimate when:</b> a choice was careless, and it leads to a next step. <b>Relapse plan:</b> acknowledge, repair, adjust. <b>Lenses:</b> Stoic, Virtue Ethics, Vedantic (Gita 2.11, 2.14). <b>Myths:</b> more suffering means more learning. <b>Hard questions:</b> what did I know then, and what one step today makes this regret useful? <b>Practice:</b> one regret, one lesson, one step daily for a week. If the feeling stays heavy for weeks, speaking with a trusted person or professional helps.</div></details>
 </div>
 <div class="card">
-<p class="head"><span class="tag">सकारात्मक भाव / Positive emotion</span>प्रेम (Love)</p>
-<p class="ctx"><b>परिभाषा / Definition</b><br>प्रेम (Love) वह गहरा लगाव और शुभ-कामना है जिसमें दूसरे का कल्याण स्वयं के कल्याण जितना ही चाहा जाता है, केवल अधिकार या अपेक्षा नहीं।<br><i>In short: love is wishing another's good as one's own.</i></p>
-<p class="ctx"><b>स्रोत / Source</b><br>प्रेम समय, ध्यान और सुरक्षा की अनुभूति से पनपता है। बार्बरा फ्रेडरिक्सन (Barbara Fredrickson) के अनुसार प्रेम एक स्थायी अवस्था से अधिक छोटे-छोटे जुड़ाव के क्षणों (positivity resonance) में बार-बार बनता है।<br><i>In short: love grows through repeated moments of attention and connection.</i></p>
-<p class="ctx"><b>लाभ और प्रमाण / Benefits &amp; Evidence</b><br>हार्वर्ड के अध्ययन (Harvard Study of Adult Development, निदेशक रॉबर्ट वॉल्डिंगर) में मज़बूत सम्बन्ध बाद के जीवन में बेहतर स्वास्थ्य और प्रसन्नता के सबसे बड़े संकेतकों में रहे।<br><i>In short: close relationships predict health and happiness in later life.</i></p>
-<p class="ctx"><b>कैसे विकसित करें / How to Cultivate</b><br>रोज़ एक व्यक्ति को पूरा ध्यान देकर सुनना, कृतज्ञता का एक वाक्य कहना, अपेक्षा के बिना एक छोटा सहयोग करना, और दूसरे के दृष्टिकोण से स्थिति को देखना।<br><i>In short: undivided attention and small unconditional acts build love.</i></p>
-<p class="ctx"><b>बनाए रखना और आनन्द लेना / How to Sustain &amp; Savour</b><br>साझा दिनचर्या रखना, अच्छे क्षणों को याद कर उन पर दो मिनट रुकना, मतभेद में भी सम्मान बनाए रखना, और स्वयं के प्रति भी वही कोमलता रखना।<br><i>In short: rituals, savouring and respect in disagreement sustain love.</i></p>
-<details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra"><p class="ctx"><b>अति या दिखावे का खतरा / Overdoing &amp; Performative Risk</b><br>प्रेम जब नियन्त्रण, अपेक्षा या दिखावे में बदल जाए तो वह बन्धन बनता है; सबको खुश करने की कोशिश स्वयं को खा जाती है।<br><i>In short: love without boundaries turns into control or self-neglect.</i></p>
-<p class="ctx"><b>दूसरों में फैलाना / How to Spread It</b><br>खुले मन से सुनना, दूसरों की सफलता में खुशी जताना, और कठिन बात भी कोमलता से कहना।<br><i>In short: listening, celebrating others and gentle honesty spread love.</i></p>
-<p class="ctx"><b>उदाहरण / Worked Example</b><br>दो सहकर्मी वर्षों से औपचारिक रहे। एक दिन एक ने केवल पूछा, “आज कैसा दिन रहा?” और दस मिनट बिना फ़ोन देखे सुना। रिश्ते का स्वर बदल गया।<br><i>In short: ten undivided minutes can change a relationship.</i></p>
-<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक (Stoic): सभी मनुष्यों के प्रति सद्भाव (oikeiosis) एक कर्तव्य है। सद्गुण-नीति (Virtue Ethics): मित्रता को एरिस्टॉटल ने जीवन की आवश्यकता कहा। वेदान्त (Vedantic): गीता 12.13 में द्वेष-रहित मैत्री और करुणा, और भागवत 1.2.6 में कामना-रहित भक्ति प्रेम का शिखर है।<br><i>In short: Stoic, virtue and Vedantic lenses see love as duty, friendship and selfless devotion.</i></p>
-<p class="ctx"><b>सामान्य भूलें और मिथक / Common Mistakes &amp; Myths</b><br>मिथक: प्रेम केवल भावना है, अभ्यास नहीं; मिथक: सच्चा प्रेम बिना मतभेद का होता है; भूल: अपेक्षा को प्रेम समझना।<br><i>In short: love is practised, not only felt.</i></p>
-<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) मेरे प्रेम में कितना देना है और कितना बदले में लेना? 2) आख़िरी बार मैंने किसी को बिना किसी लाभ के पूरा ध्यान कब दिया?<br><i>In short: honest accounting of giving versus expecting is where love matures.</i></p>
-<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>रोज़ एक व्यक्ति को एक सच्चा धन्यवाद या प्रशंसा, दो दिन बिना फ़ोन के पूरा ध्यान देकर सुनना, और सप्ताह के अन्त में एक पुराने सम्बन्ध को सन्देश भेजना।<br><i>In short: one sincere thanks daily, two full listens, one reconnection.</i></p>
+<p class="head"><span class="tag">सकारात्मक भाव / Positive emotion</span>शान्ति (Serenity)</p>
+<p class="ctx"><b>परिभाषा / Definition</b><br>शान्ति (Serenity) वह स्थिर और प्रसन्न अवस्था है जिसमें परिस्थितियाँ अनिश्चित होने पर भी मन भीतर से सम और अचंचल रहता है। यह उदासीनता नहीं, सजग स्थिरता (calm awareness) है।<br><i>In short: serenity is calm awareness that holds when circumstances do not.</i></p>
+<p class="ctx"><b>स्रोत / Source</b><br>शान्ति इच्छाओं और अपेक्षाओं की पकड़ ढीली होने, स्वीकार (acceptance) और नियमित अभ्यास से पनपती है। गीता 2.70 इसे इच्छाओं के पीछे न बहने से जोड़ती है।<br><i>In short: serenity grows from loosened craving, acceptance and regular practice.</i></p>
+<p class="ctx"><b>लाभ और प्रमाण / Benefits &amp; Evidence</b><br>हर्बर्ट बेन्सन (Herbert Benson) ने शिथिलन-प्रतिक्रिया (relaxation response) पर काम किया, जिसमें शान्त बैठने और ध्यान से हृदय-गति और तनाव घटते दिखे; और जॉन कबात-ज़िन (Jon Kabat-Zinn) के माइंडफुलनेस-आधारित तनाव-न्यूनीकरण (MBSR) कार्यक्रम में तनाव और चिन्ता में कमी के प्रमाण मिले हैं।<br><i>In short: calm practices lower stress, with evidence from Benson and Kabat-Zinn.</i></p>
+<p class="ctx"><b>कैसे विकसित करें / How to Cultivate</b><br>रोज़ पाँच से दस मिनट शान्त बैठकर साँस पर ध्यान देना, दिन में स्क्रीन से छोटे विराम लेना, जो बदला नहीं जा सकता उसे नाम देकर छोड़ना, और सोने से पहले मन को हल्का करना।<br><i>In short: a daily quiet sitting and small screen breaks build serenity.</i></p>
+<p class="ctx"><b>बनाए रखना और आनन्द लेना / How to Sustain &amp; Savour</b><br>एक निश्चित समय और स्थान बनाए रखना, शान्त क्षणों पर कुछ पल रुककर उन्हें महसूस करना, और व्यस्त दिनों में भी दो मिनट का छोटा अभ्यास जारी रखना।<br><i>In short: a fixed time and place plus short savouring keep serenity going.</i></p>
+<details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra"><p class="ctx"><b>अति या दिखावे का खतरा / Overdoing &amp; Performative Risk</b><br>शान्ति का दिखावा, भावनाओं को दबाना या समस्याओं से बचना वास्तविक शान्ति नहीं है; वह भीतर तनाव जमा करता है।<br><i>In short: suppressed feelings are not serenity.</i></p>
+<p class="ctx"><b>दूसरों में फैलाना / How to Spread It</b><br>शान्त स्वर में बोलना, किसी तनाव में जल्दबाज़ी में प्रतिक्रिया न देना, और दूसरों को सुनने का स्थान देना।<br><i>In short: a steady tone and unhurried listening spread calm.</i></p>
+<p class="ctx"><b>उदाहरण / Worked Example</b><br>किसी बैठक में अचानक बुरी सूचना आने पर एक व्यक्ति ने तुरन्त उत्तर देने के बजाय तीन गहरी साँसें लीं, तथ्य दोहराए और अगला कदम तय किया। बैठक का स्वर शान्त हुआ और निर्णय बेहतर निकला।<br><i>In short: three breaths before answering can change a conversation.</i></p>
+<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक (Stoic): अपनी प्रतिक्रिया ही हमारे वश में है, यही आन्तरिक गढ़ (inner citadel) है। सद्गुण-नीति (Virtue Ethics): संयम और साहस का सन्तुलन। वेदान्त (Vedantic): गीता 2.56 स्थिरबुद्धि और 2.70 समुद्र की उपमा, भागवत 3.25.16 में मन का सम हो जाना।<br><i>In short: Stoic, virtue and Vedantic lenses place serenity in the response, not the event.</i></p>
+<p class="ctx"><b>सामान्य भूलें और मिथक / Common Mistakes &amp; Myths</b><br>मिथक: शान्ति का अर्थ कुछ न करना है; मिथक: शान्त व्यक्ति को कुछ महसूस नहीं होता; भूल: शान्ति को परिस्थितियाँ ठीक होने तक टालना।<br><i>In short: serenity is not inaction or numbness.</i></p>
+<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) आज मेरी बेचैनी में कितना मेरे वश में है और कितना नहीं? 2) कौन-सी आदत मेरे मन को लगातार उत्तेजित रखती है?<br><i>In short: sorting controllable from uncontrollable is where calm begins.</i></p>
+<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>रोज़ सुबह पाँच मिनट साँस पर ध्यान, दोपहर में दो मिनट स्क्रीन-विराम, और रात को आज की एक शान्त घड़ी लिखना।<br><i>In short: five minutes morning, two minutes midday, one calm moment at night.</i></p>
 </div></details>
-<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> love is deep attachment with goodwill, wishing another's welfare as one's own. <b>Source:</b> time, attention and safety; Barbara Fredrickson describes love as repeated micro-moments of connection. <b>Benefits and evidence:</b> the Harvard Study of Adult Development (Robert Waldinger) found close relationships to be among the strongest predictors of health and happiness. <b>Cultivate:</b> undivided listening, daily thanks, small unconditional help, perspective-taking. <b>Sustain:</b> shared rituals, savouring, respectful disagreement, self-kindness. <b>Overdoing:</b> control, performance, self-neglect. <b>Spread:</b> listen, celebrate others, speak gently. <b>Lenses:</b> Stoic, Virtue Ethics, Vedantic (Gita 12.13, Bhagavatam 1.2.6). <b>Myths:</b> love is only a feeling. <b>Hard questions:</b> how much do I give versus expect? <b>Practice:</b> thanks daily, two full listens, one reconnection.</div></details>
+<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> serenity is calm awareness that stays steady when circumstances are uncertain. <b>Source:</b> loosened craving, acceptance and practice (Gita 2.70). <b>Benefits and evidence:</b> Herbert Benson's relaxation response and Jon Kabat-Zinn's mindfulness-based stress reduction show reduced stress. <b>Cultivate:</b> daily quiet sitting, screen breaks, naming what cannot change. <b>Sustain:</b> a fixed time, savouring, two-minute practice on busy days. <b>Overdoing:</b> suppression and avoidance. <b>Spread:</b> steady tone, unhurried listening. <b>Lenses:</b> Stoic, Virtue Ethics, Vedantic (Gita 2.56, 2.70; Bhagavatam 3.25.16). <b>Myths:</b> serenity is inaction. <b>Hard questions:</b> how much of my unease is within my control? <b>Practice:</b> five minutes of breath attention each morning for a week.</div></details>
 </div>
-<div class="card"><p class="ctx"><b>अपराध-बोध से प्रेम तक / From guilt to love:</b> गीता 4.36 ज्ञान की नौका से अपराध-बोध के सागर को पार करने की बात कहती है, और गीता 12.13 द्वेष-रहित मैत्री और करुणा को प्रेम का रूप बताती है; जब मन स्वयं का मित्र बनता है (गीता 6.5), तब सुधार और प्रेम दोनों सम्भव होते हैं। Guilt that leads to repair turns into love; guilt that stays as self-punishment closes the heart.</p></div>
+<div class="card"><p class="ctx"><b>पछतावे से शान्ति तक / From regret to serenity:</b> गीता 2.11 बीते पर शोक न करने की बात कहती है और गीता 2.56 दुःख में अविचल मन को स्थिरबुद्धि का लक्षण बताती है; जब मन अभ्यास और वैराग्य से सधता है (गीता 6.35), तब पछतावा सीख बनकर शान्ति में बदल सकता है। Regret that teaches settles into serenity; regret that loops keeps the mind in the past.</p></div>
 </div>
 </div>
 </div>
@@ -820,7 +823,7 @@
           pdf.addImage(sl.toDataURL('image/jpeg',0.92),'JPEG',mx,top,cw,h*cw/P.cv.width);
         });
       });
-      var nm=(mode==='all')?'Sanjaya_12_Dec_2026.pdf':'Sanjaya_'+names[tabs[0]]+'_12_Dec_2026.pdf';
+      var nm=(mode==='all')?'Sanjaya_13_Dec_2026.pdf':'Sanjaya_'+names[tabs[0]]+'_13_Dec_2026.pdf';
       var r=await saveBlob(pdf.output('blob'),nm);
       flash(btn,saveMsg(r,'PDF saved ✓'),orig);
     }catch(e){ flash(btn,'PDF not available here',orig); }
@@ -828,7 +831,7 @@
   }
   function copyDates(btn){
     var rows=[].slice.call(document.querySelectorAll('#duedates table tr')).slice(1);
-    var out=['*Compliance due dates : Sanjaya, 12 Dec 2026*',''];
+    var out=['*Compliance due dates : Sanjaya, 13 Dec 2026*',''];
     rows.forEach(function(r){ var c=r.querySelectorAll('td'); if(c.length<3) return;
       out.push('• '+c[0].innerText.trim()+' : '+c[1].innerText.trim()+' (For: '+c[2].innerText.trim()+')'); });
     out.push('','Please confirm dates on the respective official portals.');
@@ -846,7 +849,7 @@
     var el=document.getElementById('duedates'); document.body.classList.add('cap1');
     try{
       var cv=await html2canvas(el,{scale:2,backgroundColor:'#F6F7FA',useCORS:true});
-      cv.toBlob(async function(b){ if(b){ var r=await saveBlob(b,'Sanjaya_Due_Dates_12_Dec_2026.jpg'); flash(btn,saveMsg(r,'JPG saved ✓'),orig); } else { flash(btn,'JPG not available here',orig); } },'image/jpeg',0.92);
+      cv.toBlob(async function(b){ if(b){ var r=await saveBlob(b,'Sanjaya_Due_Dates_13_Dec_2026.jpg'); flash(btn,saveMsg(r,'JPG saved ✓'),orig); } else { flash(btn,'JPG not available here',orig); } },'image/jpeg',0.92);
     }catch(e){ flash(btn,'JPG not available here',orig); }
     finally{ document.body.classList.remove('cap1'); }
   }
@@ -911,7 +914,7 @@
         if(k.open){ var sm=k.querySelector('summary'); k.querySelectorAll('.extra').forEach(function(e){ parts.push(tidy(wa(e))); }); }
       } else { parts.push(tidy(wa(k))); }
     });
-    if(!notail) parts.push('_Sanjaya · 12 Dec 2026_');
+    if(!notail) parts.push('_Sanjaya · 13 Dec 2026_');
     return parts.filter(function(x){return x;}).join('\n\n');
   }
   function blockText(root){
@@ -935,7 +938,7 @@
       });
       return out;
     }
-    var lines=blk(root); lines.push('_Sanjaya · 12 Dec 2026_');
+    var lines=blk(root); lines.push('_Sanjaya · 13 Dec 2026_');
     var res='', prevRow=false, first=true;
     lines.filter(function(x){ return x; }).forEach(function(l){
       var hdr=l.charAt(0)==='\u0002', row=hdr||l.charAt(0)==='\u0001'; if(row) l=l.slice(1);
@@ -1025,6 +1028,5 @@ if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){window
  });
 })();
 </script>
-
 </body>
 </html>
