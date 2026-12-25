@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanjaya Briefing</title>
+
+
+<style>
+  :root{
+    --bg:#F6F7FA; --card:#FFFFFF; --ink:#15192B; --sub:#5B6275; --line:#E6E8EF;
+    --big:#1E293B;
+    --bn-politics:#9F1239; --bn-economy:#047857; --bn-geo:#1D4ED8; --bn-defence:#3F6212; --bn-business:#D97706; --bn-science:#6D28D9; --bn-tech:#0891B2; --bn-health:#DB2777; --bn-environment:#15803D; --bn-disasters:#DC2626; --bn-law:#4338CA; --bn-crime:#7F1D1D; --bn-education:#0369A1; --bn-infra:#B45309; --bn-society:#A16207; --bn-sports:#EA580C; --bn-entertainment:#C026D3; --bn-agri:#65A30D;
+
+    --mkt:#0EA5A4; --global:#1D4ED8; --corp:#D97706; --ma:#2563EB;
+    --biz:#9333EA; --reg:#7C3AED; --icai:#0D9488; --tax:#4F46E5; --due:#E11D48; --learn:#92400E;
+    --vd-gita:#9A3412; --vd-bhag:#0F766E; --vd-mind:#4F46E5;
+    --flag-bad:#DC2626; --flag-bad-bg:#FEF2F2; --flag-good:#16A34A; --flag-good-bg:#F0FDF4;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;}
+  .wrap{max-width:480px;margin:0 auto;padding:0 12px 40px;}
+  header{padding:12px 4px 8px;}
+  header .date{font-size:12.5px;color:var(--sub);letter-spacing:.04em;text-transform:uppercase;font-weight:600;}
+  header h1{font-size:19px;margin:4px 0 2px;font-weight:800;letter-spacing:-0.01em;}
+  .note{font-size:12.5px;color:var(--sub);}
+
+  /* Sticky block: tabs + section nav of the active tab */
+  .sticky{position:sticky;top:0;z-index:20;background:var(--bg);margin:0 -12px;padding:8px 12px 8px;border-bottom:1px solid var(--line);}
+  .tabs{display:flex;gap:6px;margin-bottom:8px;}
+  .tabs button{flex:1;font-family:inherit;cursor:pointer;font-size:13px;font-weight:800;
+    padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--sub);}
+  .tabs button.active{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .tabs button small{display:block;font-size:10px;font-weight:600;opacity:.8;letter-spacing:.02em;}
+  .scroller{display:none;gap:6px;overflow-x:auto;padding-bottom:2px;-ms-overflow-style:none;scrollbar-width:none;}
+  .scroller.active{display:flex;}
+  .scroller::-webkit-scrollbar{display:none;}
+  .scroller button{font-family:inherit;border:none;cursor:pointer;flex:0 0 auto;font-size:11.5px;font-weight:800;
+    letter-spacing:.02em;color:#fff;white-space:nowrap;padding:6px 11px;border-radius:100px;}
+
+  .panel{display:none;}
+  .panel.active{display:block;}
+  .section{margin-top:22px;scroll-margin-top:112px;}
+  .section-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;}
+  .chip{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#fff;padding:3px 9px;border-radius:100px;white-space:nowrap;}
+  .section-head h2{font-size:14.5px;margin:0;font-weight:700;color:var(--ink);}
+  .spine{border-left:3px solid;padding-left:12px;display:flex;flex-direction:column;gap:9px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 12px;}
+  .card.flag-bad{border-color:#FBD5D5;background:var(--flag-bad-bg);}
+  .card.flag-good{border-color:#BBF0CB;background:var(--flag-good-bg);}
+  .card .head{font-size:13.5px;font-weight:700;line-height:1.35;margin:0 0 4px;}
+  .card .head .tag{font-size:10px;font-weight:800;letter-spacing:.03em;background:var(--bg);color:var(--sub);border-radius:5px;padding:1px 5px;margin-right:5px;vertical-align:1px;}
+  .card .ctx{font-size:12.5px;line-height:1.5;color:#2B2F40;margin:0 0 6px;}
+  .card .act{font-size:12px;font-weight:600;color:var(--sub);border-top:1px dashed var(--line);padding-top:6px;margin-top:2px;}
+  .card .act b{color:var(--ink);font-weight:700;}
+  .flag-bad .act{border-top-color:#FBD5D5;}
+  .flag-good .act{border-top-color:#BBF0CB;}
+  .pill-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;}
+  .pill{font-size:10.5px;font-weight:700;background:var(--bg);color:var(--sub);border-radius:6px;padding:2px 7px;}
+  details.more{margin-top:7px;}
+  details.more summary{list-style:none;cursor:pointer;font-size:11.5px;font-weight:700;color:var(--sub);display:flex;align-items:center;gap:4px;}
+  details.more summary::-webkit-details-marker{display:none;}
+  details.more summary::before{content:"▾";display:inline-block;transition:transform .15s ease;font-size:11px;}
+  details.more[open] summary::before{transform:rotate(180deg);}
+  details.more .extra{font-size:12.5px;line-height:1.55;color:#2B2F40;background:var(--bg);border-radius:8px;padding:8px 10px;margin-top:6px;}
+  table{width:100%;border-collapse:collapse;font-size:12.5px;background:var(--card);border-radius:10px;overflow:hidden;border:1px solid var(--line);}
+  th{background:#EFEFF7;text-align:left;padding:7px 8px;font-size:10.5px;text-transform:uppercase;letter-spacing:.03em;color:var(--sub);font-weight:800;}
+  td{padding:7px 8px;border-top:1px solid var(--line);}
+  tr:nth-child(even) td{background:#FAFAFD;}
+  .up{color:var(--flag-good);font-weight:700;}
+  .down{color:var(--flag-bad);font-weight:700;}
+  .table-wrap{margin-bottom:8px;overflow-x:auto;}
+  .gl{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:start;}
+  .gl .table-wrap{margin-bottom:0;}
+  .gl > .table-wrap{min-width:0;}
+  .gl table{font-size:10.5px;width:100%;}
+  .gl th{font-size:9px;letter-spacing:0;padding:5px 3px;}
+  .gl td{padding:5px 3px;}
+  .micro-label{font-size:11px;font-weight:700;color:var(--sub);margin:10px 0 4px;text-transform:uppercase;letter-spacing:.03em;}
+  .strip{display:flex;gap:8px;flex-wrap:wrap;font-size:11.5px;font-weight:600;color:var(--sub);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:8px;}
+  .strip b{color:var(--ink);}
+  .theme-note{font-size:12px;color:var(--sub);font-style:italic;margin-top:6px;}
+  footer{margin-top:26px;text-align:center;font-size:11px;color:var(--sub);}
+
+  .sk{font-size:15px;line-height:1.7;font-weight:600;}
+  .tabs button{padding:8px 6px;}
+  /* ---- additions: date bar, briefs, tables, share, print ---- */
+  .datebar{display:none;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:700;color:var(--sub);margin-bottom:6px;}
+  .datebar.show{display:flex;}
+  .datebar b{color:var(--ink);}
+  .datebar button{font-family:inherit;font-size:10.5px;font-weight:800;border:1px solid var(--line);background:var(--card);color:var(--sub);border-radius:100px;padding:3px 10px;cursor:pointer;}
+  .hdrbtn{font-family:inherit;font-size:10.5px;font-weight:800;border:1px solid var(--line);background:var(--card);color:var(--sub);border-radius:100px;padding:3px 10px;cursor:pointer;margin-top:6px;}
+  .brief{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ink);border-radius:10px;padding:10px 12px;margin-top:14px;}
+  .brief .bt{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--sub);margin-bottom:4px;}
+  .brief ul{margin:0;padding-left:16px;font-size:12.5px;line-height:1.5;}
+  .brief li{margin:3px 0;}
+  .brief.act{border-left-color:var(--due);}
+  .sw{font-size:12px;line-height:1.45;margin:0 0 6px;color:#2B2F40;background:var(--bg);border-radius:6px;padding:5px 8px;}
+  .srcline{font-size:10.5px;color:var(--sub);margin:5px 0 0;}
+  .cpw{display:flex;justify-content:flex-end;margin-top:6px;}
+  .cp{font-family:inherit;font-size:10.5px;font-weight:700;color:var(--sub);background:transparent;border:1px solid var(--line);border-radius:100px;padding:2px 9px;cursor:pointer;}
+  .ddc{display:flex;flex-direction:column;gap:8px;margin-bottom:8px;}
+  .dd{display:grid;grid-template-columns:54px 1fr;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 10px;}
+  .dd .dt{text-align:center;line-height:1.15;font-weight:800;}
+  .dd .dt .d{font-size:21px;display:block;} .dd .dt .m{font-size:10.5px;text-transform:uppercase;color:var(--sub);display:block;} .dd .dt .w{font-size:10px;color:var(--sub);font-weight:600;display:block;}
+  .dd .it{font-size:12.5px;line-height:1.45;} .dd .it div{padding:2px 0;}
+  .cat{font-size:9.5px;font-weight:800;color:#fff;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:1px;white-space:nowrap;}
+  th.n,td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .vf{color:var(--ink);} .uv{color:#B45309;font-weight:600;}
+  .ptitle{display:none;}
+  .section{scroll-margin-top:140px;}
+  @media print{
+    body{background:#fff;} .wrap{max-width:none;padding:0;}
+    .sticky,.cpw,.hdrbtn{display:none !important;}
+    .panel{display:block !important;}
+    .ptitle{display:block;font-weight:800;font-size:16px;margin:20px 0 6px;border-bottom:2px solid var(--ink);padding-bottom:3px;}
+    .card,.dd,.brief{break-inside:avoid;}
+  }
+  .ddtools{display:flex;justify-content:flex-end;gap:6px;margin:0 0 8px;}
+  body.capture .sticky,body.capture .cpw,body.capture .hdrbtn,body.capture .ddtools{display:none !important;}
+  body.capture .ptitle{display:block;font-weight:800;font-size:16px;margin:20px 0 6px;border-bottom:2px solid var(--ink);padding-bottom:3px;}
+  body.capture .table-wrap{overflow:visible;}
+  body.cap1 .sticky,body.cap1 .cpw,body.cap1 .ddtools{display:none !important;}
+  body.cap1 .table-wrap{overflow:visible;}
+  #duedates table{table-layout:fixed;}
+  #duedates th,#duedates td{overflow-wrap:break-word;font-size:11.5px;vertical-align:top;}
+  #duedates th:nth-child(1){width:15%;} #duedates th:nth-child(2){width:34%;} #duedates th:nth-child(3){width:25%;} #duedates th:nth-child(4){width:26%;}
+  body.capture details{display:none !important;}
+  body.capture{min-width:760px;background:#fff;}
+  body.capture .wrap{width:740px;max-width:none;padding:0 10px 10px;margin:0;}
+  body.capture header{padding:6px 2px 4px;} body.capture header h1{font-size:17px;margin:0;} body.capture header .date{font-size:11px;}
+  body.capture .section{margin-top:12px;}
+  body.capture .section-head h2{font-size:13px;}
+  body.capture .spine{gap:6px;}
+  body.capture .card{padding:7px 9px;}
+  body.capture .card .head{font-size:12px;margin-bottom:3px;}
+  body.capture .card .ctx,body.capture .card .act,body.capture .sw{font-size:10.5px;line-height:1.4;margin-bottom:4px;}
+  body.capture .srcline{font-size:9.5px;margin-top:3px;}
+  body.capture .brief{margin-top:8px;padding:7px 10px;} body.capture .brief ul{font-size:11px;line-height:1.4;} body.capture .brief li{margin:1px 0;}
+  body.capture table{font-size:10.5px;} body.capture td,body.capture th{padding:4px 6px;}
+  body.capture #duedates th,body.capture #duedates td{font-size:10px;}
+  body.capture .strip{font-size:10.5px;padding:5px 8px;}
+  body.capture .theme-note{font-size:10.5px;margin-top:4px;} body.capture .note{font-size:10.5px;}
+  body.capture .ptitle{margin:6px 0 2px;}
+  body.capture .micro-label{margin:6px 0 3px;}
+
+  /* ---- all screens: the four tabs flow as one page ---- */
+  body:not(.capture):not(.cap1) .panel{display:block !important;scroll-margin-top:150px;}
+  body:not(.capture):not(.cap1) .ptitle{display:block;font-size:20px;font-weight:800;letter-spacing:-.01em;margin:6px 0 0;color:var(--ink);}
+  body:not(.capture):not(.cap1) #panel1,#panel2,#panel3{margin-top:34px;padding-top:20px;border-top:2px solid var(--line);}
+  body:not(.capture):not(.cap1) #panel1 > .ptitle,#panel2 > .ptitle,#panel3 > .ptitle{margin-top:0;}
+  /* ---- wide screens (laptop / desktop): dark side menu, editorial cards ---- */
+  @media (min-width:900px){
+    body:not(.capture):not(.cap1) body{background:radial-gradient(900px 420px at 80% -8%,#E4E8F7 0,#F3F5FA 65%);}
+    body:not(.capture):not(.cap1) .wrap{max-width:1240px;display:grid;grid-template-columns:268px minmax(0,1fr);column-gap:44px;padding:0 28px 56px;align-items:start;}
+    body:not(.capture):not(.cap1) .wrap::before{content:"";display:block;position:fixed;left:0;top:0;bottom:0;width:calc(max(28px,(100vw - 1240px)/2 + 28px) + 268px + 22px);background:#15192B;z-index:0;}
+    body:not(.capture):not(.cap1) header{grid-column:1;grid-row:1;position:relative;z-index:1;padding:30px 4px 6px;text-align:left;}
+    body:not(.capture):not(.cap1) header h1{color:#fff;font-size:30px;margin:0;letter-spacing:-.02em;}
+    body:not(.capture):not(.cap1) header .date{color:#9AA3C7;font-size:11.5px;margin-top:4px;}
+    body:not(.capture):not(.cap1) header .hdrbtn{background:transparent;color:#D5DAF2;border-color:rgba(255,255,255,.28);margin:12px 6px 0 0;}
+    body:not(.capture):not(.cap1) .sticky{grid-column:1;grid-row:1 / span 4;align-self:start;margin:132px 0 0;position:sticky;top:18px;z-index:1;padding:0;border:0;background:transparent;}
+    body:not(.capture):not(.cap1) .panel{grid-column:2;grid-row:auto;display:block !important;max-width:860px;scroll-margin-top:24px;padding-top:30px;}
+    body:not(.capture):not(.cap1) .datebar{display:none !important;}
+    body:not(.capture):not(.cap1) .tabs{flex-direction:column;gap:6px;margin-bottom:18px;}
+    body:not(.capture):not(.cap1) .tabs button{text-align:left;background:transparent;border:1px solid transparent;color:#B8C0E0;padding:10px 14px;font-size:14px;border-radius:10px;}
+    body:not(.capture):not(.cap1) .tabs button small{color:#8089B0;opacity:1;margin-top:2px;}
+    body:not(.capture):not(.cap1) .tabs button:hover{background:rgba(255,255,255,.07);}
+    body:not(.capture):not(.cap1) .tabs button.active{background:#fff;color:#15192B;}
+    body:not(.capture):not(.cap1) .tabs button.active small{color:#5B6275;}
+    body:not(.capture):not(.cap1) .scroller.active{flex-direction:row;flex-wrap:wrap;overflow:visible;gap:7px;}
+    body:not(.capture):not(.cap1) .scroller button{font-size:11.5px;padding:6px 12px;}
+    body:not(.capture):not(.cap1) #nav1 button:first-child{background:#4A5390 !important;}
+    body:not(.capture):not(.cap1) .ptitle{display:block;font-size:28px;font-weight:800;letter-spacing:-.02em;margin:0 0 4px;padding:0;border:0;color:#15192B;}
+    body:not(.capture):not(.cap1) #panel1,#panel2,#panel3{margin-top:64px;padding-top:44px;border-top:1px solid var(--line);}
+    body:not(.capture):not(.cap1) #panel1 > .brief,#panel2 > .brief{margin-top:14px;}
+    body:not(.capture):not(.cap1) #panel0 > .ptitle{margin-bottom:12px;}
+    body:not(.capture):not(.cap1) .sticky{display:flex;flex-direction:column;gap:6px;max-height:calc(100vh - 36px);overflow-y:auto;scrollbar-width:none;}
+    body:not(.capture):not(.cap1) .tabs{display:contents;}
+    body:not(.capture):not(.cap1) #nav0{display:none !important;}
+    body:not(.capture):not(.cap1) #tab0{order:10;} #tab1{order:20;} #nav1{order:21;} #tab2{order:30;} #nav2{order:31;} #tab3{order:40;} #nav3{order:41;}
+    body:not(.capture):not(.cap1) .scroller.active{padding:4px 6px 14px 14px;}
+    body:not(.capture):not(.cap1) .section{margin-top:34px;scroll-margin-top:20px;}
+    body:not(.capture):not(.cap1) .brief{background:linear-gradient(135deg,#1B2140,#2B3366);color:#fff;border:0;border-radius:16px;padding:20px 24px;margin-top:0;box-shadow:0 8px 22px rgba(27,33,64,.18);}
+    body:not(.capture):not(.cap1) .brief .bt{color:#AEB6E0;font-size:11.5px;}
+    body:not(.capture):not(.cap1) .brief b{color:#fff;}
+    body:not(.capture):not(.cap1) .brief ul{font-size:14.5px;line-height:1.6;padding-left:18px;}
+    body:not(.capture):not(.cap1) .brief li{margin:6px 0;}
+    body:not(.capture):not(.cap1) .brief .cp{color:#D5DAF2;border-color:rgba(255,255,255,.3);}
+    body:not(.capture):not(.cap1) .spine{border-left:0;padding-left:0;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;}
+    body:not(.capture):not(.cap1) .spine > .card:only-child{grid-column:1 / -1;}
+    body:not(.capture):not(.cap1) .spine > .card{border-top:3px solid;border-top-color:inherit;border-radius:14px;padding:16px 18px;box-shadow:0 1px 3px rgba(20,25,43,.06);transition:transform .15s ease,box-shadow .15s ease;}
+    body:not(.capture):not(.cap1) .spine > .card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(20,25,43,.11);}
+    body:not(.capture):not(.cap1) .section-head{padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:16px;}
+    body:not(.capture):not(.cap1) .section-head h2{font-size:21px;letter-spacing:-.01em;}
+    body:not(.capture):not(.cap1) .chip{font-size:11px;padding:4px 12px;}
+    body:not(.capture):not(.cap1) .card .head{font-size:15px;line-height:1.4;}
+    body:not(.capture):not(.cap1) .card .ctx,body:not(.capture):not(.cap1) .card .act{font-size:13.5px;line-height:1.62;}
+    body:not(.capture):not(.cap1) .sw{font-size:13px;}
+    body:not(.capture):not(.cap1) table{border-radius:12px;font-size:13.5px;box-shadow:0 1px 3px rgba(20,25,43,.05);}
+    body:not(.capture):not(.cap1) td,body:not(.capture):not(.cap1) th{padding:11px 14px;}
+    body:not(.capture):not(.cap1) .gl{gap:20px;}
+    body:not(.capture):not(.cap1) .gl table{font-size:13px;}
+    body:not(.capture):not(.cap1) .gl th{font-size:10.5px;padding:9px 10px;}
+    body:not(.capture):not(.cap1) .gl td{padding:10px;}
+    body:not(.capture):not(.cap1) .strip{font-size:13px;padding:13px 18px;gap:8px 22px;border-radius:12px;}
+    body:not(.capture):not(.cap1) #duedates th,body:not(.capture):not(.cap1) #duedates td{font-size:13px;}
+    body:not(.capture):not(.cap1) #panel0 > .card{max-width:780px;border-radius:16px;padding:18px 22px;box-shadow:0 1px 3px rgba(20,25,43,.06);}
+    body:not(.capture):not(.cap1) .theme-note,body:not(.capture):not(.cap1) .note{font-size:12.5px;}
+  }
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Sanjaya</h1>
+<div class="date">25 December 2026 · Friday</div>
+<button class="hdrbtn" type="button" onclick="doPrint(this,'cur')">PDF · this tab</button> <button class="hdrbtn" type="button" onclick="doPrint(this,'all')">PDF · all tabs</button>
+</header>
+<div class="sticky">
+<div class="datebar" id="datebar"><span><b>Sanjaya</b> · 25 Dec 2026 · Friday</span><button type="button" onclick="doPrint(this,'cur')">PDF</button></div>
+<div class="tabs">
+<button id="tab0" class="active" onclick="showTab(0)">Panchang<small>Tithi · Festivals</small></button>
+<button id="tab1" onclick="showTab(1)">Artha<small>Finance · Tax · Markets</small></button>
+<button id="tab2" onclick="showTab(2)">Loka<small>News · AI</small></button>
+<button id="tab3" onclick="showTab(3)">Adhyatma<small>Vedanta · Mind</small></button>
+</div>
+<div class="scroller" id="nav1">
+<button onclick="go('markets')" style="background:var(--mkt)">Markets</button>
+<button onclick="go('ipo')" style="background:var(--corp)">IPO</button>
+<button onclick="go('global')" style="background:var(--global)">Global</button>
+<button onclick="go('corporate')" style="background:var(--corp)">Corporate</button>
+<button onclick="go('business')" style="background:var(--corp)">Business</button>
+<button onclick="go('regulatory')" style="background:var(--reg)">FEMA / RBI</button>
+<button onclick="go('profession')" style="background:var(--reg)">ICAI</button>
+<button onclick="go('tax')" style="background:var(--tax)">Tax</button>
+<button onclick="go('duedates')" style="background:var(--due)">Due Dates</button>
+<button onclick="go('weekahead')" style="background:var(--ink)">Week Ahead</button>
+</div>
+<div class="scroller" id="nav2">
+<button onclick="go('bn-politics')" style="background:var(--bn-politics)">Politics</button>
+<button onclick="go('bn-geo')" style="background:var(--bn-geo)">World</button>
+<button onclick="go('bn-tech')" style="background:var(--bn-tech)">Tech</button>
+<button onclick="go('bn-environment')" style="background:var(--bn-environment)">Climate</button>
+<button onclick="go('bn-sports')" style="background:var(--bn-sports)">Sports</button>
+<button onclick="go('ai')" style="background:var(--bn-tech)">AI</button>
+</div>
+<div class="scroller" id="nav3">
+<button onclick="go('v-gita')" style="background:var(--vd-gita)">गीता</button>
+<button onclick="go('v-bhagavatam')" style="background:var(--vd-bhag)">भागवतम्</button>
+<button onclick="go('v-mind')" style="background:var(--vd-mind)">मन / Mind</button>
+</div>
+</div>
+<div class="panel active" id="panel0">
+<div class="ptitle">Panchang</div>
+<div class="card" style="margin:6px 0 10px;padding:12px 14px;font-size:13px;line-height:1.55;">
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;">
+<div><span style="color:var(--sub);font-weight:800;">मास · पक्ष</span><br><b>पौष</b> · <b>कृष्ण</b></div>
+<div><span style="color:var(--sub);font-weight:800;">तिथि</span><br><b>द्वितीया</b> (रात 11:26 बजे तक), फिर तृतीया</div>
+</div>
+<div style="margin-top:8px;color:var(--sub);">सूर्योदय लगभग <b>07:11 AM</b> · सूर्यास्त लगभग <b>05:31 PM</b> (दिल्ली; समय शहर अनुसार भिन्न होता है)</div>
+<div id="p-today" style="margin:12px 0 2px;font-weight:800;font-size:14px;letter-spacing:.3px;scroll-margin-top:150px;">Today / आज</div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>क्रिसमस (Christmas)</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>सुशासन दिवस (अटल बिहारी वाजपेयी जयन्ती)</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>महामना मदन मोहन मालवीय जयन्ती</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>तुलसी पूजन दिवस</span></div>
+<div id="p-upcoming" style="margin:12px 0 2px;font-weight:800;font-size:14px;letter-spacing:.3px;scroll-margin-top:150px;">Upcoming / आगामी</div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">26 दिस.</span><span>अखुरथ संकष्टी चतुर्थी · वीर बाल दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">30 दिस.</span><span>कालाष्टमी</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">1 जन.</span><span>अंग्रेज़ी नववर्ष (New Year's Day)</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">3 जन.</span><span>सफला एकादशी</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">4 जन.</span><span>विश्व ब्रेल दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">5 जन.</span><span>मासिक शिवरात्रि</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">7 जन.</span><span>पौष अमावस्या</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">9 जन.</span><span>प्रवासी भारतीय दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">10 जन.</span><span>विश्व हिन्दी दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">11 जन.</span><span>विनायक चतुर्थी</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">12 जन.</span><span>राष्ट्रीय युवा दिवस (स्वामी विवेकानन्द जयन्ती)</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">13 जन.</span><span>लोहड़ी</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">15 जन.</span><span>मकर संक्रान्ति · पोंगल · गुरु गोबिन्द सिंह प्रकाश पर्व · सेना दिवस</span></div>
+</div>
+</div>
+<div class="panel" id="panel1">
+<div class="ptitle">Artha: Finance · Tax · Markets</div>
+<div class="brief">
+<div class="bt">Today in brief</div>
+<ul>
+<li><b>Markets:</b> Nifty 25,280.40 (−0.96%) and Sensex 82,179.20 (−0.95%) erased Wednesday's gain on 24 Dec; markets are shut today.</li>
+<li><b>Rupee and flows:</b> The rupee closed at 93.00 per US dollar and foreign institutional investors sold a net ₹1,855 crore.</li>
+<li><b>GST:</b> The Lok Sabha passed the three GST amendment Bills that remove the arrest power and raise the prosecution limit to ₹5 crore.</li>
+<li><b>RBI:</b> The December Bulletin says price pressures are becoming broad-based while the economy stays resilient.</li>
+<li><b>Year-end:</b> GSTR-9 and 9C, belated returns and AOC-4 fall due on 31 December.</li>
+</ul>
+</div>
+<div class="section" id="markets">
+<div class="section-head"><span class="chip" style="background:var(--mkt)">MARKETS</span><h2>Capital Markets</h2></div>
+<div class="note" style="margin:2px 0 6px;">Markets closed (Friday, Christmas): figures are as of the Thursday 24 Dec close.</div>
+<div class="strip"><span><b>Nifty</b> 25,280.40 <span class="down">−0.96%</span></span><span><b>Sensex</b> 82,179.20 <span class="down">−0.95%</span></span><span><b>Bank Nifty</b> 62,977.10 <span class="down">−0.02%</span></span><span><b>USD/INR (24 Dec close)</b> 93.00</span><span><b>India VIX</b> 12.66 <span class="down">−3.19%</span></span><span><b>FII (net, 24 Dec)</b> <span class="down">−₹1,855 cr</span></span><span><b>DII (net)</b> <span class="up">+₹2,211 cr</span></span></div>
+<p class="theme-note" style="margin:0 0 8px;font-style:normal;"><b>Trend check:</b> Nifty 50 at 25,280 is above its 50-day average of 24,746; the Nifty Smallcap 250's 50-day average (17,663) is rising against its level 10 sessions earlier (17,609); the advance-decline ratio is 0.64 (1,418 advances, 2,209 declines). Trend mixed.</p>
+<div class="micro-label" id="commodities">Metals &amp; Commodities</div>
+<div class="table-wrap"><table>
+<tr><th>Commodity</th><th class="n">Price</th><th class="n">Day change</th><th>Note</th></tr>
+<tr><td>Gold (MCX, per 10 g)</td><td class="n">₹1,25,200</td><td class="n"><span class="up">+0.75%</span></td><td>24 Dec, 9:27 AM</td></tr>
+<tr><td>Silver (MCX, per kg)</td><td class="n">₹1,49,177</td><td class="n"><span class="up">+1.02%</span></td><td>24 Dec, 9:27 AM</td></tr>
+<tr><td>Brent crude (per barrel)</td><td class="n">US$90.80</td><td class="n"><span class="up">+0.2%</span></td><td>24 Dec</td></tr>
+</table></div>
+<p class="srcline">Source: Angel One (MCX February gold and March silver futures); The Nation Thailand (Brent)</p>
+<div class="micro-label">Top Movers: Nifty 50 (24 Dec)</div>
+<div class="gl">
+<div class="table-wrap"><table>
+<tr><th>Gainers</th><th class="n">Change</th></tr>
+<tr><td>Adani Enterprises</td><td class="n"><span class="up">+1.19%</span></td></tr>
+<tr><td>Grasim</td><td class="n"><span class="up">+0.66%</span></td></tr>
+<tr><td>Bajaj Auto</td><td class="n"><span class="up">+0.34%</span></td></tr>
+<tr><td>Trent</td><td class="n"><span class="up">+0.23%</span></td></tr>
+<tr><td>Hindalco</td><td class="n"><span class="up">+0.20%</span></td></tr>
+</table></div>
+<div class="table-wrap"><table>
+<tr><th>Losers</th><th class="n">Change</th></tr>
+<tr><td>Tech Mahindra</td><td class="n"><span class="down">−3.61%</span></td></tr>
+<tr><td>Hindustan Unilever</td><td class="n"><span class="down">−2.92%</span></td></tr>
+<tr><td>Bharat Electronics</td><td class="n"><span class="down">−2.72%</span></td></tr>
+<tr><td>Wipro</td><td class="n"><span class="down">−2.64%</span></td></tr>
+<tr><td>Bharti Airtel</td><td class="n"><span class="down">−2.51%</span></td></tr>
+</table></div>
+</div>
+<div class="micro-label">Sectoral Pulse</div>
+<div class="table-wrap"><table>
+<tr><th>Index</th><th class="n">Change</th><th>Note</th></tr>
+<tr><td>Nifty Housing Finance</td><td class="n"><span class="up">+2.04%</span></td><td>Rare gainer</td></tr>
+<tr><td>Nifty Bank</td><td class="n"><span class="down">−0.02%</span></td><td>Held up best</td></tr>
+<tr><td>Nifty Metal</td><td class="n"><span class="down">−0.20%</span></td><td>Mild fall</td></tr>
+<tr><td>Nifty PSU Bank</td><td class="n"><span class="down">−0.22%</span></td><td>SBI +0.02%</td></tr>
+<tr><td>Nifty Financial Services</td><td class="n"><span class="down">−0.37%</span></td><td>Bajaj Finance −1.10%</td></tr>
+<tr><td>Nifty Media</td><td class="n"><span class="down">−0.46%</span></td><td>Lower</td></tr>
+<tr><td>Nifty Pharma</td><td class="n"><span class="down">−0.55%</span></td><td>Cipla −1.78%</td></tr>
+<tr><td>Nifty Consumer Durables</td><td class="n"><span class="down">−1.17%</span></td><td>Titan −1.42%</td></tr>
+<tr><td>Nifty Auto</td><td class="n"><span class="down">−1.63%</span></td><td>M&amp;M −1.79%</td></tr>
+<tr><td>Nifty Realty</td><td class="n"><span class="down">−1.94%</span></td><td>Weak</td></tr>
+<tr><td>Nifty FMCG</td><td class="n"><span class="down">−2.09%</span></td><td>Hindustan Unilever −2.92%, ITC −2.44%</td></tr>
+<tr><td>Nifty IT</td><td class="n"><span class="down">−2.38%</span></td><td>Biggest laggard; Tech Mahindra −3.61%</td></tr>
+</table></div>
+<p class="theme-note">The Nifty 50 lost 245.60 points after touching 25,253 during the day. Selling was broad: the Nifty Midcap 100 fell 0.94% and the Smallcap 100 0.45%, and only 5 of 146 NSE equity indices rose. Reports link the fall to concern over further US rate rises, high bond yields and thin holiday participation.</p>
+<p class="sw"><b>So what for you:</b> Foreign selling and a rupee at 93 point to a cautious year-end; importers may keep January payments hedged, and IT and consumer holdings are under pressure.</p>
+<div class="micro-label">52-Week Lows (NSE, 24 Dec close)</div>
+<div class="table-wrap"><table>
+<tr><th>Stock</th><th class="n">Close (₹)</th><th class="n">52-week low (₹)</th><th>Low on</th></tr>
+<tr><td>Page Industries (PAGEIND)</td><td class="n">29,500.00</td><td class="n">28,800.00</td><td>24 Dec</td></tr>
+<tr><td>Astral (ASTRAL)</td><td class="n">1,132.00</td><td class="n">1,120.20</td><td>24 Dec</td></tr>
+<tr><td>IRCTC (IRCTC)</td><td class="n">425.35</td><td class="n">424.20</td><td>24 Dec</td></tr>
+<tr><td>Motisons (MOTISONS)</td><td class="n">7.07</td><td class="n">7.07</td><td>24 Dec</td></tr>
+<tr><td>Bata India (BATAINDIA)</td><td class="n">583.05</td><td class="n">581.10</td><td>23 Dec</td></tr>
+</table></div>
+<p class="srcline">Source: NSE (index data, Bhavcopy prices, breadth and 52-week data); closing-bell reports (Sensex); ETV Bharat and The Hindu (rupee); Kotak Neo and NSE provisional FII and DII data</p>
+</div>
+<div class="section" id="ipo">
+<div class="section-head"><span class="chip" style="background:var(--corp)">IPO</span><h2>IPOs: Open and Upcoming</h2></div>
+<style>#ipo table{table-layout:fixed;}#ipo th,#ipo td{padding:6px 3px;font-size:10px;white-space:normal;overflow-wrap:break-word;vertical-align:top;}#ipo th{font-size:8.5px;letter-spacing:0;}#ipo th:nth-child(1){width:21%;}#ipo th:nth-child(2){width:17%;}#ipo th:nth-child(3){width:18%;}#ipo th:nth-child(4){width:13%;}#ipo th:nth-child(5){width:15%;}#ipo th:nth-child(6){width:16%;}@media (min-width:900px){#ipo th,#ipo td{font-size:12.5px;padding:9px 8px;}#ipo th{font-size:10.5px;}}body.capture #ipo td,body.capture #ipo th{font-size:10px;}</style>
+<div class="table-wrap"><table>
+<tr><th>IPO</th><th>Type</th><th>Dates</th><th class="n">Price (upper band)</th><th class="n">Issue size</th><th class="n">GMP (₹ and %)</th></tr>
+<tr><td>Transline Technologies</td><td>Mainboard</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹265</td><td class="n">₹429.07 cr</td><td class="n"><span class="up">₹18 (6.79%)</span></td></tr>
+<tr><td>Oswal Cables</td><td>Mainboard</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹106</td><td class="n">₹435 cr</td><td class="n">Not quoted yet</td></tr>
+<tr><td>Shriram Food Industry</td><td>Mainboard</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹57</td><td class="n">₹150.43 cr</td><td class="n">Not quoted yet</td></tr>
+<tr><td>Conceptia Technologies</td><td>SME (NSE)</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹81</td><td class="n">₹21.07 cr</td><td class="n"><span class="up">₹20 (24.69%)</span></td></tr>
+<tr><td>Utazzo Services</td><td>SME (BSE)</td><td>28 to 30 Dec</td><td class="n">₹63</td><td class="n">₹17.49 cr</td><td class="n">Not quoted yet</td></tr>
+</table></div>
+<p class="theme-note">GMP (grey market premium) is an unofficial grey-market indicator and not a guarantee of listing gain. SME IPOs list on the NSE Emerge or BSE SME platforms and carry higher risk and lower liquidity. No issue is open for bidding today. Due to list: Anjali LabTech (28 Dec), Neptune Holidays and Ecofuel Systems (29 Dec) and NDR InvIT Trust (31 Dec).</p>
+<p class="srcline">Source: IPO trackers (IPOMarket, Alphaveda and IPOTrack; GMP as of 24 Dec); Zerodha</p>
+</div>
+<div class="section" id="global">
+<div class="section-head"><span class="chip" style="background:var(--global)">GLOBAL</span><h2>Global News Impacting Indian Markets</h2></div>
+<div class="spine" style="border-color:var(--global)">
+<div class="card">
+<p class="head"><span class="tag">US · MARKETS</span>Wall Street rises on Christmas Eve while the US 10-year yield holds above 5%</p>
+<p class="ctx">The S&amp;P 500 rose 0.71% to 7,430.93, the Dow 0.86% and the Nasdaq 0.63% in a shortened session on 24 December. The 10-year Treasury yield was 5.03% and the dollar index 106.17, up about 8% in 2026.</p>
+<p class="sw"><b>So what for you:</b> High US yields and a firm dollar keep pressure on the rupee and on foreign-currency borrowing costs.</p>
+<p class="srcline">Source: US market closing reports (24 Dec)</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">OIL · GULF</span>Brent holds near US$90.80 as a tanker is attacked off Oman</p>
+<p class="ctx">Brent settled 0.2% higher at US$90.80 on 24 December, up 0.9% over the shortened week. President Trump played down further strikes on Iran, while a projectile strike off Shinas kept shipping risk alive (covered under the Loka tab).</p>
+<p class="sw"><b>So what for you:</b> Freight, war-risk insurance and fuel-linked costs on Gulf routes deserve a check in January budgets.</p>
+<p class="srcline">Source: The Nation Thailand; The National (24 Dec)</p>
+</div>
+</div>
+</div>
+<div class="section" id="corporate">
+<div class="section-head"><span class="chip" style="background:var(--corp)">CORPORATE ACTIONS</span><h2>Significant Corporate Actions</h2></div>
+<div class="spine" style="border-color:var(--corp)">
+<div class="card">
+<p class="head"><span class="tag">BONUS · SPLIT</span>Bosch: new bonus and split shares start trading on Monday, 28 December</p>
+<p class="ctx">The record date for the 3:1 bonus issue and the split of each ₹10 share into ₹2 shares was 23 December.</p>
+<p class="sw"><b>So what for you:</b> Holdings, cost records and ESOP registers need the adjusted share count before the new shares are treated as saleable.</p>
+<p class="srcline">Source: Angel One; Business Standard; exchange reports</p>
+</div>
+</div>
+</div>
+<div class="section" id="business">
+<div class="section-head"><span class="chip" style="background:var(--corp)">BUSINESS</span><h2>General Business and Industry</h2></div>
+<div class="spine" style="border-color:var(--corp)">
+<div class="card">
+<p class="head"><span class="tag">LISTING</span>Carlsberg India lists at about a 20% premium</p>
+<p class="ctx">The shares began trading on 24 December at ₹509 on the NSE against an issue price of ₹425, after the issue was heavily subscribed.</p>
+<p class="sw"><b>So what for you:</b> A strong large debut keeps the listing window attractive for companies preparing 2027 offers.</p>
+<p class="srcline">Source: HDFC Sky; Stockpil (24 Dec)</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">ORDER WIN</span>Bondada Engineering wins a ₹5,601 crore BharatNet order in Gujarat</p>
+<p class="ctx">The advance work order from Gujarat Fibre Grid Network for BharatNet Phase III covers design, supply, installation, operation and maintenance. It is the company's largest order, and the shares rose about 17%.</p>
+<p class="sw"><b>So what for you:</b> Vendors and lenders to the project can expect working-capital and bank guarantee demand over the execution period.</p>
+<p class="srcline">Source: Business Standard; Upstox (24 Dec)</p>
+</div>
+</div>
+</div>
+<div class="section" id="regulatory">
+<div class="section-head"><span class="chip" style="background:var(--reg)">FEMA / RBI</span><h2>FEMA / RBI: Banking and Forex Compliance</h2></div>
+<div class="spine" style="border-color:var(--reg)">
+<div class="card">
+<p class="head"><span class="tag">RBI · BULLETIN</span>December Bulletin warns that inflation is becoming broad-based</p>
+<p class="ctx">The Reserve Bank of India (RBI) released its monthly Bulletin on 24 December. The State of the Economy article says activity stays resilient, inflation is above the 6% upper tolerance limit and the current account deficit eased to 2.0% of GDP in the July to September quarter.</p>
+<p class="sw"><b>So what for you:</b> Budgets for 2027-28 may assume higher interest costs for longer; the policy rate was raised by 50 basis points earlier in December.</p>
+<p class="srcline">Source: Reserve Bank of India; Business Standard; ANI (24 Dec)</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">FEMA</span>Comments on the non-resident debt investment drafts close today</p>
+<p class="ctx">The drafts accompany the RBI (Non-resident Investment in Debt Instruments) Directions, 2026 issued under the Foreign Exchange Management Act (FEMA).</p>
+<p class="act">↳ <b>Action:</b> entities that issue or hold debt open to non-residents can send comments by 25 Dec.</p>
+<p class="srcline">Source: Reserve Bank of India</p>
+</div>
+</div>
+</div>
+<div class="section" id="profession">
+<div class="section-head"><span class="chip" style="background:var(--reg)">ICAI</span><h2>ICAI and Profession: Upcoming Events</h2></div>
+<div class="spine" style="border-color:var(--reg)">
+<div class="card">
+<p class="head"><span class="tag">EVENTS</span>Insolvency convention in Mumbai and Women's Conference in Ahmedabad in January</p>
+<p class="ctx">RESOLVE-2026, the International Convention on Insolvency Resolution and Valuation of the Institute of Chartered Accountants of India (ICAI), is on 8 and 9 January 2027 at The Leela, Mumbai. HERizon 2027, the National Women's Conference, is on 9 and 10 January 2027 in Ahmedabad.<span class="pill-row" style="display:flex"><span class="pill">Both</span></span></p>
+<p class="sw"><b>So what for you:</b> Members planning continuing professional education or networking in January can register early.</p>
+<p class="srcline">Source: icai.org events listing; resolve.icai.org</p>
+</div>
+</div>
+</div>
+<div class="section" id="tax">
+<div class="section-head"><span class="chip" style="background:var(--tax)">TAX</span><h2>Income Tax and GST</h2></div>
+<div class="spine" style="border-color:var(--tax)">
+<div class="card">
+<p class="head"><span class="tag">GST</span>Lok Sabha passes the three GST amendment Bills</p>
+<p class="ctx">The Central, Integrated and Union Territory GST (Amendment) Bills, 2026 were passed by voice vote on 24 December. They remove the power of arrest, raise the prosecution threshold from ₹1 crore to ₹5 crore and bar notices below ₹10,000 under sections 73, 74 and 74A. Most changes are to take effect from 1 April 2027. They go next to the Rajya Sabha.</p>
+<p class="sw"><b>So what for you:</b> Current law applies until enactment and notification; a list of pending arrest, prosecution and small-demand matters helps size the benefit.</p>
+<p class="srcline">Source: ANI; BusinessToday (24 Dec)</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">YEAR-END</span>Six days to the 31 December cluster</p>
+<p class="ctx">Annual GST return GSTR-9 with reconciliation GSTR-9C for FY 2025-26, belated returns for Assessment Year 2026-27, Form AOC-4 without additional fees and Form 1 of the Foreign Assets of Small Taxpayers Disclosure Scheme all fall due on 31 December.</p>
+<p class="act">↳ <b>Action:</b> book-to-GST reconciliations and board approvals need to close in the three working days from 28 to 31 December.</p>
+<p class="srcline">Source: GST portal; Income Tax Department portal; MCA</p>
+</div>
+</div>
+</div>
+<div class="section" id="duedates">
+<div class="section-head"><span class="chip" style="background:var(--due)">DUE DATES</span><h2>Compliance: Date-wise from 25 Dec 2026</h2></div>
+<div class="ddtools"><button class="cp" type="button" onclick="copyDates(this)">Copy all dates</button><button class="cp" type="button" onclick="dueJPG(this)">Download JPG</button></div>
+<div class="table-wrap"><table>
+<tr><th>Date</th><th>Compliance</th><th>For</th><th>Portal</th></tr>
+<tr><td><b>25 Dec (Fri)</b></td><td><span class="cat" style="background:#0F766E">GST</span>Form GST PMT-06 (monthly payment, QRMP scheme) for November</td><td>QRMP taxpayers</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>30 Dec (Wed)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Challan-cum-statement for tax deducted on specified payments made in November (property, rent, virtual digital assets)</td><td>Deductors</td><td><a href="https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calender" target="_blank" rel="noopener">Income Tax e-Filing Calendar</a></td></tr>
+<tr><td><b>31 Dec (Thu)</b></td><td><span class="cat" style="background:#9D174D">MCA/ROC</span>Form AOC-4 (all variants) for FY 2025-26 without additional fees (General Circular 05/2026)</td><td>Companies</td><td><a href="https://www.mca.gov.in/" target="_blank" rel="noopener">MCA</a></td></tr>
+<tr><td><b>31 Dec (Thu)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Form 1 under the Foreign Assets of Small Taxpayers Disclosure Scheme</td><td>Eligible taxpayers</td><td><a href="https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calender" target="_blank" rel="noopener">Income Tax e-Filing Calendar</a></td></tr>
+<tr><td><b>31 Dec (Thu)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Belated return, and revised return without late fee, for Assessment Year 2026-27 (Income-tax Act, 1961)</td><td>Taxpayers</td><td><a href="https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calender" target="_blank" rel="noopener">Income Tax e-Filing Calendar</a></td></tr>
+<tr><td><b>31 Dec (Thu)</b></td><td><span class="cat" style="background:#0F766E">GST</span>Annual return GSTR-9 and reconciliation GSTR-9C for FY 2025-26</td><td>Registered taxpayers</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>31 Dec (Thu)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>Labour Welfare Fund annual deposit and upload</td><td>Haryana</td><td><a href="https://hrylabour.gov.in/" target="_blank" rel="noopener">Haryana Labour Department</a></td></tr>
+<tr><td><b>7 Jan (Thu)</b></td><td><span class="cat" style="background:#4F46E5">Income tax</span>Deposit of tax deducted or collected (TDS and TCS) for December</td><td>Deductors and collectors</td><td><a href="https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calender" target="_blank" rel="noopener">Income Tax e-Filing Calendar</a></td></tr>
+<tr><td><b>10 Jan (Sun)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-7 (TDS) and GSTR-8 (e-commerce TCS) for December</td><td>Deductors and e-commerce operators</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>11 Jan (Mon)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-1 for December (monthly filers)</td><td>Monthly filers</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>13 Jan (Wed)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-1 and IFF for the December quarter (QRMP) and GSTR-6 for December</td><td>QRMP taxpayers and input service distributors</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>15 Jan (Fri)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>Provident Fund ECR filing and contribution for December</td><td>Haryana</td><td><a href="https://www.epfindia.gov.in/" target="_blank" rel="noopener">EPFO</a></td></tr>
+<tr><td><b>15 Jan (Fri)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>ESIC contribution for December</td><td>All states</td><td><a href="https://www.esic.gov.in/" target="_blank" rel="noopener">ESIC</a></td></tr>
+<tr><td><b>15 Jan (Fri)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>Labour Welfare Fund half-yearly contribution</td><td>Maharashtra</td><td><a href="https://public.mlwb.in/public" target="_blank" rel="noopener">Maharashtra Labour Welfare Board</a></td></tr>
+<tr><td><b>15 Jan (Fri)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>Labour Welfare Fund annual contribution</td><td>Karnataka</td><td><a href="https://klwbapps.karnataka.gov.in/" target="_blank" rel="noopener">Karnataka Labour Welfare Board</a></td></tr>
+<tr><td><b>18 Jan (Mon)</b></td><td><span class="cat" style="background:#0F766E">GST</span>Form CMP-08 statement for the December quarter</td><td>Composition taxpayers</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>20 Jan (Wed)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-3B for December (monthly filers)</td><td>Monthly filers</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>20 Jan (Wed)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>Professional Tax monthly return (Form 5) for December</td><td>Karnataka</td><td><a href="https://ptax.karnataka.gov.in/" target="_blank" rel="noopener">Karnataka PT portal</a></td></tr>
+<tr><td><b>22 Jan (Fri)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-3B for the December quarter (QRMP scheme)</td><td>QRMP taxpayers in Maharashtra, Karnataka and other Category 1 states</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>24 Jan (Sun)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-3B for the December quarter (QRMP scheme)</td><td>QRMP taxpayers in Haryana, Delhi and other Category 2 states</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
+<tr><td><b>31 Jan (Sun)</b></td><td><span class="cat" style="background:#9D174D">MCA/ROC</span>Forms MGT-7 and MGT-7A for FY 2025-26 without additional fees (General Circular 05/2026)</td><td>Companies</td><td><a href="https://www.mca.gov.in/" target="_blank" rel="noopener">MCA</a></td></tr>
+</table></div>
+<p class="theme-note">Dates are as listed on the respective portals; please confirm on the portals as well. A notified change supersedes the date.</p>
+</div>
+<div class="section" id="weekahead">
+<div class="section-head"><span class="chip" style="background:var(--ink)">WEEK AHEAD</span><h2>The Week Ahead</h2></div>
+<div class="spine" style="border-color:var(--ink)">
+<div class="card">
+<p class="head"><span class="tag">MARKET SENTIMENT</span>Broad decline on Christmas Eve, though volatility keeps falling</p>
+<p class="ctx">Nifty 50 closed at 25,280.40 (−0.96%), with the Nifty Midcap 100 down 0.94% and the Smallcap 100 down 0.45%. Only 5 of 146 NSE equity indices rose (3.4%), and 1,108 mainboard stocks advanced against 1,856 declines (36.8% advancing), a broad decline. India VIX closed at 12.66, 10.59% lower over a week and 28.47% lower over a month, against a one-year average of 14.90. Monday 28 December is the next session, with US yields, oil and the Gulf to watch.</p>
+<p class="srcline">Source: NSE Bhavcopy (24 Dec close)</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">IPO</span>Five issues open on Monday 28 December</p>
+<p class="ctx">Transline Technologies, Oswal Cables, Shriram Food Industry, Conceptia Technologies (SME) and Utazzo Services (SME) are open from 28 to 30 December. The highest quoted premium is Conceptia at ₹20 (24.69%), followed by Transline at ₹18 (6.79%). Anjali LabTech lists on 28 December.</p>
+<p class="srcline">Source: IPO trackers (24 Dec)</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">PARLIAMENT</span>Both Houses meet again on 28 December</p>
+<p class="ctx">The GST Bills move to the Rajya Sabha, and the Banking Corporate Governance Reforms Bill is one to track. The Winter Session runs to 30 December.</p>
+<p class="srcline">Source: ANI; Outlook</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">DATES</span>GST payment today, then the year-end filing cluster</p>
+<p class="ctx">GST PMT-06 falls due today for taxpayers under the Quarterly Return Monthly Payment (QRMP) scheme. The 31 December cluster includes GSTR-9 and 9C, belated returns, AOC-4, the foreign asset disclosure Form 1 and the Haryana Labour Welfare Fund deposit.</p>
+<p class="srcline">Source: Respective portals</p>
+</div>
+</div>
+</div>
+</div>
+<div class="panel" id="panel2">
+<div class="ptitle">Loka: News · AI</div>
+<div class="brief">
+<div class="bt">Today in brief</div>
+<ul>
+<li><b>Gulf:</b> two Indian sailors are missing after a tanker was struck off Oman.</li>
+<li><b>Parliament:</b> the Banking Corporate Governance Reforms Bill was moved in the Lok Sabha.</li>
+<li><b>Neighbourhood:</b> Sheikh Hasina has announced a return to Bangladesh, with 26 December the reported date.</li>
+<li><b>Technology:</b> President Trump says he will sign tighter AI chip export controls, and a Dutch court halted sales of Meta smart glasses.</li>
+<li><b>Sport:</b> India sealed the T20 series against Sri Lanka in Cuttack.</li>
+</ul>
+</div>
+<div class="section" id="bn-politics">
+<div class="section-head"><span class="chip" style="background:var(--bn-politics)">POLITICS &amp; GOVERNANCE</span><h2>Politics &amp; Governance</h2></div>
+<div class="spine" style="border-color:var(--bn-politics)">
+<div class="card">
+<p class="head"><span class="tag">India · Parliament</span>Banking governance Bill moved in the Lok Sabha</p>
+<p class="ctx">Finance Minister Nirmala Sitharaman moved to introduce the Banking Corporate Governance Reforms Bill, 2026 on 24 December amid Opposition objections.</p>
+<p class="act">↳ <b>India impact:</b> bank boards and large borrowers have a governance change to follow.</p>
+<div class="pill-row"><span class="pill">India</span></div>
+<p class="srcline">Source: Outlook; ANI (24 Dec)</p>
+</div>
+</div>
+</div>
+<div class="section" id="bn-geo">
+<div class="section-head"><span class="chip" style="background:var(--bn-geo)">INTERNATIONAL</span><h2>International Relations &amp; Geopolitics</h2></div>
+<div class="spine" style="border-color:var(--bn-geo)">
+<div class="card">
+<p class="head"><span class="tag">World · Gulf</span>Two Indian sailors missing after a tanker is struck off Oman</p>
+<p class="ctx">India's shipping minister said a projectile struck the MT Al Tarf at anchorage off Shinas on 24 December, with 13 Indian seafarers on board. Eight Indians were brought ashore safely, three wounded are under treatment and the Omani Coast Guard is searching for two. A British maritime agency reported that a tug attached to the vessel took the impact.</p>
+<p class="act">↳ <b>India impact:</b> seafarer safety and shipping costs through the Gulf are directly at stake.</p>
+<div class="pill-row"><span class="pill">World</span></div>
+<p class="srcline">Source: The National; New Arab; Arab News (24 Dec)</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">India · Bangladesh</span>Sheikh Hasina announces a return from India, with 26 December the reported date</p>
+<p class="ctx">The former Prime Minister, sentenced to death in absentia in Bangladesh, has announced a return. The Ministry of External Affairs said on 22 December that its position on Dhaka's extradition request is unchanged, and border security has been tightened at Petrapole.</p>
+<p class="act">↳ <b>India impact:</b> the next few days matter for ties with Dhaka and for movement across the eastern border.</p>
+<div class="pill-row"><span class="pill">World</span></div>
+<p class="srcline">Source: Daily Pioneer; webindia123 (22 to 25 Dec)</p>
+</div>
+</div>
+</div>
+<div class="section" id="bn-tech">
+<div class="section-head"><span class="chip" style="background:var(--bn-tech)">TECHNOLOGY &amp; AI</span><h2>Technology &amp; AI</h2></div>
+<div class="spine" style="border-color:var(--bn-tech)">
+<div class="card">
+<p class="head"><span class="tag">World · US and China</span>Trump says he will sign tighter AI chip export controls</p>
+<p class="ctx">The package passed the House 331-0 after clearing the Senate, and includes the Chip Security Act, which calls for safeguards to detect diverted chips. The President said on 24 December that he will sign it, and Beijing has warned of countermeasures.</p>
+<p class="act">↳ <b>India impact:</b> Indian data centre and AI buyers may face added checks on advanced chips.</p>
+<div class="pill-row"><span class="pill">World</span></div>
+<p class="srcline">Source: Axios; Roll Call; NBC News (21 to 24 Dec)</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">World · Privacy</span>Dutch court halts sales of Meta smart glasses</p>
+<p class="ctx">An Amsterdam court issued a preliminary injunction on 24 December stopping sales over the risk of covert recording, and barred use of Dutch residents' recordings for AI training. Meta says it will appeal.</p>
+<p class="act">↳ <b>India impact:</b> a useful marker for how data protection law may treat wearable cameras as India's own rules take effect.</p>
+<div class="pill-row"><span class="pill">World</span></div>
+<p class="srcline">Source: ABC News; TechCrunch; PBS (24 Dec)</p>
+</div>
+</div>
+</div>
+<div class="section" id="bn-environment">
+<div class="section-head"><span class="chip" style="background:var(--bn-environment)">ENVIRONMENT &amp; CLIMATE</span><h2>Environment &amp; Climate</h2></div>
+<div class="spine" style="border-color:var(--bn-environment)">
+<div class="card">
+<p class="head"><span class="tag">India · Weather</span>Fog and cold wave greet Christmas in Delhi and the north</p>
+<p class="ctx">Delhi saw shallow to moderate fog with dense patches on 25 December, and the India Meteorological Department issued a yellow alert. Fog earlier in the week disrupted many flights and trains.</p>
+<p class="act">↳ <b>India impact:</b> travel and dispatch schedules in north India need buffer time.</p>
+<div class="pill-row"><span class="pill">India</span></div>
+<p class="srcline">Source: The Open Press; The Tribune</p>
+</div>
+</div>
+</div>
+<div class="section" id="bn-sports">
+<div class="section-head"><span class="chip" style="background:var(--bn-sports)">SPORTS</span><h2>Sports</h2></div>
+<div class="spine" style="border-color:var(--bn-sports)">
+<div class="card">
+<p class="head"><span class="tag">India · Cricket</span>India seal the T20 series against Sri Lanka in Cuttack</p>
+<p class="ctx">India won the second match by 30 runs on 24 December, scoring 191 for 8 and holding Sri Lanka to 161 for 7. Ishan Kishan made 82. It was the 2,000th international for India's men.</p>
+<p class="act">↳ <b>India impact:</b> a series win with a match to spare and a landmark for Indian cricket.</p>
+<div class="pill-row"><span class="pill">India</span></div>
+<p class="srcline">Source: Outlook; Asianet News (24 Dec)</p>
+</div>
+</div>
+</div>
+<div class="section" id="ai">
+<div class="section-head"><span class="chip" style="background:var(--bn-tech)">AI</span><h2>AI: Built, New and Coming</h2></div>
+<div class="spine" style="border-color:var(--bn-tech)">
+<div class="card">
+<p class="head"><span class="tag">BEING BUILT</span>India's network of data and AI labs</p>
+<p class="ctx">The government told Parliament that 244 data and AI labs are planned or set up across 23 states and Union Territories, of which 27 are operating. About 111 million graphics processor hours had been allocated under the IndiaAI Mission by 2025-26.</p>
+<p class="act">↳ <b>India impact:</b> a wider pool of entry-level data skills in smaller cities may help finance shared-service hiring.</p>
+<p class="srcline">Source: IANS; Newskart (24 Dec)</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">WHAT IS NEW</span>Gemini connects to shopping apps; Indian speech and document models arrive</p>
+<p class="ctx">Google's Gemini and AI Mode can now connect to eight apps in India, including BigBasket, Zepto and Swiggy Instamart. Bodhan AI, incubated at IIT Madras, introduced models for speech recognition, speech generation, translation and optical character recognition.</p>
+<p class="act">↳ <b>Relevance for finance:</b> Indian-language document reading may help with invoices and records; connected apps call for care on work accounts.</p>
+<p class="srcline">Source: Press reports (24 Dec)</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">COMING UP</span>Should advanced models be tested before release?</p>
+<p class="ctx">The IT ministry has published a consultation paper with 26 questions, including whether advanced models should clear safety and security evaluations before release in India. Core duties under the Digital Personal Data Protection Rules begin on 13 May 2027.</p>
+<p class="act">↳ <b>Relevance for finance:</b> AI vendor contracts can carry a clause for new testing or disclosure duties.</p>
+<p class="srcline">Source: CASRAI; AI Policy Radar</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">TOOL OF THE DAY</span>Gemini in Google Sheets: ask for formulas, analysis and charts in plain language</p>
+<p class="ctx"><b>What it does:</b> Gemini, from Google, works in a side panel in Sheets to create tables and formulas, analyse data and draw charts.</p>
+<p class="ctx"><b>How to use it for a finance task (budget versus actual variance):</b><br>1. Lay out budget and actual figures by account and month in one clean table.<br>2. Open the Ask Gemini button at the top right.<br>3. Ask for variance and percentage columns, then the ten largest variances.<br>4. Ask for a chart and a short commentary draft.<br>5. Check the formulas and totals against the ledger before using the output.</p>
+<p class="ctx"><b>Price tier:</b> paid, with an eligible Google Workspace or Google AI plan. <b>Caution:</b> use a work account with approved data terms, and keep confidential figures out of personal accounts.</p>
+<p class="srcline">Source: Google Docs Editors Help</p>
+</div>
+</div>
+</div>
+</div>
+<div class="panel" id="panel3">
+<div class="ptitle">Adhyatma: Vedanta · Mind</div>
+<div class="section" id="v-gita">
+<div class="section-head"><span class="chip" style="background:var(--vd-gita)">गीता</span><h2>गीता / Bhagavad Gita</h2></div>
+<div class="spine" style="border-color:var(--vd-gita)">
+<div class="card">
+<p class="head"><span class="tag">गीता 2.63</span>क्रोध से विवेक तक की गिरावट</p>
+<p class="sk">क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः ।<br>स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">सम्मोहः = मूढ़भाव; स्मृतिविभ्रमः = स्मृति का भ्रमित होना; बुद्धिनाशः = निर्णय-शक्ति का नाश; प्रणश्यति = पतन होता है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> श्रीकृष्ण बताते हैं कि क्रोध से मोह, मोह से स्मृति का भ्रम और उससे बुद्धि (discernment) का नाश होता है। बुद्धि गिरते ही मनुष्य अपने मार्ग से गिर जाता है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> तीखा सन्देश लिखने के बाद उसे कुछ समय रोककर दोबारा पढ़ना।</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">गीता 5.23</span>वेग को सह लेने वाला सुखी</p>
+<p class="sk">शक्नोतीहैव यः सोढुं प्राक्शरीरविमोक्षणात् ।<br>कामक्रोधोद्भवं वेगं स युक्तः स सुखी नरः ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">शक्नोति = समर्थ होता है; सोढुम् = सहने में; प्राक् शरीरविमोक्षणात् = शरीर छूटने से पहले; वेगम् = आवेग; युक्तः = योगी।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> जो इसी जीवन में काम और क्रोध से उठने वाले वेग (surge) को सह लेता है, वही योगी और सुखी है। वेग का उठना अन्त नहीं; उसमें बह जाना बन्धन है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> आवेग उठने पर साँस की दस गिनती तक कोई कदम न उठाना।</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">गीता 9.26</span>प्रेम से अर्पित छोटी भेंट</p>
+<p class="sk">पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।<br>तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">पत्रम् = पत्ता; तोयम् = जल; प्रयच्छति = अर्पित करता है; भक्त्युपहृतम् = भक्ति से लाया हुआ; प्रयतात्मनः = शुद्ध मन वाले का।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> भगवान कहते हैं कि शुद्ध मन से भक्तिपूर्वक दिया गया पत्ता, फूल, फल या जल भी वे स्वीकार करते हैं। महत्त्व वस्तु के मूल्य का नहीं, भाव (devotion) का है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> दिन में एक छोटा काम बिना दिखावे के अर्पण-भाव से करना।</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">गीता 16.2</span>अक्रोध और अपैशुन</p>
+<p class="sk">अहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम् ।<br>दया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अपैशुनम् = चुगली या निन्दा न करना; अलोलुप्त्वम् = लालच का अभाव; मार्दवम् = कोमलता; ह्रीः = लज्जा; अचापलम् = चंचलता न होना।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> ये दैवी सम्पदा (divine qualities) के गुण हैं: अहिंसा, सत्य, अक्रोध, त्याग, शान्ति, निन्दा न करना, दया और कोमलता। सत्य के साथ कोमलता भी दैवी गुण मानी गई है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी की अनुपस्थिति में वही कहना जो उसके सामने भी कहा जा सके।</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">गीता 17.15</span>वाणी का तप</p>
+<p class="sk">अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत् ।<br>स्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अनुद्वेगकरम् = उद्वेग न करने वाला; प्रियहितम् = प्रिय और हितकारी; स्वाध्याय = शास्त्र का अध्ययन; वाङ्मयं तपः = वाणी का तप।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> जो वचन उद्वेग न जगाए, सच्चा, प्रिय और हितकारी हो, तथा स्वाध्याय का अभ्यास, वाणी का तप (austerity of speech) कहलाता है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> बोलने से पहले तीन कसौटियाँ देखना: सच, हित और कहने का ढंग।</p>
+</div>
+</div>
+</div>
+<div class="section" id="v-bhagavatam">
+<div class="section-head"><span class="chip" style="background:var(--vd-bhag)">भागवतम्</span><h2>श्रीमद्भागवतम् / Shrimad Bhagavatam</h2></div>
+<div class="spine" style="border-color:var(--vd-bhag)">
+<div class="card">
+<p class="head"><span class="tag">भागवतम् 1.2.14</span>एकाग्र मन से श्रवण-कीर्तन</p>
+<p class="sk">तस्मादेकेन मनसा भगवान् सात्वतां पतिः ।<br>श्रोतव्यः कीर्तितव्यश्च ध्येयः पूज्यश्च नित्यदा ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">एकेन मनसा = एकाग्र मन से; सात्वतां पतिः = भक्तों के स्वामी; ध्येयः = ध्यान करने योग्य; नित्यदा = सदा।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> सूतजी कहते हैं कि इसलिए एकाग्र मन से भक्तवत्सल भगवान का सदा श्रवण, कीर्तन, ध्यान और पूजन करना चाहिए। भक्ति नित्य अभ्यास से टिकती है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> दिन का एक निश्चित समय श्रवण या कीर्तन के लिए रखना।</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">भागवतम् 2.3.10</span>हर कामना वाला भी भगवान को भजे</p>
+<p class="sk">अकामः सर्वकामो वा मोक्षकाम उदारधीः ।<br>तीव्रेण भक्तियोगेन यजेत पुरुषं परम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अकामः = निष्काम; सर्वकामः = सब कामनाओं वाला; उदारधीः = उदार बुद्धि वाला; तीव्रेण = दृढ़; यजेत = आराधना करे।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> शुकदेवजी कहते हैं कि निष्काम हो, अनेक कामनाओं वाला हो या मोक्ष चाहने वाला, बुद्धिमान दृढ़ भक्तियोग से परम पुरुष की आराधना करे। भक्ति का द्वार सबके लिए खुला है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> मन शुद्ध न लगे तब भी प्रार्थना को टालने के बजाय आरम्भ कर देना।</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">भागवतम् 3.25.24</span>साधु-संग की याचना</p>
+<p class="sk">त एते साधवः साध्वि सर्वसङ्गविवर्जिताः ।<br>सङ्गस्तेष्वथ ते प्रार्थ्यः सङ्गदोषहरा हि ते ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">साध्वि = हे साध्वी माता; सर्वसङ्गविवर्जिताः = सब आसक्तियों से मुक्त; प्रार्थ्यः = माँगने योग्य; सङ्गदोषहराः = कुसंग के दोष हरने वाले।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> कपिल मुनि देवहूति से कहते हैं कि आसक्ति से मुक्त साधुओं का संग माँगना चाहिए, क्योंकि वे संग से लगे दोष दूर करते हैं। संग मन का स्वभाव गढ़ता है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> जिस संग से मन शान्त होता है, उसके लिए सप्ताह में समय निकालना।</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">भागवतम् 3.25.33</span>निष्काम भक्ति की शक्ति</p>
+<p class="sk">अनिमित्ता भागवती भक्तिः सिद्धेर्गरीयसी ।<br>जरयत्याशु या कोशं निगीर्णमनलो यथा ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अनिमित्ता = बिना स्वार्थ की; गरीयसी = श्रेष्ठ; जरयति = पचा देती है; कोशम् = सूक्ष्म आवरण; अनलः = जठराग्नि।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> कपिल मुनि कहते हैं कि निष्काम भगवद्भक्ति सिद्धि से भी श्रेष्ठ है; जैसे जठराग्नि भोजन पचाती है, वैसे वह सूक्ष्म शरीर के आवरण को गला देती है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> भक्ति के किसी एक अभ्यास को फल की माँग जोड़े बिना करना।</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">भागवतम् 3.29.27</span>सबमें विराजमान प्रभु का सम्मान</p>
+<p class="sk">अथ मां सर्वभूतेषु भूतात्मानं कृतालयम् ।<br>अर्हयेद्दानमानाभ्यां मैत्र्याभिन्नेन चक्षुषा ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">कृतालयम् = निवास करने वाले; अर्हयेत् = सम्मान करे; दानमानाभ्याम् = दान और आदर से; अभिन्नेन चक्षुषा = समदृष्टि से।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> कपिल रूप भगवान कहते हैं कि सब प्राणियों में आत्मा रूप से बसे मुझको दान, आदर, मित्रता और समदृष्टि से पूजना चाहिए। प्राणियों का सम्मान भी पूजा है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> जिससे तीव्र असहमति हो, उसके साथ भी आदर की भाषा बनाए रखना।</p>
+</div>
+</div>
+</div>
+<div class="section" id="v-mind">
+<div class="section-head"><span class="chip" style="background:var(--vd-mind)">मन / Mind</span><h2>मन का विश्लेषण / Mind: Outrage and Devotion</h2></div>
+<div class="spine" style="border-color:var(--vd-mind)">
+<div class="card">
+<p class="head"><span class="tag">नकारात्मक भाव / Negative emotion</span>नैतिक आक्रोश (Moral Outrage)</p>
+<p class="ctx"><b>परिभाषा / Definition</b><br>नैतिक आक्रोश वह तीखा गुस्सा है जो किसी को गलत (wrong) या अन्याय करते देखकर उठता है, चाहे हानि अपनी न हो।<br><i>In short: it is anger at a perceived wrong, even one done to others.</i></p>
+<p class="ctx"><b>मूल कारण और मन की कार्य-प्रणाली / Root Cause &amp; Mechanism</b><br>मन न्याय और अपने मूल्यों (values) की रक्षा चाहता है, साथ ही "मैं सही पक्ष में हूँ" का भाव भी पाता है। आधी जानकारी पर निर्णय बन जाता है और हर नया प्रमाण उसी ओर पढ़ा जाता है।<br><i>In short: it guards our values and also flatters our sense of being right.</i></p>
+<p class="ctx"><b>ट्रिगर बिन्दु / Triggering Points</b><br>अचानक आई खबर, सोशल मीडिया के कटे हुए अंश, नियम तोड़ते लोग, थकान और अपने जैसे लोगों की भीड़ का साथ।<br><i>In short: sudden news, clipped posts, fatigue and group cheer set it off.</i></p>
+<p class="ctx"><b>हानि / Harms</b><br>जल्दबाज़ी में आरोप, रिश्तों में दरार, नींद में खलल, और ऊर्जा का बोलने में खर्च होकर काम तक न पहुँचना।<br><i>In short: it can wrong people, strain ties and replace action with noise.</i></p>
+<p class="ctx"><b>समाधान / Solution</b><br>आक्रोश को संकेत मानकर पहले यह अलग करना कि क्या पक्का पता है और क्या अनुमान, राहत देता है। कुछ घंटे का विराम और फिर एक ठोस कदम, जैसे सीधे बात करना या सही मंच पर शिकायत करना, उसे उपयोगी बनाता है।<br><i>In short: check facts, wait a little, then take one concrete step.</i></p>
+<details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra">
+<p class="ctx"><b>यह कैसे दिखता है / How It Shows Up</b><br>विचार: "ऐसे लोगों को छोड़ा कैसे जा सकता है"; शरीर: गर्मी, तेज़ धड़कन; वाणी: व्यंग्य; व्यवहार: तुरन्त आगे भेजना। शुरुआती संकेत है सामने वाले को केवल खलनायक देखना।<br><i>In short: seeing only a villain is an early warning.</i></p>
+<p class="ctx"><b>पक्षपात और भ्रान्तियाँ / Biases &amp; Fallacies</b><br>पुष्टि पक्षपात (confirmation bias), मूल आरोपण त्रुटि (fundamental attribution error) और अपने पक्ष के प्रति नरमी (in-group bias)।<br><i>In short: we excuse our side and condemn the other’s character.</i></p>
+<p class="ctx"><b>लाभ / Benefits and Adaptive Function</b><br>स्वस्थ रूप में यह अन्याय के विरुद्ध खड़े होने और नियम सुधारने की ऊर्जा देता है। विकृत रूप में यह भीड़ का दण्ड और आत्म-प्रशंसा बन जाता है।<br><i>In short: it can power reform or turn into mob punishment.</i></p>
+<p class="ctx"><b>उदाहरण / Worked Example</b><br>एक व्यक्ति ने पड़ोसी का आधा वीडियो देखकर समूह में उन्हें क्रूर लिख दिया। दूसरी बार ऐसी स्थिति में उसने पहले फ़ोन करके पूरी बात पूछी, फिर केवल जो सच था वही संस्था को बताया।<br><i>In short: asking first changed an accusation into help.</i></p>
+<p class="ctx"><b>मिलते-जुलते भाव / Look-alikes</b><br>साधारण क्रोध अपनी हानि पर होता है; ईर्ष्या दूसरे की सफलता पर; करुणा पीड़ित की ओर देखती है, आक्रोश दोषी की ओर।<br><i>In short: compassion looks at the victim, outrage at the offender.</i></p>
+<p class="ctx"><b>कब यह उचित है / When It Is Legitimate</b><br>जब तथ्य पक्के हों, हानि वास्तविक हो और कोई कदम सम्भव हो। परीक्षण: यही काम अपने प्रिय ने किया होता तो क्या निर्णय यही रहता?<br><i>In short: apply the same standard to your own side.</i></p>
+<p class="ctx"><b>फिर चूक हो जाए तो / Relapse Plan</b><br>गलत आरोप फैल जाए तो उसे स्वीकार करना, उसी मंच पर सुधार लिखना और आगे बिना जाँच साझा न करने की सीमा तय करना।<br><i>In short: admit, correct in the same place and reset the rule.</i></p>
+<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक (Stoic): गलत करने वाला अज्ञान में भी हो सकता है। सद्गुण-नीति (Virtue Ethics): उचित बात पर, उचित मात्रा में, उचित ढंग से क्रोध। वेदान्त: गीता 16.2 का अक्रोध और अपैशुन।<br><i>In short: right cause, right measure, right manner.</i></p>
+<p class="ctx"><b>सामान्य भूलें और मिथक / Common Mistakes &amp; Myths</b><br>मिथक: जितना तेज़ गुस्सा, उतनी गहरी नैतिकता; भूल: साझा कर देने को ही कर्तव्य पूरा मान लेना।<br><i>In short: loudness is not the same as goodness.</i></p>
+<p class="ctx"><b>दूसरों में पहचानना / Seeing It in Others</b><br>बार-बार वही विषय, असहमति को दुष्टता कहना; ऐसे में पहले उनकी चिन्ता को सुनना और फिर तथ्य पूछना सहायक होता है।<br><i>In short: hear the concern before questioning the facts.</i></p>
+<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) इस आक्रोश में कितना न्याय है और कितना अपनी श्रेष्ठता का सुख? 2) कौन-सी वैसी ही गलती मैं स्वयं करता हूँ?<br><i>In short: ask what pleasure and what blind spot it carries.</i></p>
+<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>हर आक्रोश पर तीन पंक्तियाँ: पक्का तथ्य, अनुमान और एक सम्भव कदम।<br><i>In short: note fact, guess and step each time.</i></p>
+</div></details>
+<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> sharp anger at a wrong, even when the harm is not to us.<br><b>Root cause:</b> protecting values while enjoying the sense of being right.<br><b>Triggers:</b> sudden news, clipped posts, rule breakers, fatigue, group support.<br><b>Harms:</b> hasty accusations, strained ties, poor sleep, noise in place of action.<br><b>Solution:</b> separate fact from guess, pause, take one concrete step.<br><b>How it shows up:</b> villain thinking, heat, sarcasm, instant forwarding.<br><b>Biases:</b> confirmation bias, attribution error, in-group bias.<br><b>Benefits:</b> energy to resist injustice; distorted, it becomes mob punishment.<br><b>Example:</b> a half video led to an accusation; a phone call first led to an accurate report.<br><b>Look-alikes:</b> anger is about our own harm, envy about another’s success, compassion looks at the victim.<br><b>When legitimate:</b> facts are sure, harm is real, action is possible; same verdict if a loved one did it.<br><b>Relapse plan:</b> admit, correct publicly, reset the sharing rule.<br><b>Lenses:</b> Stoic, virtue ethics, Gita 16.2.<br><b>Myths:</b> louder anger means deeper morals; sharing completes one’s duty.<br><b>In others:</b> listen to the concern, then ask for facts.<br><b>Hard questions:</b> how much is justice and how much superiority; where do you do the same?<br><b>Practice:</b> write fact, guess and one step each time.</div></details>
+</div>
+<div class="card">
+<p class="head"><span class="tag">सकारात्मक भाव / Positive emotion</span>भक्ति / प्रेमपूर्ण समर्पण (Devotion)</p>
+<p class="ctx"><b>परिभाषा / Definition</b><br>भक्ति (devotion) भगवान या किसी उच्च आदर्श के प्रति प्रेम, आदर और समर्पण है, जिसमें देने का भाव माँगने से बड़ा होता है।<br><i>In short: it is love and dedication that gives more than it asks.</i></p>
+<p class="ctx"><b>स्रोत / Source</b><br>श्रवण, साधु-संग, कृतज्ञता, नियमित स्मरण और अपनी सीमाओं की विनम्र पहचान।<br><i>In short: listening, good company, gratitude and remembrance feed it.</i></p>
+<p class="ctx"><b>लाभ और प्रमाण / Benefits &amp; Evidence</b><br>हैरोल्ड कोएनिग (Harold Koenig) की शोध-समीक्षाओं में धार्मिक-आध्यात्मिक सहभागिता का बेहतर मानसिक स्वास्थ्य से सम्बन्ध (association) बताया गया है; इससे कारण सिद्ध नहीं होता।<br><i>In short: studies link religious involvement with wellbeing, without proving cause.</i></p>
+<p class="ctx"><b>कैसे विकसित करें / How to Cultivate</b><br>थोड़ा पर रोज़ का अभ्यास, जैसे नाम-स्मरण, पाठ का एक अंश या किसी की निःस्वार्थ सेवा, भाव को जड़ देता है।<br><i>In short: a small daily practice and service build it.</i></p>
+<p class="ctx"><b>बनाए रखना और आनन्द लेना / How to Sustain &amp; Savour</b><br>अभ्यास के बाद कुछ पल ठहरकर उस शान्ति को अनुभव करना और प्रिय संग में भगवत्-चर्चा करना।<br><i>In short: pause to savour it and share it in good company.</i></p>
+<details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra">
+<p class="ctx"><b>अति या दिखावे का खतरा / Overdoing &amp; Performative Risk</b><br>पूजा को प्रदर्शन बनाना, अपने मार्ग को ही श्रेष्ठ कहना या कर्तव्य छोड़ देना।<br><i>In short: display, superiority and neglect of duty distort it.</i></p>
+<p class="ctx"><b>दूसरों में फैलाना / How to Spread It</b><br>उपदेश से अधिक आचरण, आमंत्रण बिना दबाव के, और सेवा में साथ।<br><i>In short: example and gentle invitation spread it.</i></p>
+<p class="ctx"><b>उदाहरण / Worked Example</b><br>एक गृहस्थ रोज़ सुबह दस मिनट पाठ करता था पर घर में चिड़चिड़ा रहता था। उसने पाठ के साथ माता-पिता की सेवा को भी अर्पण मानना आरम्भ किया, और घर का वातावरण कोमल हुआ।<br><i>In short: devotion deepened when it reached daily conduct.</i></p>
+<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक (Stoic): विश्व-व्यवस्था के प्रति आदर। सद्गुण-नीति (Virtue Ethics): निष्ठा और श्रद्धा चरित्र गढ़ती हैं। वेदान्त: गीता 9.26 और भागवतम् 3.25.33 की निष्काम भक्ति।<br><i>In short: loyalty and reverence shape character.</i></p>
+<p class="ctx"><b>सामान्य भूलें और मिथक / Common Mistakes &amp; Myths</b><br>मिथक: भक्ति बुढ़ापे का काम है; मिथक: भक्त को प्रश्न नहीं पूछने चाहिए।<br><i>In short: it suits every age and welcomes sincere questions.</i></p>
+<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) मेरी पूजा में प्रेम अधिक है या सौदा? 2) जिन्हें मैं पसन्द नहीं करता, उनमें भी क्या मैं उसी प्रभु का आदर करता हूँ?<br><i>In short: ask whether it is love or barter.</i></p>
+<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>हर दिन पाँच मिनट स्मरण और एक गुप्त सेवा।<br><i>In short: five minutes of remembrance and one unseen service.</i></p>
+</div></details>
+<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> love, reverence and surrender to God or a higher ideal, giving more than asking.<br><b>Source:</b> listening, good company, gratitude, remembrance, humility.<br><b>Benefits and evidence:</b> Harold Koenig’s reviews report an association between religious involvement and mental wellbeing, not proof of cause.<br><b>Cultivate:</b> a small daily practice and selfless service.<br><b>Sustain:</b> pause to savour it and talk of it with good company.<br><b>Overdoing:</b> display, spiritual superiority, neglect of duty.<br><b>Spread:</b> conduct, gentle invitation, shared service.<br><b>Example:</b> daily reading became real when serving parents was also treated as an offering.<br><b>Lenses:</b> Stoic reverence, virtue of loyalty, Gita 9.26 and Bhagavatam 3.25.33.<br><b>Myths:</b> only for old age; devotees must not ask questions.<br><b>Hard questions:</b> love or barter; do you honour the same Lord in those you dislike?<br><b>Practice:</b> five minutes of remembrance and one unseen service daily.</div></details>
+</div>
+<div class="card"><p class="ctx"><b>आक्रोश से भक्ति तक / From outrage to devotion:</b> भागवतम् 3.29.27 सब प्राणियों में बसे प्रभु को आदर और समदृष्टि से पूजने की बात कहता है। दोषी में भी उस उपस्थिति को याद रखना आक्रोश को न्याय की ओर मोड़ता है।<br><i>Bhagavatam 3.29.27 asks us to honour the Lord living in every being; remembering this turns outrage towards justice.</i></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function showTab(n){
+    [0,1,2,3].forEach(function(i){
+      document.getElementById('panel'+i).classList.toggle('active', i===n);
+      var nv=document.getElementById('nav'+i); if(nv) nv.classList.toggle('active', i===n);
+      document.getElementById('tab'+i).classList.toggle('active', i===n);
+    });
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+  function go(id){
+    var el = document.getElementById(id);
+    if (el) el.scrollIntoView({behavior:'smooth'});
+  }
+  /* sticky date bar appears after scrolling past the header */
+  function bar(){ var b=document.getElementById('datebar'); if(b) b.classList.toggle('show', window.scrollY>70); }
+  window.addEventListener('scroll', bar, {passive:true}); bar();
+  /* print / PDF: expand all collapsed sections first */
+  var _op=[];
+  function openAll(){ _op=[]; document.querySelectorAll('details').forEach(function(d){ _op.push(d.open); d.open=true; }); }
+  function restore(){ document.querySelectorAll('details').forEach(function(d,i){ d.open=!!_op[i]; }); }
+  window.addEventListener('beforeprint', openAll); window.addEventListener('afterprint', restore);
+  function flash(btn,msg,orig){ if(!btn) return; btn.textContent=msg; if(orig) setTimeout(function(){ btn.textContent=orig; },2200); }
+  async function saveBlob(blob,name){
+    try{
+      if(window.claude && window.claude.use){
+        var d=await window.claude.use('downloads');
+        if(d){ await d.save({filename:name,data:blob}); return 'saved'; }
+      }
+    }catch(e){ return (e && e.code==='declined') ? 'declined' : 'failed'; }
+    try{ var u=URL.createObjectURL(blob); var a=document.createElement('a'); a.href=u; a.download=name; document.body.appendChild(a); a.click(); document.body.removeChild(a); setTimeout(function(){ URL.revokeObjectURL(u); },4000); return 'saved'; }catch(e){ return 'failed'; }
+  }
+  function saveMsg(r,ok){ return r==='saved'?ok:(r==='declined'?'Cancelled':'Download not available'); }
+  function setActive(n){
+    [0,1,2,3].forEach(function(i){
+      document.getElementById('panel'+i).classList.toggle('active', i===n);
+      var nv=document.getElementById('nav'+i); if(nv) nv.classList.toggle('active', i===n);
+      document.getElementById('tab'+i).classList.toggle('active', i===n);
+    });
+  }
+  async function doPrint(btn,mode){
+    var orig=btn?btn.textContent:'';
+    if(!window.html2canvas||!(window.jspdf&&window.jspdf.jsPDF)){ flash(btn,'Could not load PDF tools',orig); return; }
+    flash(btn,'Preparing PDF…');
+    var names=['Panchang','Artha','Loka','Adhyatma'];
+    var secLabel={'v-gita':'Gita','v-bhagavatam':'Bhagavatam','v-mind':'Mind'};
+    var prev=0; [0,1,2,3].forEach(function(i){ if(document.getElementById('panel'+i).classList.contains('active')) prev=i; });
+    var tabs=(mode==='all')?[0,1,2,3]:[prev];
+    document.body.classList.add('capture');
+    try{
+      var mx=8, top=19, bot=10, cw=210-2*mx, ch=297-top-bot;
+      var wrap=document.querySelector('.wrap'), parts=[];
+      for(var ti=0; ti<tabs.length; ti++){
+        var t=tabs[ti]; setActive(t); window.scrollTo(0,0);
+        await new Promise(function(r){ setTimeout(r,80); });
+        var wt=wrap.getBoundingClientRect().top;
+        var cv=await html2canvas(wrap,{scale:2,backgroundColor:'#FFFFFF',useCORS:true,windowWidth:780});
+        var sc=cv.width/wrap.offsetWidth, coarse=[], fine=[], heads=[];
+        function grab(sel,arr){ wrap.querySelectorAll(sel).forEach(function(el){ var r=el.getBoundingClientRect(); if(r.height<2) return; arr.push([(r.top-wt)*sc,(r.bottom-wt)*sc]); }); }
+        grab('.card,.section-head,.brief,tr,.dd,.micro-label,.strip,.ptitle,header,.theme-note,.note',coarse);
+        grab('p,li,tr,h1,h2,.section-head,.ptitle,.micro-label,.strip,.date,.card > div,.dd',fine);
+        grab('.section-head,.micro-label,.ptitle,header,.section-head + .theme-note,.section-head + .note',heads);
+        var pxPage=Math.floor(cv.width*ch/cw);
+        var isHead=function(bt){ for(var i=0;i<heads.length;i++){ if(Math.abs(heads[i][1]-bt)<8) return true; } return false; };
+        var pick=function(iv,y0){
+          var lim=y0+pxPage, best=0;
+          iv.forEach(function(q){ var bt=q[1];
+            if(bt>y0+pxPage*0.3 && bt<=lim && bt>best && !isHead(bt)){
+              var ok=true; for(var k=0;k<iv.length;k++){ if(iv[k][0]+2<bt && iv[k][1]-2>bt){ ok=false; break; } }
+              if(ok) best=bt;
+            }});
+          return best;
+        };
+        var cuts=[], y=0;
+        while(y<cv.height){
+          var yEnd;
+          if(y+pxPage>=cv.height) yEnd=cv.height; else { var c=pick(coarse,y)||pick(fine,y); yEnd=c?Math.floor(c):y+pxPage; }
+          cuts.push([y,yEnd]); y=yEnd;
+        }
+        var secs=[]; var nv=document.getElementById('nav'+t);
+        if(nv) nv.querySelectorAll('button').forEach(function(bn){
+          var m=(bn.getAttribute('onclick')||'').match(/go\('([^']+)'\)/); if(!m) return;
+          var el=document.getElementById(m[1]); if(!el) return;
+          var yy=(el.getBoundingClientRect().top-wt)*sc; secs.push({id:m[1],label:secLabel[m[1]]||bn.textContent.trim(),y:yy});
+        });
+        parts.push({t:t,cv:cv,cuts:cuts,secs:secs});
+      }
+      var start={}, pg=1;
+      parts.forEach(function(P){ start[P.t]=pg; P.first=pg; pg+=P.cuts.length; });
+      parts.forEach(function(P){ P.secs.forEach(function(S){ var k=0; P.cuts.forEach(function(c,i){ if(S.y>=c[0]-2) k=i; }); S.page=P.first+k; }); });
+      var pdf=new window.jspdf.jsPDF({unit:'mm',format:'a4'}), first=true;
+      parts.forEach(function(P){
+        P.cuts.forEach(function(c,i){
+          if(!first) pdf.addPage(); first=false;
+          if(mode==='all'){
+            var w=(cw-3*2)/4;
+            tabs.forEach(function(tt,j){
+              var x=mx+j*(w+2), act=(tt===P.t);
+              pdf.setFillColor(act?21:239,act?25:239,act?43:247); pdf.roundedRect(x,4,w,6.2,1.2,1.2,'F');
+              pdf.setFont('helvetica','bold'); pdf.setFontSize(8.5); pdf.setTextColor(act?255:91,act?255:98,act?255:117);
+              pdf.text(names[tt],x+w/2,8.2,{align:'center'});
+              pdf.link(x,4,w,6.2,{pageNumber:start[tt]});
+            });
+          }
+          if(P.secs.length){
+            var x2=mx, y2=(mode==='all')?12.2:5.2;
+            pdf.setFont('helvetica','bold'); pdf.setFontSize(7);
+            P.secs.forEach(function(S){
+              var tw=pdf.getTextWidth(S.label)+4;
+              pdf.setFillColor(246,247,250); pdf.setDrawColor(210,214,225); pdf.roundedRect(x2,y2,tw,4.4,2,2,'FD');
+              pdf.setTextColor(60,66,85); pdf.text(S.label,x2+2,y2+3.1);
+              pdf.link(x2,y2,tw,4.4,{pageNumber:S.page});
+              x2+=tw+1.5;
+            });
+          }
+          var h=c[1]-c[0];
+          var sl=document.createElement('canvas'); sl.width=P.cv.width; sl.height=h;
+          var cx=sl.getContext('2d'); cx.fillStyle='#FFFFFF'; cx.fillRect(0,0,sl.width,sl.height); cx.drawImage(P.cv,0,c[0],P.cv.width,h,0,0,P.cv.width,h);
+          pdf.addImage(sl.toDataURL('image/jpeg',0.92),'JPEG',mx,top,cw,h*cw/P.cv.width);
+        });
+      });
+      var nm=(mode==='all')?'Sanjaya_25_Dec_2026.pdf':'Sanjaya_'+names[tabs[0]]+'_25_Dec_2026.pdf';
+      var r=await saveBlob(pdf.output('blob'),nm);
+      flash(btn,saveMsg(r,'PDF saved ✓'),orig);
+    }catch(e){ flash(btn,'PDF not available here',orig); }
+    finally{ document.body.classList.remove('capture'); setActive(prev); }
+  }
+  function copyDates(btn){
+    var rows=[].slice.call(document.querySelectorAll('#duedates table tr')).slice(1);
+    var out=['*Compliance due dates : Sanjaya, 25 Dec 2026*',''];
+    rows.forEach(function(r){ var c=r.querySelectorAll('td'); if(c.length<3) return;
+      out.push('• '+c[0].innerText.trim()+' : '+c[1].innerText.trim()+' (For: '+c[2].innerText.trim()+')'); });
+    out.push('','Please confirm dates on the respective official portals.');
+    var t=out.join('\n'), orig='Copy all dates';
+    function ok(){ flash(btn,'Copied ✓',orig); }
+    function fb(){ try{ var ta=document.createElement('textarea'); ta.value=t; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); var r=document.execCommand('copy'); document.body.removeChild(ta); if(r){ ok(); return; } }catch(e){}
+      if(navigator.share){ navigator.share({text:t}).catch(function(){}); } else { flash(btn,'Copy not available',orig); } }
+    try{ if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(ok,fb); return; } }catch(e){}
+    fb();
+  }
+  async function dueJPG(btn){
+    var orig='Download JPG';
+    if(!window.html2canvas){ flash(btn,'Could not load image tool',orig); return; }
+    flash(btn,'Preparing…');
+    var el=document.getElementById('duedates'); document.body.classList.add('cap1');
+    try{
+      var cv=await html2canvas(el,{scale:2,backgroundColor:'#F6F7FA',useCORS:true});
+      cv.toBlob(async function(b){ if(b){ var r=await saveBlob(b,'Sanjaya_Due_Dates_25_Dec_2026.jpg'); flash(btn,saveMsg(r,'JPG saved ✓'),orig); } else { flash(btn,'JPG not available here',orig); } },'image/jpeg',0.92);
+    }catch(e){ flash(btn,'JPG not available here',orig); }
+    finally{ document.body.classList.remove('cap1'); }
+  }
+  /* share: copy a card as WhatsApp-ready text */
+  function wa(n){
+    var o='';
+    n.childNodes.forEach(function(c){
+      if(c.nodeType===3){ o+=c.nodeValue; }
+      else if(c.nodeType===1){
+        var t=c.tagName;
+        if(t==='BR') o+='\n';
+        else if(t==='B'||t==='STRONG'){ var x=wa(c).trim(); o+=x?'*'+x+'*':''; }
+        else if(t==='I'||t==='EM'){ var x2=wa(c).trim(); o+=x2?'_'+x2+'_':''; }
+        else o+=wa(c);
+      }
+    });
+    return o;
+  }
+  function tidy(x){ return x.replace(/[ \t]+/g,' ').replace(/ *\n */g,'\n').trim(); }
+  function monoTable(tb){
+    var rows=[].map.call(tb.querySelectorAll('tr'),function(r){ return {h:!!r.querySelector('th'), c:[].map.call(r.children,function(c){ return tidy(c.textContent); })}; });
+    if(!rows.length) return '';
+    var n=Math.max.apply(null,rows.map(function(r){return r.c.length;})), num=[], cap=[];
+    for(var i=0;i<n;i++){
+      var body=rows.filter(function(r){return !r.h;}).map(function(r){return r.c[i]||'';});
+      num.push(i>0 && body.every(function(t){ return /^[₹$+−\-\d]/.test(t) && t.length<=16; }));
+      cap.push(num[i]?999:(i===0?20:18));
+    }
+    function wrap(t,W){ var w=t.split(' '), ls=[], cur=''; w.forEach(function(x){ if(cur && (cur+' '+x).length>W){ ls.push(cur); cur=x; } else cur=cur?cur+' '+x:x; }); if(cur) ls.push(cur); return ls.length?ls:['']; }
+    function cell(r,t,i){ if(r.h) t=t.toUpperCase(); return wrap(t,cap[i]); }
+    var wd=[]; for(i=0;i<n;i++) wd.push(0);
+    rows.forEach(function(r){ for(var i=0;i<n;i++){ cell(r,r.c[i]||'',i).forEach(function(x){ if(x.length>wd[i]) wd[i]=x.length; }); } });
+    function pad(t,w,right){ var g=Array(Math.max(0,w-t.length)+1).join(' '); return right?g+t:t+g; }
+    var LIM=999, groups=[], cur=[0], w=wd[0];
+    for(i=1;i<n;i++){ if(cur.length>1 && w+1+wd[i]>LIM){ groups.push(cur); cur=[0]; w=wd[0]; } cur.push(i); w+=1+wd[i]; }
+    groups.push(cur);
+    var blocks=groups.map(function(g){
+      var out=[];
+      rows.forEach(function(r){
+        var cells=g.map(function(i){ return cell(r,r.c[i]||'',i); });
+        var h=Math.max.apply(null,cells.map(function(x){return x.length;}));
+        for(var k=0;k<h;k++){ out.push(cells.map(function(x,j){ return pad(x[k]||'',wd[g[j]],num[g[j]]); }).join(' ').replace(/\s+$/,'')); }
+        if(r.h) out.push(g.map(function(i){ return Array(wd[i]+1).join('─'); }).join(' '));
+      });
+      return '```\n'+out.join('\n')+'\n```';
+    });
+    return blocks.join('\n');
+  }
+  function cardText(c,notail){
+    var parts=[];
+    Array.prototype.forEach.call(c.children,function(k){
+      if(k.classList.contains('cpw')) return;
+      if(k.classList.contains('head')){
+        var tg=k.querySelector('.tag'), tx=tg?tg.textContent.trim():'';
+        var h=k.cloneNode(true); var t2=h.querySelector('.tag'); if(t2) t2.remove();
+        parts.push((tx?'['+tx+'] ':'')+'*'+tidy(h.textContent)+'*');
+      } else if(k.classList.contains('pill-row')){
+        parts.push(Array.prototype.map.call(k.children,function(x){return x.textContent.trim();}).join(' · '));
+      } else if(k.tagName==='TABLE'||(k.classList.contains('table-wrap')&&k.querySelector('table'))){
+        parts.push(monoTable(k.tagName==='TABLE'?k:k.querySelector('table')));
+      } else if(k.tagName==='DETAILS'){
+        if(k.open){ var sm=k.querySelector('summary'); k.querySelectorAll('.extra').forEach(function(e){ parts.push(tidy(wa(e))); }); }
+      } else { parts.push(tidy(wa(k))); }
+    });
+    if(!notail) parts.push('_Sanjaya · 25 Dec 2026_');
+    return parts.filter(function(x){return x;}).join('\n\n');
+  }
+  function blockText(root){
+    function blk(n){
+      var out=[];
+      Array.prototype.forEach.call(n.children,function(k){
+        if(k.classList.contains('cpw')||k.classList.contains('ddtools')) return;
+        var tg=k.tagName, kids=[].slice.call(k.children);
+        if(k.classList.contains('card')){ out.push(cardText(k,true)); }
+        else if(k.classList.contains('section-head')){ var ch=k.querySelector('.chip'), h=k.querySelector('h2'); out.push((ch?'['+ch.textContent.trim().replace(/\[/g,'(').replace(/\]/g,')')+'] ':'')+'*'+tidy(h?h.textContent:k.textContent)+'*'); }
+        else if(k.classList.contains('micro-label')||k.classList.contains('bt')){ out.push('*'+tidy(k.textContent).toUpperCase()+'*'); }
+        else if(tg==='TABLE'||k.classList.contains('table-wrap')){
+          var tb=(tg==='TABLE')?k:k.querySelector('table');
+          out.push(monoTable(tb));
+        }
+        else if(k.classList.contains('strip')){ out.push(kids.map(function(c){ return tidy(wa(c)); }).join(' · ')); }
+        else if(tg==='UL'){ kids.forEach(function(li){ out.push('• '+tidy(wa(li))); }); }
+        else if(kids.length && kids.every(function(c){ return c.tagName==='DIV'; })){ out.push.apply(out,blk(k)); }
+        else if(kids.length && kids.every(function(c){ return c.tagName==='SPAN'; })){ out.push('\u0001'+tidy(kids.map(function(c){ return wa(c); }).join(' '))); }
+        else { var tx=tidy(wa(k)); if(tx){ if(!kids.length && parseInt(k.style.fontWeight||0,10)>=700) tx='*'+tx+'*'; out.push(tx); } }
+      });
+      return out;
+    }
+    var lines=blk(root); lines.push('_Sanjaya · 25 Dec 2026_');
+    var res='', prevRow=false, first=true;
+    lines.filter(function(x){ return x; }).forEach(function(l){
+      var hdr=l.charAt(0)==='\u0002', row=hdr||l.charAt(0)==='\u0001'; if(row) l=l.slice(1);
+      if(!first) res+=((row&&prevRow&&!hdr)||l.charAt(0)==='•')?'\n':'\n\n';
+      res+=l; prevRow=row; first=false;
+    });
+    return res;
+  }
+  function cp(btn){
+    var host=btn.closest('[data-cp]'); var t=host?blockText(host):cardText(btn.closest('.card'));
+    function ok(){ btn.textContent='Copied ✓'; setTimeout(function(){ btn.textContent='Copy for WhatsApp'; },1600); }
+    function fb(){
+      try{ var ta=document.createElement('textarea'); ta.value=t; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); var r=document.execCommand('copy'); document.body.removeChild(ta); if(r){ ok(); return; } }catch(e){}
+      if(navigator.share){ navigator.share({text:t}).catch(function(){}); } else { btn.textContent='Copy not available'; }
+    }
+    try{ if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(ok,fb); return; } }catch(e){}
+    fb();
+  }
+  ['#panel0 > .card','.brief','#markets','#commodities','#weekahead'].forEach(function(sel){
+    document.querySelectorAll(sel).forEach(function(c){
+      c.setAttribute('data-cp','1');
+      var w=document.createElement('div'); w.className='cpw';
+      var b=document.createElement('button'); b.className='cp'; b.type='button'; b.textContent='Copy for WhatsApp'; b.onclick=function(){ cp(b); };
+      w.appendChild(b); c.appendChild(w);
+    });
+  });
+  document.querySelectorAll('.spine > .card').forEach(function(c){
+    if(c.closest('#weekahead')) return;
+    var w=document.createElement('div'); w.className='cpw';
+    var b=document.createElement('button'); b.className='cp'; b.type='button'; b.textContent='Copy for WhatsApp'; b.onclick=function(){ cp(b); };
+    w.appendChild(b); c.appendChild(w);
+  });
+  /* wide screens: all four tabs flow as one page; scrolling past the end of a tab moves to the next */
+  (function(){
+    var mq=window.matchMedia('(min-width:900px)');
+    var _show=showTab;
+    showTab=function(n){
+      if(!document.body.classList.contains('capture') && !document.body.classList.contains('cap1')){
+        setActive(n);
+        var el=document.getElementById('panel'+n); if(el) el.scrollIntoView({behavior:'smooth'});
+      } else { _show(n); }
+    };
+    var tick=false;
+    function spy(){
+      tick=false;
+      if(document.body.classList.contains('capture') || document.body.classList.contains('cap1')) return;
+      var thr=(mq.matches?Math.max(160,window.innerHeight*0.25):230), act=0;
+      for(var k=0;k<4;k++){ if(document.getElementById('tab'+k).classList.contains('active')) act=k; }
+      var cur=0;
+      for(var i=0;i<4;i++){ var r=document.getElementById('panel'+i).getBoundingClientRect(); if(r.top<=thr) cur=i; }
+      if(cur<act){ var ra=document.getElementById('panel'+act).getBoundingClientRect(); if(ra.top<=thr+70) cur=act; }
+      if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4) cur=3;
+      if(!document.getElementById('tab'+cur).classList.contains('active')) setActive(cur);
+    }
+    window.addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(spy); } },{passive:true});
+  })();
+</script>
+<script data-goatcounter="https://sanjaya.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+ var bs=document.querySelectorAll('.hdrbtn');
+ if(bs.length && !document.getElementById('sjx')){
+  var last=bs[bs.length-1];
+  function mk(t,h,ext){var a=document.createElement('a');a.className='hdrbtn';a.textContent=t;a.href=h;a.style.cssText='text-decoration:none;white-space:nowrap;display:inline-block;';if(ext){a.target='_blank';a.rel='noopener';}return a;}
+  var f=mk('Share feedback','https://docs.google.com/forms/d/e/1FAIpQLScdYX6O2Qac92yWWOvYs3u6KnieWZnAjh4IGkyH9bJbbqR9mg/viewform',1);f.id='sjx';
+  var l=mk('Latest briefing','../',0);
+  last.insertAdjacentElement('afterend',l); l.insertAdjacentElement('afterend',f);
+ }
+ var a=document.createElement('a');a.href='../';a.textContent='\u2190 Latest briefing';
+ a.style.cssText='position:fixed;right:12px;bottom:12px;z-index:99999;background:#15192B;color:#fff;font:700 12px sans-serif;padding:8px 12px;border-radius:100px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.3);';
+ document.body.appendChild(a);})();
+</script>
+<style>@media (min-width:900px){body:not(.capture):not(.cap1) .sticky{margin-top:172px !important;}}</style>
+</body>
+</html>
