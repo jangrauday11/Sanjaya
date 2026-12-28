@@ -14,7 +14,6 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
 
-
 <style>
   :root{
     --bg:#F6F7FA; --card:#FFFFFF; --ink:#15192B; --sub:#5B6275; --line:#E6E8EF;
@@ -222,16 +221,83 @@
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
+<style>
+/* ---- laptop / full-screen finish v3 uartha (screens 900px and wider only; phone untouched) ---- */
+@media (min-width:900px){
+  :root{--bg:#F5F6F8;--ink:#121B2B;--sub:#5A6475;--line:#E3E6EC;--gold:#96711F;--navy:#0B1F3A;--navy2:#13294A;--serif:"Source Serif 4","Source Serif Pro",Georgia,serif;--sans:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;}
+  body:not(.capture):not(.cap1){background:#F5F6F8 !important;font-family:var(--sans);}
+  body:not(.capture):not(.cap1) .wrap{max-width:1260px !important;grid-template-columns:260px minmax(0,1fr) !important;column-gap:40px !important;padding:0 32px 72px !important;}
+  body:not(.capture):not(.cap1) .wrap::before{left:max(0px,calc((100vw - 1260px)/2)) !important;top:18px !important;bottom:18px !important;width:316px !important;border-radius:16px !important;background:radial-gradient(90% 60% at 80% 30%,rgba(30,55,96,.6),rgba(0,0,0,0) 70%),#061428 !important;box-shadow:0 1px 2px #0b1f3a0d,0 12px 32px -12px #0b1f3a40 !important;}
+  body:not(.capture):not(.cap1) .panel{max-width:none !important;}
+  body:not(.capture):not(.cap1) #panel0 > .card{max-width:none !important;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);column-gap:36px;grid-auto-flow:row dense;font-size:15px !important;line-height:1.6 !important;padding:22px 28px !important;}
+  body:not(.capture):not(.cap1) #panel0 > .card > *{grid-column:1 / -1;}
+  body:not(.capture):not(.cap1) #panel0 > .card > [style*="14px 1fr"],body:not(.capture):not(.cap1) #panel0 > .card > #p-today{grid-column:1;}
+  body:not(.capture):not(.cap1) #panel0 > .card > [style*="62px 1fr"],body:not(.capture):not(.cap1) #panel0 > .card > #p-upcoming{grid-column:2;}
+  body:not(.capture):not(.cap1) #p-today,body:not(.capture):not(.cap1) #p-upcoming{font-family:var(--serif);font-weight:600;color:var(--navy);font-size:18px !important;margin-top:18px !important;}
+  body:not(.capture):not(.cap1) .wrap{font-family:var(--sans);}
+  /* masthead and menu */
+  body:not(.capture):not(.cap1) header h1{font-family:var(--serif);font-weight:600;font-size:34px;letter-spacing:-.01em;}
+  body:not(.capture):not(.cap1) header .date{color:#E0BD72;letter-spacing:.14em;font-weight:600;font-family:var(--sans);}
+  body:not(.capture):not(.cap1) .tabs button.active{background:#F6F1E6;color:#0B1F3A;box-shadow:inset 3px 0 0 #B8913A;}
+  body:not(.capture):not(.cap1) .tabs button{color:#C9D3E6;font-family:var(--sans);}
+  body:not(.capture):not(.cap1) .tabs button small{color:#9FB0CC;}
+  body:not(.capture):not(.cap1) #nav1 button:last-child{box-shadow:inset 0 0 0 1px rgba(255,255,255,.4);}
+  /* headings */
+  body:not(.capture):not(.cap1) .ptitle{font-family:var(--serif);font-weight:600;font-size:34px;letter-spacing:-.4px;color:var(--navy);position:relative;padding-bottom:14px;}
+  body:not(.capture):not(.cap1) .ptitle::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:3px;border-radius:3px;background:linear-gradient(115deg,#9C7424,#C9A04A 40%,#E6C77F 55%,#A9812F);}
+  body:not(.capture):not(.cap1) .section-head h2{font-family:var(--serif);font-weight:600;font-size:24px;color:var(--navy);}
+  body:not(.capture):not(.cap1) .section-head{border-bottom:1px solid var(--line);padding-bottom:12px;}
+  body:not(.capture):not(.cap1) .chip{font-size:12px;letter-spacing:.08em;padding:5px 13px;}
+  /* cards: more columns when the screen allows */
+  body:not(.capture):not(.cap1) .spine{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+  body:not(.capture):not(.cap1) .spine > .card{border-radius:16px;padding:20px 22px;border-color:var(--line);background:#fff;box-shadow:0 1px 2px #0b1f3a0d,0 12px 32px -12px #0b1f3a2e;}
+  body:not(.capture):not(.cap1) .spine > .card:only-child{grid-column:1 / -1;}
+  body:not(.capture):not(.cap1) .card .head{font-family:var(--serif);font-size:17px;line-height:1.38;font-weight:600;color:var(--navy);}
+  body:not(.capture):not(.cap1) .card .head .tag{font-family:var(--sans);font-size:10.5px;background:#EEF1F6;color:#13294A;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;}
+  body:not(.capture):not(.cap1) .card .ctx{font-size:15px;line-height:1.68;color:#1F2538;}
+  body:not(.capture):not(.cap1) .card .act{font-size:14px;line-height:1.6;color:#2A3047;border-top:1px solid var(--line);}
+  body:not(.capture):not(.cap1) .sw{font-size:14.5px;line-height:1.6;color:#2B2A22;background:#F6F1E6;border-left:3px solid #B8913A;border-radius:8px;padding:9px 12px;}
+  /* small print made readable: no faint italics */
+  body:not(.capture):not(.cap1) .theme-note,body:not(.capture):not(.cap1) .note{font-size:14px;font-style:normal;line-height:1.6;color:#363C52;}
+  body:not(.capture):not(.cap1) .srcline{font-size:13px;line-height:1.5;color:#4E546A;}
+  body:not(.capture):not(.cap1) .micro-label{font-size:12.5px;color:#96711F;letter-spacing:.09em;text-transform:uppercase;}
+  body:not(.capture):not(.cap1) .pill{font-size:12px;color:#363C52;}
+  body:not(.capture):not(.cap1) details.more summary{font-size:13px;color:#96711F;}
+  body:not(.capture):not(.cap1) details.more .extra{font-size:14.5px;color:#1F2538;background:#F6F1E6;border:1px solid #E8DFC8;}
+  body:not(.capture):not(.cap1) .cp,body:not(.capture):not(.cap1) .hdrbtn{font-size:12px;color:#363C52;border-color:#C9CDDC;}
+  /* tables */
+  body:not(.capture):not(.cap1) table{font-size:14.5px;border-radius:16px;border:1px solid var(--line);box-shadow:0 1px 2px #0b1f3a0d,0 12px 32px -14px #0b1f3a2e;}
+  body:not(.capture):not(.cap1) th{background:#F5F6F8;color:#13294A;font-size:11.5px;letter-spacing:.07em;padding:12px 16px;}
+  body:not(.capture):not(.cap1) td{padding:12px 16px;border-top:1px solid #E7E9F1;color:#1F2538;}
+  body:not(.capture):not(.cap1) tr:nth-child(even) td{background:#FAFBFC;}
+  body:not(.capture):not(.cap1) tbody tr:hover td,body:not(.capture):not(.cap1) tr:hover td{background:#F6F1E6;}
+  body:not(.capture):not(.cap1) .gl table{font-size:14px;}
+  body:not(.capture):not(.cap1) .gl th{font-size:11px;padding:11px 14px;}
+  body:not(.capture):not(.cap1) .gl td{padding:11px 14px;}
+  body:not(.capture):not(.cap1) #duedates th,body:not(.capture):not(.cap1) #duedates td{font-size:14px;}
+  body:not(.capture):not(.cap1) .up{color:#13803A;}
+  body:not(.capture):not(.cap1) .down{color:#C0322A;}
+  /* market strip */
+  body:not(.capture):not(.cap1) .strip{background:radial-gradient(60% 120% at 80% 40%,rgba(30,55,96,.7),rgba(0,0,0,0) 70%),#061428;color:#D3DCEC;font-size:14.5px;padding:15px 22px;border:0;border-radius:16px;box-shadow:0 12px 32px -12px #0b1f3a59;}
+  body:not(.capture):not(.cap1) .strip b{color:#fff;}
+  body:not(.capture):not(.cap1) .strip .up{color:#5BE38C;}
+  body:not(.capture):not(.cap1) .strip .down{color:#FF8A94;}
+  body:not(.capture):not(.cap1) .sk{font-family:var(--serif);font-size:18px;line-height:1.8;color:#4B2208;}
+  body:not(.capture):not(.cap1) #panel1,body:not(.capture):not(.cap1) #panel2,body:not(.capture):not(.cap1) #panel3{border-top:1px solid var(--line);}
+}
+
+</style>
 </head>
 <body>
 <div class="wrap">
 <header>
 <h1>Sanjaya</h1>
-<div class="date">27 December 2026 · Sunday</div>
+<div class="date">28 December 2026 · Monday</div>
 <button class="hdrbtn" type="button" onclick="doPrint(this,'cur')">PDF · this tab</button> <button class="hdrbtn" type="button" onclick="doPrint(this,'all')">PDF · all tabs</button>
 </header>
 <div class="sticky">
-<div class="datebar" id="datebar"><span><b>Sanjaya</b> · 27 Dec 2026 · Sunday</span><button type="button" onclick="doPrint(this,'cur')">PDF</button></div>
+<div class="datebar" id="datebar"><span><b>Sanjaya</b> · 28 Dec 2026 · Monday</span><button type="button" onclick="doPrint(this,'cur')">PDF</button></div>
 <div class="tabs">
 <button id="tab0" class="active" onclick="showTab(0)">Panchang<small>Tithi · Festivals</small></button>
 <button id="tab1" onclick="showTab(1)">Artha<small>Finance · Tax · Markets</small></button>
@@ -242,18 +308,16 @@
 <button onclick="go('markets')" style="background:var(--mkt)">Markets</button>
 <button onclick="go('ipo')" style="background:var(--corp)">IPO</button>
 <button onclick="go('global')" style="background:var(--global)">Global</button>
-<button onclick="go('regulatory')" style="background:var(--reg)">FEMA / RBI</button>
 <button onclick="go('profession')" style="background:var(--reg)">ICAI</button>
 <button onclick="go('tax')" style="background:var(--tax)">Tax</button>
 <button onclick="go('duedates')" style="background:var(--due)">Due Dates</button>
 <button onclick="go('weekahead')" style="background:var(--ink)">Week Ahead</button>
 </div>
 <div class="scroller" id="nav2">
-<button onclick="go('bn-economy')" style="background:var(--bn-economy)">Economy</button>
+<button onclick="go('bn-politics')" style="background:var(--bn-politics)">Politics</button>
 <button onclick="go('bn-geo')" style="background:var(--bn-geo)">World</button>
-<button onclick="go('bn-environment')" style="background:var(--bn-environment)">Climate</button>
-<button onclick="go('bn-disasters')" style="background:var(--bn-disasters)">Disasters</button>
-<button onclick="go('bn-health')" style="background:var(--bn-health)">Health</button>
+<button onclick="go('bn-science')" style="background:var(--bn-science)">Science</button>
+<button onclick="go('bn-environment')" style="background:var(--bn-environment)">Weather</button>
 <button onclick="go('bn-sports')" style="background:var(--bn-sports)">Sports</button>
 <button onclick="go('ai')" style="background:var(--bn-tech)">AI</button>
 </div>
@@ -268,20 +332,21 @@
 <div class="card" style="margin:6px 0 10px;padding:12px 14px;font-size:13px;line-height:1.55;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;">
 <div><span style="color:var(--sub);font-weight:800;">मास · पक्ष</span><br><b>पौष</b> · <b>कृष्ण</b></div>
-<div><span style="color:var(--sub);font-weight:800;">तिथि</span><br><b>चतुर्थी</b> (शाम 5:12 बजे तक), फिर पंचमी</div>
+<div><span style="color:var(--sub);font-weight:800;">तिथि</span><br><b>पंचमी</b> (दोपहर 2:57 बजे तक), फिर षष्ठी</div>
 </div>
 <div style="margin-top:8px;color:var(--sub);">सूर्योदय लगभग <b>07:12 AM</b> · सूर्यास्त लगभग <b>05:32 PM</b> (दिल्ली; समय शहर अनुसार भिन्न होता है)</div>
 <div id="p-today" style="margin:12px 0 2px;font-weight:800;font-size:14px;letter-spacing:.3px;scroll-margin-top:150px;">Today / आज</div>
-<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>सबरीमला मण्डल पूजा</span></div>
-<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>मिर्ज़ा ग़ालिब जयन्ती</span></div>
-<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>राष्ट्रगान ‘जन गण मन’ के प्रथम सार्वजनिक गायन (1911) की वर्षगाँठ</span></div>
-<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>International Day of Epidemic Preparedness</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>आज कोई प्रमुख व्रत-त्योहार नहीं</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>रतन टाटा जयन्ती (1937)</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>धीरूभाई अम्बानी जयन्ती (1932)</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>अरुण जेटली जयन्ती (1952)</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>भारतीय राष्ट्रीय कांग्रेस का स्थापना दिवस (1885)</span></div>
 <div id="p-upcoming" style="margin:12px 0 2px;font-weight:800;font-size:14px;letter-spacing:.3px;scroll-margin-top:150px;">Upcoming / आगामी</div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">30 दिस.</span><span>कालाष्टमी</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">1 जन.</span><span>अंग्रेज़ी नववर्ष (New Year’s Day)</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">3 जन.</span><span>सफला एकादशी</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">4 जन.</span><span>विश्व ब्रेल दिवस</span></div>
-<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">5 जन.</span><span>मासिक शिवरात्रि</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">5 जन.</span><span>मासिक शिवरात्रि · भौम प्रदोष</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">7 जन.</span><span>पौष अमावस्या</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">9 जन.</span><span>प्रवासी भारतीय दिवस</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">10 जन.</span><span>विश्व हिन्दी दिवस</span></div>
@@ -289,23 +354,24 @@
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">12 जन.</span><span>राष्ट्रीय युवा दिवस (स्वामी विवेकानन्द जयन्ती)</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">14 जन.</span><span>लोहड़ी</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">15 जन.</span><span>मकर संक्रान्ति · पोंगल · गुरु गोबिन्द सिंह जयन्ती · सेना दिवस</span></div>
+<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">18 जन.</span><span>पौष पुत्रदा एकादशी</span></div>
 </div>
 </div>
 <div class="panel" id="panel1">
 <div class="ptitle">Artha: Finance · Tax · Markets</div>
 <div class="section" id="markets">
 <div class="section-head"><span class="chip" style="background:var(--mkt)">MARKETS</span><h2>Capital Markets</h2></div>
-<div class="note" style="margin:2px 0 6px;">Markets closed (weekend): figures are as of the Thursday 24 Dec close.</div>
-<div class="strip"><span><b>Nifty</b> 25,280.40 <span class="down">−0.96%</span></span><span><b>Sensex</b> 82,179.20 <span class="down">−0.95%</span></span><span><b>Bank Nifty</b> 62,977.10 <span class="down">−0.02%</span></span><span><b>USD/INR (24 Dec close)</b> 93.00</span><span><b>India VIX</b> 12.66 <span class="down">−3.19%</span></span><span><b>FII (net, 24 Dec)</b> <span class="down">−₹1,855 cr</span></span><span><b>DII (net)</b> <span class="up">+₹2,211 cr</span></span></div>
+<div class="note" style="margin:2px 0 6px;">Before the Monday open: figures are as of the Thursday 24 Dec close (markets were shut for Christmas).</div>
+<div class="strip"><span><b>Nifty</b> 25,280.40 <span class="down">−0.96%</span></span><span><b>Sensex</b> 82,179.20 <span class="down">−0.95%</span></span><span><b>Bank Nifty</b> 62,977.10 <span class="down">−0.02%</span></span><span><b>USD/INR (24 Dec close)</b> 93.00</span><span><b>India VIX (24 Dec)</b> 12.66 <span class="down">−3.19%</span></span><span><b>FII (net, 24 Dec)</b> <span class="down">−₹1,855 cr</span></span><span><b>DII (net)</b> <span class="up">+₹2,211 cr</span></span></div>
 <p class="theme-note" style="margin:0 0 8px;font-style:normal;"><b>Trend check:</b> Nifty 50 at 25,280 is above its 50-day average of 24,746; the Nifty Smallcap 250's 50-day average (17,663) is rising against its level 10 sessions earlier (17,609); the advance-decline ratio is 0.64 (1,418 advances, 2,209 declines). Trend mixed.</p>
 <div class="micro-label" id="commodities">Metals &amp; Commodities</div>
 <div class="table-wrap"><table>
 <tr><th>Commodity</th><th class="n">Price</th><th class="n">Day change</th><th>Note</th></tr>
-<tr><td>Gold (MCX, per 10 g)</td><td class="n">₹1,25,400</td><td class="n">Flat</td><td>24 Dec close</td></tr>
+<tr><td>Gold (MCX, per 10 g)</td><td class="n">₹1,25,400</td><td class="n"><span class="up">+0.9%</span></td><td>24 Dec close</td></tr>
 <tr><td>Silver (MCX, per kg)</td><td class="n">₹1,50,210</td><td class="n"><span class="up">+1.7%</span></td><td>24 Dec close</td></tr>
-<tr><td>Brent crude (per barrel)</td><td class="n">US$90.80</td><td class="n"><span class="up">+0.2%</span></td><td>24 Dec close</td></tr>
+<tr><td>Brent crude (per barrel)</td><td class="n">US$90.52</td><td class="n"><span class="down">−0.2%</span></td><td>24 Dec close</td></tr>
 </table></div>
-<p class="srcline">Source: Upstox (MCX February gold and March silver futures); CNBC and Reuters settlement data as reported (Brent)</p>
+<p class="srcline">Source: Upstox and Angel One (MCX February gold and March silver futures); Reuters settlement data as reported (Brent)</p>
 <div class="micro-label">Top Movers: Nifty 50 (24 Dec)</div>
 <div class="gl">
 <div class="table-wrap"><table>
@@ -333,15 +399,14 @@
 <tr><td>Nifty Metal</td><td class="n"><span class="down">−0.20%</span></td><td>Mild fall</td></tr>
 <tr><td>Nifty PSU Bank</td><td class="n"><span class="down">−0.22%</span></td><td>SBI +0.02%</td></tr>
 <tr><td>Nifty Financial Services</td><td class="n"><span class="down">−0.37%</span></td><td>Bajaj Finance −1.10%</td></tr>
-<tr><td>Nifty Media</td><td class="n"><span class="down">−0.46%</span></td><td>Lower</td></tr>
 <tr><td>Nifty Pharma</td><td class="n"><span class="down">−0.55%</span></td><td>Cipla −1.78%</td></tr>
 <tr><td>Nifty Consumer Durables</td><td class="n"><span class="down">−1.17%</span></td><td>Titan −1.42%</td></tr>
 <tr><td>Nifty Auto</td><td class="n"><span class="down">−1.63%</span></td><td>M&amp;M −1.79%</td></tr>
 <tr><td>Nifty Realty</td><td class="n"><span class="down">−1.94%</span></td><td>Weak</td></tr>
-<tr><td>Nifty FMCG</td><td class="n"><span class="down">−2.09%</span></td><td>Hindustan Unilever −2.92%, ITC −2.44%</td></tr>
+<tr><td>Nifty FMCG</td><td class="n"><span class="down">−2.09%</span></td><td>ITC −2.44%</td></tr>
 <tr><td>Nifty IT</td><td class="n"><span class="down">−2.38%</span></td><td>Biggest laggard</td></tr>
 </table></div>
-<p class="sw"><b>So what for you:</b> The next session opens after a three-day break with Hormuz shipping news still moving; treasury teams with oil or dollar exposure may review hedges before Monday.</p>
+<p class="sw"><b>So what for you:</b> Today is the first session after a three-day break, with Gulf shipping risk still live; treasury teams with oil or dollar exposure may review hedges at the open.</p>
 <div class="micro-label">52-Week Lows</div>
 <div class="table-wrap"><table>
 <tr><th>Stock</th><th class="n">52-week low</th><th class="n">Set on</th></tr>
@@ -352,7 +417,6 @@
 <tr><td>Astec Lifesciences</td><td class="n">₹470.55</td><td class="n">22 Dec</td></tr>
 </table></div>
 <p class="srcline">Source: NSE Bhavcopy (24 Dec close); quantsapp and Kotak Neo (FII and DII, provisional); press reports (Sensex, rupee)</p>
-
 </div>
 <div class="section" id="ipo">
 <div class="section-head"><span class="chip" style="background:var(--corp)">IPO</span><h2>IPOs: Open and Upcoming</h2></div>
@@ -362,37 +426,25 @@
 <tr><td>Transline Technologies</td><td>Mainboard</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹265</td><td class="n">₹429.07 cr</td><td class="n"><span class="up">₹18 (6.79%)</span></td></tr>
 <tr><td>Oswal Cables</td><td>Mainboard</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹106</td><td class="n">₹435 cr</td><td class="n"><span class="up">₹6 (5.66%)</span></td></tr>
 <tr><td>Shriram Food Industry</td><td>Mainboard</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹57</td><td class="n">₹150.43 cr</td><td class="n">Not quoted yet</td></tr>
-<tr><td>Conceptia Technologies</td><td>SME (NSE)</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹81</td><td class="n">₹21.07 cr</td><td class="n"><span class="up">₹20 (24.69%)</span></td></tr>
-<tr><td>Utazzo Services</td><td>SME (BSE)</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹63</td><td class="n">₹17.49 cr</td><td class="n">Not quoted yet</td></tr>
+<tr><td>Conceptia Technologies</td><td>SME</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹81</td><td class="n">₹21.07 cr</td><td class="n"><span class="up">₹50 (61.73%)</span></td></tr>
 </table></div>
-<p class="theme-note">GMP (grey market premium) is an unofficial grey-market indicator and not a guarantee of listing gain. SME IPOs list on the NSE Emerge or BSE SME platforms and carry higher risk and lower liquidity. No issue is open for bidding today. Due to list: Anjali LabTech (28 Dec); Neptune Holidays and Ecofuel Systems (29 Dec); Sagar Defence Engineering, Supreet Chemicals, Krishna Buildspace and Maharaja Polyfab (30 Dec); NDR InvIT Trust (31 Dec).</p>
-<p class="srcline">Source: IPO trackers (Alphave, ipomarket.in, IPO Watch and IPOTrack)</p>
+<p class="theme-note">GMP (grey market premium) is an unofficial grey-market indicator and not a guarantee of listing gain. SME IPOs list on the NSE Emerge or BSE SME platforms and carry higher risk and lower liquidity. Listings due this week: Anjali LabTech and Apar Advertisers (28 Dec); Eco Fuel Systems and Neptune Holidays (29 Dec); Sagar Defence Engineering, Supreet Chemicals, Krishna Buildspace and Maharaja Polyfab (30 Dec); NDR InvIT Trust (31 Dec).</p>
+<p class="srcline">Source: IPO trackers (IPO Master, IPOWiz, ipomarket.in) and Niftytrader</p>
 </div>
 <div class="section" id="global">
 <div class="section-head"><span class="chip" style="background:var(--global)">GLOBAL</span><h2>Global News Impacting Indian Markets</h2></div>
 <div class="spine" style="border-color:var(--global)">
 <div class="card flag-bad">
-<p class="head"><span class="tag">OIL · GULF</span>Iran reports more tanker fires from mines near Hormuz</p>
-<p class="ctx">Iran's navy said on 26 December that a third tanker caught fire after striking a mine east of the Strait of Hormuz since Friday night. Its Revolutionary Guards say the strait stays closed until the United States meets Iran's conditions, and Iran's foreign minister said no serious ceasefire talks are under way. These are Iranian official claims.</p>
-<p class="sw"><b>So what for you:</b> Oil, freight and war-risk premiums can reprice quickly when markets reopen; fuel-linked budgets deserve a sensitivity check.</p>
-<p class="srcline">Source: Investing.com; urgent.news citing Associated Press (26 Dec)</p>
+<p class="head"><span class="tag">OIL · GULF</span>Tanker strikes reported near Hormuz, yet oil stays near US$90</p>
+<p class="ctx">Iran said on 27 December that several tankers it accused of carrying smuggled oil struck mines and caught fire near the Strait of Hormuz, and its foreign minister said no serious negotiation with the United States is under way. The UK Maritime Trade Operations agency separately reported attacks on vessels on 25 and 27 December. Brent slipped below US$90 in early reports as expectations of a supply surplus next year limited gains. Tanker counts rest on Iranian claims.</p>
+<p class="sw"><b>So what for you:</b> Freight and war-risk insurance costs remain elevated even where crude is calm; landed-cost budgets for imports deserve a check.</p>
+<p class="srcline">Source: Investing.com; Bloomberg as reported (27 and 28 Dec)</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">EUROPE · ENERGY</span>Russia strikes Kyiv as the Christmas truce ends</p>
-<p class="ctx">Ukrainian authorities said missiles and drones hit Kyiv within an hour of the 48-hour truce expiring, with one person killed, more than a dozen hurt and water and heating cut in parts of the city. Two further pauses are planned, from 31 December to 2 January and from 6 to 8 January.</p>
-<p class="sw"><b>So what for you:</b> A quick settlement looks distant, so energy and commodity risk premiums are likely to persist into January.</p>
-<p class="srcline">Source: NPR; PBS; US News (26 Dec)</p>
-</div>
-</div>
-</div>
-<div class="section" id="regulatory">
-<div class="section-head"><span class="chip" style="background:var(--reg)">FEMA / RBI</span><h2>FEMA / RBI: Banking and Forex Compliance</h2></div>
-<div class="spine" style="border-color:var(--reg)">
-<div class="card">
-<p class="head"><span class="tag">BANKING · CYBER</span>Low-cost AI agents raise the cyber risk for banks</p>
-<p class="ctx">Reporting on 26 December says inexpensive AI agents are putting banks worldwide on edge. In India, a series of December incidents, including unauthorised debits at Bank of Maharashtra, has led the Reserve Bank of India (RBI) to ask banks to strengthen technology oversight and build specialist cyber teams. The six-hour incident reporting window of the Indian Computer Emergency Response Team (CERT-In) applies.</p>
-<p class="act">↳ <b>Action:</b> treasury teams can reconcile balances daily through the year-end week, keep a second payment bank ready for salary and statutory dues, and confirm the incident escalation list.</p>
-<p class="srcline">Source: Business Today (26 Dec); Elets BFSI; Daily Pioneer</p>
+<p class="head"><span class="tag">US · MARKETS</span>Wall Street reopens today for the last trading week of 2026</p>
+<p class="ctx">United States (US) markets were shut on Friday. In the shortened 24 December session the S&amp;P 500 rose 0.71% and the Nasdaq Composite 0.63%. Futures were slightly lower on Sunday night, and Federal Reserve meeting minutes and jobless claims are due later in the week.</p>
+<p class="sw"><b>So what for you:</b> Thin year-end volumes can exaggerate moves in the rupee and IT stocks; large conversions may be spread out.</p>
+<p class="srcline">Source: US market wrap reports (27 Dec)</p>
 </div>
 </div>
 </div>
@@ -400,11 +452,11 @@
 <div class="section-head"><span class="chip" style="background:var(--reg)">ICAI</span><h2>ICAI and Profession: Upcoming Events</h2></div>
 <div class="spine" style="border-color:var(--reg)">
 <div class="card">
-<p class="head"><span class="tag">EVENTS</span>Insolvency convention in Mumbai and Women's Conference in Ahmedabad in January</p>
-<p class="ctx">RESOLVE-2026, the International Convention on Insolvency Resolution and Valuation of the Institute of Chartered Accountants of India (ICAI), is on 8 and 9 January 2027 at The Leela, Mumbai. HERizon 2027, the National Women's Conference, is on 9 and 10 January 2027 in Ahmedabad.</p>
-<div class="pill-row"><span class="pill">Both</span></div>
+<p class="head"><span class="tag">EVENTS</span>Insolvency convention in Mumbai and Women’s Conference in Ahmedabad in January</p>
+<p class="ctx">RESOLVE-2026, the International Convention on Insolvency Resolution and Valuation of the Institute of Chartered Accountants of India (ICAI), is on 8 and 9 January 2027 in Mumbai. HERizon 2027, the National Women’s Conference, is on 9 and 10 January 2027 in Ahmedabad.</p>
 <p class="sw"><b>So what for you:</b> Members planning continuing professional education (CPE) or networking in January can register now.</p>
-<p class="srcline">Source: resolve.icai.org; ICAI Ahmedabad branch</p>
+<div class="pill-row"><span class="pill">Both</span></div>
+<p class="srcline">Source: resolve.icai.org; icai.org; ICAI Ahmedabad branch</p>
 </div>
 </div>
 </div>
@@ -412,15 +464,15 @@
 <div class="section-head"><span class="chip" style="background:var(--tax)">TAX</span><h2>Income Tax and GST</h2></div>
 <div class="spine" style="border-color:var(--tax)">
 <div class="card">
-<p class="head"><span class="tag">GST</span>Rajya Sabha meets on Monday with the GST amendment Bills pending</p>
-<p class="ctx">The Lok Sabha passed three Goods and Services Tax (GST) amendment Bills on 24 December, including changes to officers' arrest powers and to the prosecution threshold. The Rajya Sabha reconvenes on 28 December. As Money Bills, the upper House can only recommend changes, within 14 days.</p>
-<p class="sw"><b>So what for you:</b> Current law applies until enactment and notification; open prosecution and arrest matters are worth listing now.</p>
-<p class="srcline">Source: Outlook (24 Dec); parliamentary proceedings</p>
+<p class="head"><span class="tag">GST</span>GST amendment Bills move to the Rajya Sabha</p>
+<p class="ctx">Parliament resumes today after the Lok Sabha passed three Goods and Services Tax (GST) amendment Bills on 24 December. They now go to the Rajya Sabha; as Money Bills, the upper House can only recommend changes, within 14 days. The proposals include changes to arrest powers and relief for small-value notices below ₹10,000, with changes proposed from 1 April 2027.</p>
+<p class="sw"><b>So what for you:</b> Current law applies until enactment and notification; open prosecution, arrest and small-demand matters are worth listing now.</p>
+<p class="srcline">Source: Parliamentary proceedings; TaxGst.in; Outlook</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">YEAR-END</span>Four days to the 31 December cluster</p>
-<p class="ctx">Annual GST return GSTR-9 with reconciliation GSTR-9C for FY 2025-26, belated returns for Assessment Year 2026-27, Form AOC-4 without additional fees and Form 1 of the Foreign Assets of Small Taxpayers Disclosure Scheme all fall due on 31 December.</p>
-<p class="act">↳ <b>Action:</b> book-to-GST reconciliations and board approvals need to close between 28 and 31 December.</p>
+<p class="head"><span class="tag">YEAR-END</span>Three days to the 31 December cluster</p>
+<p class="ctx">Annual GST return GSTR-9 with reconciliation GSTR-9C for FY 2025-26, belated returns for Assessment Year 2026-27, Form AOC-4 without additional fees and Form 1 of the Foreign Assets of Small Taxpayers Disclosure Scheme all fall due on Thursday, 31 December.</p>
+<p class="act">↳ <b>Action:</b> book-to-GST reconciliations and board approvals need to close by 30 December to leave a day for filing.</p>
 <p class="srcline">Source: GST portal; Income Tax Department portal; MCA</p>
 </div>
 </div>
@@ -457,104 +509,92 @@
 <div class="section-head"><span class="chip" style="background:var(--ink)">WEEK AHEAD</span><h2>The Week Ahead</h2></div>
 <div class="spine" style="border-color:var(--ink)">
 <div class="card">
-<p class="head"><span class="tag">MARKET SENTIMENT</span>Broad decline into the break, with volatility still falling</p>
-<p class="ctx">Nifty 50 closed at 25,280.40 (−0.96%), with the Nifty Midcap 100 down 0.94% and the Smallcap 100 down 0.45%. Only 5 of 146 NSE equity indices rose (3.4%), and 1,108 mainboard stocks advanced against 1,856 declines (36.8% advancing), a broad decline. India VIX closed at 12.66, down 10.59% over a week and 28.47% over a month, against a one-year average of 14.90. Monday 28 December is the next session, with the Gulf and oil to watch first.</p>
+<p class="head"><span class="tag">MARKET SENTIMENT</span>Cautious start after a broad fall, with volatility low</p>
+<p class="ctx">Nifty 50 closed at 25,280.40 (−0.96%), with the Nifty Midcap 100 down 0.94% and the Smallcap 100 down 0.45%. Only 5 of 146 NSE equity indices rose (3.4%), and 1,108 mainboard stocks advanced against 1,856 declines (36.8% advancing), a broad decline. India VIX closed at 12.66, down 10.59% over a week and 28.47% over a month, against a one-year average of 14.90. Today’s open is the first test against weekend Gulf news.</p>
 <p class="srcline">Source: NSE Bhavcopy (24 Dec close)</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">IPO</span>Five issues open on Monday 28 December</p>
-<p class="ctx">Transline Technologies, Oswal Cables, Shriram Food Industry, Conceptia Technologies (SME) and Utazzo Services (SME) are open from 28 to 30 December. The highest quoted premium is Conceptia at ₹20 (24.69%), then Transline at ₹18 (6.79%) and Oswal at ₹6 (5.66%). Listings run from Anjali LabTech on Monday to NDR InvIT Trust on 31 December.</p>
+<p class="head"><span class="tag">IPO</span>Four issues open today, 28 December</p>
+<p class="ctx">Transline Technologies, Oswal Cables, Shriram Food Industry and Conceptia Technologies (SME) are open from 28 to 30 December. Quoted premiums: Conceptia ₹50 (61.73%), Transline ₹18 (6.79%) and Oswal ₹6 (5.66%). Listings run from Anjali LabTech today to NDR InvIT Trust on 31 December.</p>
 <p class="srcline">Source: IPO trackers</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">PARLIAMENT</span>Rajya Sabha reconvenes on 28 December</p>
-<p class="ctx">The three GST amendment Bills passed by the Lok Sabha are the finance item to follow.</p>
-<p class="srcline">Source: Outlook (24 Dec)</p>
+<p class="head"><span class="tag">PARLIAMENT</span>Winter Session in its last days</p>
+<p class="ctx">The Rajya Sabha stage of the GST amendment Bills is the finance item to follow before the session ends, expected on 30 December.</p>
+<p class="srcline">Source: Parliamentary proceedings</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">NEIGHBOURHOOD</span>Sheikh Hasina's stated return date is Monday</p>
-<p class="ctx">The Awami League says the former Bangladesh Prime Minister will cross at Benapole on the morning of 28 December; covered under the Loka tab.</p>
-<p class="srcline">Source: AFP reports (26 Dec)</p>
+<p class="head"><span class="tag">COMPLIANCE</span>30 and 31 December filings</p>
+<p class="ctx">30 December: challan-cum-statement for tax deducted on specified payments made in November. 31 December: GSTR-9 and 9C, belated income-tax returns, AOC-4 and the Haryana Labour Welfare Fund deposit.</p>
+<p class="srcline">Source: Official portals</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">DATES</span>The year-end filing cluster lands on Thursday</p>
-<p class="ctx">30 December: challan-cum-statement for specified tax deductions of November. 31 December: GSTR-9 and 9C, belated returns, AOC-4, the foreign asset disclosure Form 1 and the Haryana Labour Welfare Fund deposit.</p>
-<p class="srcline">Source: Respective portals</p>
+<p class="head"><span class="tag">EVENTS</span>Dates to hold</p>
+<p class="ctx">8 and 9 January: RESOLVE-2026, Mumbai. 9 and 10 January: HERizon 2027, Ahmedabad. 31 January: comments close on India’s AI regulation consultation paper.</p>
+<p class="srcline">Source: ICAI; MeitY consultation reports</p>
 </div>
 </div>
 </div>
 </div>
 <div class="panel" id="panel2">
 <div class="ptitle">Loka: News · AI</div>
-<div class="section" id="bn-economy">
-<div class="section-head"><span class="chip" style="background:var(--bn-economy)">ECONOMY &amp; POLICY</span><h2>Economy &amp; Policy</h2></div>
-<div class="spine" style="border-color:var(--bn-economy)">
+<div class="section" id="bn-politics">
+<div class="section-head"><span class="chip" style="background:var(--bn-politics)">POLITICS &amp; GOVERNANCE</span><h2>Politics &amp; Governance</h2></div>
+<div class="spine" style="border-color:var(--bn-politics)">
 <div class="card">
-<p class="head"><span class="tag">India · Foreign investment</span>Cabinet clears a revised model investment treaty</p>
-<p class="ctx">The Union Cabinet has approved a new Model Bilateral Investment Treaty to replace the 2015 text, following a commitment in the 2025-26 Budget. Reports say it shortens the period for which foreign investors must pursue local remedies before international arbitration, earlier five years, and keeps taxation outside its scope.</p>
-<p class="act">↳ <b>India impact:</b> it sets the starting text for future treaty talks; groups with inbound or outbound investment structures may watch for the published version.</p>
+<p class="head"><span class="tag">India · Mann Ki Baat</span>Prime Minister reviews 2026 in the year’s last Mann Ki Baat</p>
+<p class="ctx">In the 141st episode on 27 December, Prime Minister Narendra Modi cited economic growth of nearly 8%, exports of about US$860 billion in the last financial year and, quoting a World Bank estimate, about 50 crore people moving out of poverty in the past 10 to 12 years. He also urged support for local products and cleanliness.</p>
+<p class="act">↳ <b>India impact:</b> sets out the government’s themes going into 2027, ahead of the Budget season.</p>
 <div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: ANI; PTI reports (25 Dec)</p>
+<p class="srcline">Source: Business Standard; PIB rendering of the address (27 Dec)</p>
 </div>
 </div>
 </div>
 <div class="section" id="bn-geo">
 <div class="section-head"><span class="chip" style="background:var(--bn-geo)">INTERNATIONAL</span><h2>International Relations &amp; Geopolitics</h2></div>
 <div class="spine" style="border-color:var(--bn-geo)">
-<div class="card">
-<p class="head"><span class="tag">India · Bangladesh</span>Clashes in Bangladesh ahead of Sheikh Hasina's planned Monday return</p>
-<p class="ctx">Thousands of Awami League supporters protested on 26 December, and police reported some petrol bombs. New checkpoints have been set up at the Benapole crossing. The Bangladesh High Commission in New Delhi says the former Prime Minister cannot bypass court proceedings and arrest warrants.</p>
-<p class="act">↳ <b>India impact:</b> ties with Dhaka, extradition questions and trade through Petrapole, the busiest land port with Bangladesh, are all in play.</p>
+<div class="card flag-bad">
+<p class="head"><span class="tag">India · Bangladesh</span>Sheikh Hasina’s planned return puts the Benapole border on alert</p>
+<p class="ctx">Former Prime Minister Sheikh Hasina has said she will return from India today through the Benapole land port. She was sentenced to death in absentia, a charge she denies, and the government says she can come back only through extradition. Security has been tightened from the border to Dhaka, and her Awami League called a 48-hour lockdown over the weekend.</p>
+<p class="act">↳ <b>India impact:</b> border trade through Petrapole–Benapole and India–Bangladesh relations are exposed; exporters may confirm shipment schedules.</p>
 <div class="pill-row"><span class="pill">World</span></div>
-<p class="srcline">Source: AFP as carried by Dawn and Arab News (26 Dec)</p>
+<p class="srcline">Source: Al Jazeera; Siasat (26 to 28 Dec)</p>
+</div>
+</div>
+</div>
+<div class="section" id="bn-science">
+<div class="section-head"><span class="chip" style="background:var(--bn-science)">SCIENCE &amp; SPACE</span><h2>Science &amp; Space</h2></div>
+<div class="spine" style="border-color:var(--bn-science)">
+<div class="card flag-good">
+<p class="head"><span class="tag">India · Space</span>ISRO tests the system that keeps the Gaganyaan capsule upright at sea</p>
+<p class="ctx">The Indian Space Research Organisation (ISRO) tested the two pneumatic circuits that inflate the primary floats of the crew module uprighting system on 24 December, following a secondary float test on 18 December.</p>
+<p class="act">↳ <b>India impact:</b> a further safety step towards the uncrewed Gaganyaan G1 mission.</p>
+<div class="pill-row"><span class="pill">India</span></div>
+<p class="srcline">Source: ISRO; The Hitavada</p>
 </div>
 </div>
 </div>
 <div class="section" id="bn-environment">
-<div class="section-head"><span class="chip" style="background:var(--bn-environment)">ENVIRONMENT &amp; CLIMATE</span><h2>Environment &amp; Climate</h2></div>
+<div class="section-head"><span class="chip" style="background:var(--bn-environment)">WEATHER &amp; CLIMATE</span><h2>Environment &amp; Climate</h2></div>
 <div class="spine" style="border-color:var(--bn-environment)">
 <div class="card">
-<p class="head"><span class="tag">India · Weather</span>More snow in the hills, dense fog on the northern plains</p>
-<p class="ctx">The India Meteorological Department (IMD) expects widespread snowfall in Jammu and Kashmir and Ladakh at least until 28 December. Dense fog is forecast over Delhi, Haryana, Chandigarh and Punjab on 27 and 28 December, with a yellow alert for rain and thunderstorms in Delhi on Sunday.</p>
-<p class="act">↳ <b>India impact:</b> north Indian travel and dispatch plans need buffer time in the year-end week.</p>
+<p class="head"><span class="tag">India · Cold wave</span>Cold spell grips the western Himalayas and parts of Gujarat</p>
+<p class="ctx">Reports from 26 December put deaths in Jammu and Kashmir and Ladakh at nine, with avalanches and road closures. The India Meteorological Department (IMD) forecast severe cold-day conditions in Himachal Pradesh up to 28 December and a cold wave in parts of Kutch and Saurashtra from 27 to 29 December.</p>
+<p class="act">↳ <b>India impact:</b> travel and logistics into hill states may see delays.</p>
 <div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: IMD forecasts as reported by The Week and The Open Press (26 to 27 Dec)</p>
-</div>
-</div>
-</div>
-<div class="section" id="bn-disasters">
-<div class="section-head"><span class="chip" style="background:var(--bn-disasters)">DISASTERS &amp; ACCIDENTS</span><h2>Disasters &amp; Accidents</h2></div>
-<div class="spine" style="border-color:var(--bn-disasters)">
-<div class="card flag-bad">
-<p class="head"><span class="tag">India · Jammu and Kashmir, Ladakh</span>Avalanches and heavy snow kill at least nine</p>
-<p class="ctx">Avalanches struck Gurez, Drass and a forward Army post in Kupwara during the snow spell, and rescue work was slowed by poor visibility. Srinagar flights were cancelled for a second day and the Jammu–Srinagar highway was closed. Toll as reported on 26 December.</p>
-<p class="act">↳ <b>India impact:</b> hill travel over the holiday week calls for advance checks on roads, flights and avalanche warnings.</p>
-<div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: The Statesman; India TV; Open (26 to 27 Dec)</p>
-</div>
-</div>
-</div>
-<div class="section" id="bn-health">
-<div class="section-head"><span class="chip" style="background:var(--bn-health)">HEALTH &amp; MEDICINE</span><h2>Health &amp; Medicine</h2></div>
-<div class="spine" style="border-color:var(--bn-health)">
-<div class="card flag-bad">
-<p class="head"><span class="tag">World · Ebola</span>Congo's Ebola death toll passes 7,000</p>
-<p class="ctx">The health ministry of the Democratic Republic of the Congo reported on 26 December 7,021 deaths among 13,946 confirmed cases. The outbreak is caused by the Bundibugyo species, for which there is no approved vaccine or treatment.</p>
-<p class="act">↳ <b>India impact:</b> travellers and employers with staff in central Africa need to follow health advisories.</p>
-<div class="pill-row"><span class="pill">World</span></div>
-<p class="srcline">Source: DRC Ministry of Public Health as reported by AFP and ABC News (26 Dec)</p>
+<p class="srcline">Source: IMD forecasts as reported; Gujarat Samachar English (26 Dec)</p>
 </div>
 </div>
 </div>
 <div class="section" id="bn-sports">
 <div class="section-head"><span class="chip" style="background:var(--bn-sports)">SPORTS</span><h2>Sports</h2></div>
 <div class="spine" style="border-color:var(--bn-sports)">
-<div class="card">
-<p class="head"><span class="tag">India · Cricket</span>India women win the first T20 in South Africa by five wickets</p>
-<p class="ctx">Chasing 158 at Benoni on 26 December, India reached 159 for 5 in 17.3 overs. Shafali Verma made an unbeaten 61 from 45 balls and Renuka Singh took 2 for 23. India lead the three-match series 1-0; the next game is in Potchefstroom on 29 December.</p>
-<p class="act">↳ <b>India impact:</b> a winning start away from home for the national side.</p>
+<div class="card flag-good">
+<p class="head"><span class="tag">India · Cricket</span>India sweep the T20 series against Sri Lanka 3-0</p>
+<p class="ctx">India won the third Twenty20 International in Pune by 17 runs on 27 December. Vaibhav Sooryavanshi, 15, scored 66 from 25 balls, and the win was India’s 29th of the year, a calendar-year record for a full-member side.</p>
+<p class="act">↳ <b>India impact:</b> a strong close to the year for the T20 side.</p>
 <div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: Cricket World; Outlook India (26 Dec)</p>
+<p class="srcline">Source: Japan Today; Outlook (27 Dec)</p>
 </div>
 </div>
 </div>
@@ -562,29 +602,29 @@
 <div class="section-head"><span class="chip" style="background:var(--bn-tech)">AI</span><h2>AI: Built, New and Coming</h2></div>
 <div class="spine" style="border-color:var(--bn-tech)">
 <div class="card">
-<p class="head"><span class="tag">BEING BUILT</span>Very large data-centre capacity for OpenAI, while SoftBank pauses a listing</p>
-<p class="ctx">Bloomberg reports that SoftBank has paused plans to list its energy unit SB Energy, and that OpenAI has signed a US$430 billion, 20-year contract to lease the facilities.</p>
-<p class="act">↳ <b>Relevance for finance:</b> long-dated compute commitments of this size are worth watching in any assessment of AI vendor concentration and cost.</p>
-<p class="srcline">Source: Bloomberg as reported in AI news digests (26 Dec)</p>
+<p class="head"><span class="tag">BEING BUILT</span>OpenAI offers selected users early access to GPT-Ada</p>
+<p class="ctx">OpenAI has limited GPT-Ada to users admitted through an application programme, after testing it on tasks including chip design and software engineering. It also released GPT-6.2 Cyber for cybersecurity work.</p>
+<p class="act">↳ <b>Relevance for finance:</b> access to the strongest models is becoming selective, which matters for vendor planning.</p>
+<p class="srcline">Source: Fortune (21 Dec)</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">WHAT IS NEW</span>Chinese labs release new open-weight models</p>
-<p class="ctx">Zhipu AI has opened the 754 billion parameter weights of GLM-5.4 for download, and Tencent has released Hy4.1 Flash weights at unchanged programming-interface prices. Separately, Cohere and Germany's Aleph Alpha have completed their merger.</p>
-<p class="act">↳ <b>Relevance for finance:</b> open-weight models allow in-house deployment, though data security and licence terms need review first.</p>
-<p class="srcline">Source: AI news digests (26 Dec); ITPro on the Cohere merger</p>
+<p class="head"><span class="tag">WHAT IS NEW</span>New frontier models from Anthropic and Google</p>
+<p class="ctx">Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6, pitched at coding, healthcare and legal work, and Google released Gemini Titanium, a cybersecurity model, as debate on AI safety grew.</p>
+<p class="act">↳ <b>Relevance for finance:</b> stronger cyber capability cuts both ways; patching and access reviews deserve priority.</p>
+<p class="srcline">Source: CNBC; The Hacker News (21 Dec)</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">COMING UP</span>Two India consultation deadlines in January</p>
-<p class="ctx">Comments on a draft of the child rights commission that would ban personalised advertisements for under-18s are due on 20 January 2027. Comments on the AI consultation paper of the Ministry of Electronics and Information Technology (MeitY), including liability for AI agents, close on 31 January 2027.</p>
-<p class="act">↳ <b>India impact:</b> firms using AI agents in payments or data sharing have a window to comment.</p>
-<p class="srcline">Source: MeitY paper as reported by The Hans India and PPC Land</p>
+<p class="head"><span class="tag">COMING UP</span>India’s AI regulation paper is open for comments until 31 January</p>
+<p class="ctx">The Ministry of Electronics and Information Technology (MeitY) released a consultation paper on 24 December asking whether India needs AI-specific law, with options from voluntary standards to sector safeguards and a new statute. It creates no new obligation yet.</p>
+<p class="act">↳ <b>India impact:</b> finance firms using AI agents can comment on liability and testing through MyGov or ai.regulation@meity.gov.in.</p>
+<p class="srcline">Source: PPC Land; Elets CIO</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">TOOL OF THE DAY</span>Vic.ai: AI-assisted accounts payable processing</p>
-<p class="ctx"><b>What it does:</b> Vic.ai, a platform from the company of the same name, reads supplier invoices without fixed templates, proposes general ledger coding, matches purchase orders and routes approvals.</p>
-<p class="ctx"><b>How to use it for a finance task (processing non-purchase-order invoices):</b><br>1. Connect the invoice inbox or upload channel and the accounting system.<br>2. Map the chart of accounts, cost centres and approval limits.<br>3. Run a month of past invoices and compare the proposed coding with the booked entries.<br>4. Keep human review for every invoice until accuracy is proven, then allow automatic handling only within set limits.<br>5. Review exceptions, duplicate alerts and vendor master changes each week.</p>
-<p class="ctx"><b>Price tier:</b> paid, enterprise contract. <b>Caution:</b> invoices carry vendor bank and tax details, so confirm data location, access rights and contract terms before uploading; verify Indian GST treatment separately.</p>
-<p class="srcline">Source: vic.ai; AWS Marketplace listing</p>
+<p class="head"><span class="tag">AI TOOL OF THE DAY</span>Numeric: AI-assisted month-end close</p>
+<p class="ctx">Numeric (maker: Numeric, numeric.io) is a close management platform covering checklists, reconciliations, bank matching and flux (variance) analysis with AI-drafted commentary. It connects with accounting systems such as NetSuite, QuickBooks, Xero and Sage Intacct. Price: paid.</p>
+<p class="ctx"><b>Use for flux commentary:</b><br>1. Connect the ledger or load trial balances for two periods.<br>2. Set materiality thresholds by amount and percentage.<br>3. Run flux analysis and review the drafted explanation for each flagged account.<br>4. Trace each explanation to transactions and correct it.<br>5. Record reviewer sign-off and export the pack for management reporting.</p>
+<p class="act">↳ <b>Caution:</b> confirm data residency, access rights and contract terms on training use before connecting client or payroll data.</p>
+<p class="srcline">Source: numeric.io product pages</p>
 </div>
 </div>
 </div>
@@ -595,39 +635,39 @@
 <div class="section-head"><span class="chip" style="background:var(--vd-gita)">गीता</span><h2>गीता / Bhagavad Gita</h2></div>
 <div class="spine" style="border-color:var(--vd-gita)">
 <div class="card">
-<p class="head"><span class="tag">गीता 2.40</span>थोड़ा-सा धर्म भी बड़े भय से बचाता है</p>
-<p class="sk">नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते ।<br>स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात् ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अभिक्रम-नाशः = आरम्भ का नाश; प्रत्यवायः = उलटा फल; स्वल्पम् = थोड़ा-सा; त्रायते = रक्षा करता है; महतः भयात् = महान भय से।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> निष्काम भाव से कर्मयोग (selfless action) का आरम्भ भी व्यर्थ नहीं जाता और उसका कोई उलटा फल नहीं होता। इसका थोड़ा-सा अभ्यास भी जन्म-मरण के महान भय (great fear) से रक्षा करता है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> जो अच्छा काम अधूरा छूटने के डर से टलता रहा है, उसका आज पाँच मिनट का आरम्भ।</p>
+<p class="head"><span class="tag">गीता 2.65</span>प्रसन्न चित्त में दुःख घटते हैं</p>
+<p class="sk">प्रसादे सर्वदुःखानां हानिरस्योपजायते ।<br>प्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठते ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">प्रसादे = अन्तःकरण की निर्मलता होने पर; हानिः = नाश; प्रसन्नचेतसः = प्रसन्न चित्त वाले की; आशु = शीघ्र; पर्यवतिष्ठते = स्थिर हो जाती है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> राग-द्वेष से मुक्त होकर संयम से जीने वाले को अन्तःकरण की प्रसन्नता (clarity) मिलती है। उस निर्मलता में दुःख मिटते हैं और बुद्धि शीघ्र परमात्मा में स्थिर हो जाती है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> बड़ा निर्णय उस समय रखना जब मन कुछ शान्त हो, उत्तेजना के क्षण में नहीं।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 4.10</span>राग, भय और क्रोध से मुक्त होकर शरण</p>
-<p class="sk">वीतरागभयक्रोधा मन्मया मामुपाश्रिताः ।<br>बहवो ज्ञानतपसा पूता मद्भावमागताः ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">वीत = छूट गए; मन्मयाः = मुझमें तन्मय; उपाश्रिताः = शरण लिए हुए; ज्ञानतपसा = ज्ञान रूपी तप से; मद्भावम् = मेरे भाव को।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> भगवान कहते हैं कि राग, भय और क्रोध से रहित, उन्हीं में मन लगाने वाले और उनकी शरण लेने वाले बहुत से साधक ज्ञान-तप से पवित्र होकर उनके भाव को प्राप्त हुए हैं। भय का घटना आश्रय (refuge) और समझ, दोनों से जुड़ा है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> डर उठते ही एक क्षण यह स्मरण कि सहारा केवल अपनी शक्ति पर टिका नहीं है।</p>
+<p class="head"><span class="tag">गीता 6.25</span>धीरे-धीरे उपराम होना</p>
+<p class="sk">शनैः शनैरुपरमेद्बुद्ध्या धृतिगृहीतया ।<br>आत्मसंस्थं मनः कृत्वा न किञ्चिदपि चिन्तयेत् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">शनैः शनैः = धीरे-धीरे; उपरमेत् = उपराम हो; धृति-गृहीतया = धैर्य से पकड़ी हुई; आत्मसंस्थम् = आत्मा में स्थित।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> ध्यानयोग में भगवान कहते हैं कि धैर्ययुक्त बुद्धि से क्रम-क्रम से मन को शान्त करे, उसे आत्मा में स्थिर करे और कुछ भी चिन्तन न करे। शान्ति झटके से नहीं, धैर्य (patience) से आती है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> दिन में एक बार पाँच मिनट बैठना, मन भटके तो बिना खीझे लौटा लाना।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 5.25</span>सब प्राणियों के हित में रत</p>
-<p class="sk">लभन्ते ब्रह्मनिर्वाणमृषयः क्षीणकल्मषाः ।<br>छिन्नद्वैधा यतात्मानः सर्वभूतहिते रताः ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">क्षीण-कल्मषाः = जिनके पाप नष्ट हो गए; छिन्न-द्वैधाः = जिनके संशय कट गए; यतात्मानः = संयमित मन वाले; सर्वभूतहिते रताः = सबके हित में लगे।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> जिनके दोष क्षीण हो गए, संशय मिट गए, मन संयमित है और जो सब प्राणियों के कल्याण (welfare of all) में लगे हैं, वे ऋषि ब्रह्मनिर्वाण पाते हैं। करुणा यहाँ साधना का अंग है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> दिन में एक ऐसा छोटा काम जिससे किसी का भला हो और बदले में कुछ न माँगा जाए।</p>
+<p class="head"><span class="tag">गीता 12.16</span>अपेक्षा-रहित और व्यथा-मुक्त भक्त</p>
+<p class="sk">अनपेक्षः शुचिर्दक्ष उदासीनो गतव्यथः ।<br>सर्वारम्भपरित्यागी यो मद्भक्तः स मे प्रियः ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अनपेक्षः = अपेक्षा-रहित; शुचिः = पवित्र; दक्षः = चतुर; गतव्यथः = व्यथा से मुक्त; सर्वारम्भ-परित्यागी = अपने लिए नये आरम्भों के अभिमान का त्यागी।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> भगवान को वह भक्त प्रिय है जो अपेक्षा से रहित, भीतर-बाहर शुद्ध, कुशल, पक्षपात-रहित और व्यथा से मुक्त है। निश्चिन्तता के साथ कुशलता (competence) भी बनी रहती है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी काम में अपना पूरा कौशल लगाना और प्रशंसा की अपेक्षा को अलग पहचानना।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 16.1</span>दैवी सम्पदा का पहला गुण: अभय</p>
-<p class="sk">अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः ।<br>दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अभयम् = निर्भयता; सत्त्वसंशुद्धिः = अन्तःकरण की शुद्धि; व्यवस्थितिः = दृढ़ स्थिति; दमः = इन्द्रिय-संयम; आर्जवम् = सरलता।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> दैवी सम्पदा (divine qualities) की गणना अभय से आरम्भ होती है, उसके साथ मन की शुद्धि, दान, संयम, स्वाध्याय और सरलता आते हैं। निर्भयता लापरवाही नहीं, शुद्ध अन्तःकरण का गुण है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> कोई सच बात सरल शब्दों में, बिना घुमाए, कहना।</p>
+<p class="head"><span class="tag">गीता 16.11</span>अन्तहीन चिन्ता का स्वभाव</p>
+<p class="sk">चिन्तामपरिमेयां च प्रलयान्तामुपाश्रिताः ।<br>कामोपभोगपरमा एतावदिति निश्चिताः ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">चिन्ताम् = चिन्ता को; अपरिमेयाम् = अपार; प्रलयान्ताम् = मृत्यु तक चलने वाली; उपाश्रिताः = पकड़े हुए; कामोपभोगपरमाः = भोग को ही परम मानने वाले।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> आसुरी स्वभाव का वर्णन करते हुए भगवान कहते हैं कि भोग को ही सब कुछ मानने वाले मृत्यु तक चलने वाली अपार चिन्ताओं को पकड़े रहते हैं। जहाँ लक्ष्य केवल संग्रह और भोग है, वहाँ चिन्ता का अन्त नहीं।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> चिन्ता आने पर यह प्रश्न: इसके पीछे कौन-सी चाह है, और क्या वह सच में आवश्यक है?</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 18.30</span>किससे डरना और किससे नहीं, यह जानने वाली बुद्धि</p>
-<p class="sk">प्रवृत्तिं च निवृत्तिं च कार्याकार्ये भयाभये ।<br>बन्धं मोक्षं च या वेत्ति बुद्धिः सा पार्थ सात्त्विकी ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">प्रवृत्तिम् = करने योग्य मार्ग; निवृत्तिम् = हटने का मार्ग; भय-अभये = भय और अभय; वेत्ति = जानती है; सात्त्विकी = सतोगुणी।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> जो बुद्धि प्रवृत्ति और निवृत्ति, कर्तव्य और अकर्तव्य, भय और अभय, बन्धन और मोक्ष को ठीक-ठीक पहचानती है, वह सात्त्विक है। विवेक (discernment) बताता है कि कौन-सा डर सावधानी है और कौन-सा भ्रम।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी चिन्ता को दो खानों में बाँटना: जिस पर कदम उठ सकता है और जिस पर नहीं।</p>
+<p class="head"><span class="tag">गीता 17.16</span>मन का तप</p>
+<p class="sk">मनःप्रसादः सौम्यत्वं मौनमात्मविनिग्रहः ।<br>भावसंशुद्धिरित्येतत्तपो मानसमुच्यते ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">मनःप्रसादः = मन की प्रसन्नता; सौम्यत्वम् = कोमलता; मौनम् = मननशील शान्ति; आत्मविनिग्रहः = मन का निग्रह; भावसंशुद्धिः = भावों की शुद्धि।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> प्रसन्नता, सौम्यता, मौन, आत्म-संयम और शुद्ध भाव को भगवान मानसिक तप (discipline of mind) कहते हैं। मन की शान्ति अभ्यास की चीज़ है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> सोने से पहले दस मिनट बिना स्क्रीन का मौन।</p>
 </div>
 </div>
 </div>
@@ -635,88 +675,88 @@
 <div class="section-head"><span class="chip" style="background:var(--vd-bhag)">भागवतम्</span><h2>श्रीमद्भागवतम् / Shrimad Bhagavatam</h2></div>
 <div class="spine" style="border-color:var(--vd-bhag)">
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 1.1.14</span>जिनके नाम से भय भी डरता है</p>
-<p class="sk">आपन्नः संसृतिं घोरां यन्नाम विवशो गृणन् ।<br>ततः सद्यो विमुच्येत यद्बिभेति स्वयं भयम् ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">आपन्नः = फँसा हुआ; संसृतिम् = संसार-चक्र; विवशः = विवश होकर; गृणन् = उच्चारण करता; बिभेति = डरता है।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> शौनक आदि ऋषि कहते हैं कि घोर संसार में फँसा व्यक्ति विवशता में भी भगवान का नाम ले तो शीघ्र मुक्त हो सकता है, क्योंकि स्वयं भय उनसे डरता है। यह नाम (holy name) की महिमा है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> घबराहट के क्षण में धीरे-धीरे तीन बार नाम-स्मरण।</p>
+<p class="head"><span class="tag">भागवतम् 3.25.21</span>साधु का पहला लक्षण: तितिक्षा</p>
+<p class="sk">तितिक्षवः कारुणिकाः सुहृदः सर्वदेहिनाम् ।<br>अजातशत्रवः शान्ताः साधवः साधुभूषणाः ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">तितिक्षवः = सहनशील; कारुणिकाः = करुणावान; सुहृदः = हितैषी; अजातशत्रवः = जिनका कोई शत्रु नहीं; साधुभूषणाः = सद्गुण ही जिनका आभूषण।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> कपिल जी माता देवहूति को साधु के लक्षण बताते हैं: सहनशीलता, करुणा, सब प्राणियों का हित, किसी से वैर नहीं और शान्ति। धैर्य यहाँ साधुता का आधार है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> आज एक असुविधा को बिना शिकायत सह लेने का छोटा अभ्यास।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 2.1.15</span>अन्तकाल में निर्भय होकर आसक्ति काटना</p>
-<p class="sk">अन्तकाले तु पुरुष आगते गतसाध्वसः ।<br>छिन्द्यादसङ्गशस्त्रेण स्पृहां देहेऽनु ये च तम् ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">गतसाध्वसः = भय से रहित; छिन्द्यात् = काट दे; असङ्ग-शस्त्रेण = अनासक्ति के शस्त्र से; स्पृहाम् = लालसा।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> शुकदेव जी परीक्षित से कहते हैं कि अन्तिम समय आने पर मनुष्य भय छोड़े और अनासक्ति (non-attachment) के शस्त्र से देह तथा उससे जुड़ी लालसाओं को काटे। भय की जड़ में पकड़ है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी एक वस्तु या बात पर पकड़ को पहचानकर थोड़ा ढीला करना।</p>
+<p class="head"><span class="tag">भागवतम् 3.25.23</span>जिनका चित्त भगवान में है, उन्हें ताप नहीं सताते</p>
+<p class="sk">मदाश्रयाः कथा मृष्टाः शृण्वन्ति कथयन्ति च ।<br>तपन्ति विविधास्तापा नैतान्मद्गतचेतसः ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">मदाश्रयाः = मेरे आश्रित; मृष्टाः = मधुर; तापाः = कष्ट; न तपन्ति = नहीं सताते; मद्गतचेतसः = जिनका चित्त मुझमें लगा है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> भगवान कपिल कहते हैं कि जो उनकी मधुर कथाएँ सुनते-कहते हैं और चित्त उनमें लगाते हैं, उन्हें अनेक प्रकार के सांसारिक ताप विचलित नहीं करते।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> चिन्ता के समय कुछ मिनट कोई प्रिय कथा या भजन सुनना।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 3.25.41</span>भगवान के आश्रय से तीव्र भय की निवृत्ति</p>
-<p class="sk">नान्यत्र मद्भगवतः प्रधानपुरुषेश्वरात् ।<br>आत्मनः सर्वभूतानां भयं तीव्रं निवर्तते ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अन्यत्र = और कहीं; प्रधान-पुरुष-ईश्वरात् = प्रकृति और जीव के स्वामी; आत्मनः = आत्मा; निवर्तते = दूर होता है।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> कपिल भगवान माता देवहूति से कहते हैं कि सब प्राणियों के आत्मा, प्रकृति और पुरुष के स्वामी उन भगवान के अतिरिक्त और कहीं आश्रय लेने से जन्म-मरण का तीव्र भय दूर नहीं होता।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> दिन के अन्त में अपनी सबसे बड़ी चिन्ता को प्रार्थना में सौंपना।</p>
+<p class="head"><span class="tag">भागवतम् 1.2.17</span>कथा सुनने से हृदय की शुद्धि</p>
+<p class="sk">शृण्वतां स्वकथाः कृष्णः पुण्यश्रवणकीर्तनः ।<br>हृद्यन्तःस्थो ह्यभद्राणि विधुनोति सुहृत्सताम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">शृण्वताम् = सुनने वालों के; हृदि अन्तःस्थः = हृदय में स्थित; अभद्राणि = अशुभ वासनाएँ; विधुनोति = धो देते हैं; सुहृत् = हितैषी।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> सूत जी कहते हैं कि अपनी कथा सुनने वालों के हृदय में स्थित श्रीकृष्ण, सज्जनों के हितैषी होकर, उनकी अशुभ वृत्तियों को दूर करते हैं।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> दिन का आरम्भ पाँच मिनट के श्रवण से।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 3.29.22</span>प्राणियों की उपेक्षा करके पूजा अधूरी</p>
-<p class="sk">यो मां सर्वेषु भूतेषु सन्तमात्मानमीश्वरम् ।<br>हित्वार्चां भजते मौढ्याद्भस्मन्येव जुहोति सः ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">सन्तम् = विद्यमान; हित्वा = छोड़कर (उपेक्षा करके); अर्चाम् = मूर्ति; मौढ्यात् = अज्ञान से; भस्मनि जुहोति = राख में हवन करता है।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> भगवान कहते हैं कि जो सब प्राणियों में स्थित उनकी उपेक्षा करके केवल मूर्ति पूजता है, उसका पूजन राख में आहुति जैसा है। भक्ति का विस्तार प्राणियों के प्रति आदर और करुणा (compassion) तक है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> पूजा या प्रार्थना के बाद किसी एक जीव की सेवा।</p>
+<p class="head"><span class="tag">भागवतम् 4.8.33</span>जो मिले उसमें सन्तोष</p>
+<p class="sk">यस्य यद् दैवविहितं स तेन सुखदुःखयोः ।<br>आत्मानं तोषयन्देही तमसः पारमृच्छति ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">दैव-विहितम् = विधाता द्वारा दिया गया; तोषयन् = सन्तुष्ट रखते हुए; तमसः पारम् = अज्ञान-अन्धकार के पार; ऋच्छति = पहुँचता है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> नारद जी बालक ध्रुव से कहते हैं कि प्रारब्ध से जो सुख या दुःख मिले, उसमें मन को सन्तुष्ट रखने वाला देहधारी अज्ञान से पार हो जाता है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> आज की किसी एक अनचाही बात को स्वीकार करके अगला उचित कदम तय करना।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 3.29.23</span>वैर रखने वाले का मन शान्त नहीं होता</p>
-<p class="sk">द्विषतः परकाये मां मानिनो भिन्नदर्शिनः ।<br>भूतेषु बद्धवैरस्य न मनः शान्तिमृच्छति ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">द्विषतः = द्वेष करने वाले का; पर-काये = दूसरे के शरीर में; भिन्न-दर्शिनः = भेद देखने वाले का; बद्ध-वैरस्य = वैर बाँधे हुए का; ऋच्छति = पाता है।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> जो दूसरों के शरीर में स्थित भगवान से द्वेष करता है, अभिमानी और भेदभाव रखने वाला है तथा प्राणियों से वैर बाँधे रहता है, उसका मन शान्ति नहीं पाता।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> जिस व्यक्ति से खटास है, उसकी भलाई की एक मौन कामना।</p>
+<p class="head"><span class="tag">भागवतम् 2.1.11</span>नाम-कीर्तन: निर्भयता का उपाय</p>
+<p class="sk">एतन्निर्विद्यमानानामिच्छतामकुतोभयम् ।<br>योगिनां नृप निर्णीतं हरेर्नामानुकीर्तनम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">निर्विद्यमानानाम् = विरक्त जनों के; इच्छताम् = कामना वालों के; अकुतोभयम् = जहाँ कहीं से भय नहीं; निर्णीतम् = निश्चित किया गया।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> शुकदेव जी परीक्षित से कहते हैं कि विरक्त, कामना वाले और योगी, सबके लिए हरि-नाम का कीर्तन निर्भयता का निश्चित साधन है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> बेचैनी के क्षण में धीरे-धीरे नाम-जप।</p>
 </div>
 </div>
 </div>
 <div class="section" id="v-mind">
-<div class="section-head"><span class="chip" style="background:var(--vd-mind)">मन / Mind</span><h2>मन का विश्लेषण / Mind: Fear and Compassion</h2></div>
+<div class="section-head"><span class="chip" style="background:var(--vd-mind)">मन / Mind</span><h2>मन का विश्लेषण / Mind: Anxiety and Patience</h2></div>
 <div class="spine" style="border-color:var(--vd-mind)">
 <div class="card">
-<p class="head"><span class="tag">नकारात्मक भाव / Negative emotion</span>भय (Fear)</p>
-<p class="ctx"><b>परिभाषा / Definition</b><br>भय वह सावधान करने वाली प्रतिक्रिया (alarm response) है जो किसी वास्तविक या कल्पित खतरे (threat) को देखकर उठती है।<br><i>In short: fear is an alarm raised by a real or imagined threat.</i></p>
-<p class="ctx"><b>मूल कारण और मन की कार्य-प्रणाली / Root Cause &amp; Mechanism</b><br>मन जीवन, मान, सम्बन्ध या सुरक्षा (safety) बचाना चाहता है। अनिश्चितता (uncertainty) में वह सबसे बुरा चित्र बनाता है, और टालने से मिली राहत उस डर को और पक्का करती है।<br><i>In short: it guards what we value, and avoidance feeds it.</i></p>
-<p class="ctx"><b>ट्रिगर बिन्दु / Triggering Points</b><br>अचानक खबर, प्रतीक्षा, अनजानी जगह या व्यक्ति, शरीर में नया लक्षण, थकान, अकेलापन और आर्थिक अनिश्चितता।<br><i>In short: the unknown, waiting and tiredness set it off.</i></p>
-<p class="ctx"><b>हानि / Harms</b><br>निर्णय टलते हैं, नींद और पाचन बिगड़ते हैं, सम्बन्धों में शक और नियंत्रण (control) बढ़ता है, और घबराकर पैसे के गलत कदम उठ सकते हैं।<br><i>In short: it can shrink choices, health, trust and money sense.</i></p>
-<p class="ctx"><b>समाधान / Solution</b><br>धीमी, लम्बी साँस शरीर की घंटी को शान्त करती है। डर को एक वाक्य में लिखकर तथ्य और अनुमान अलग करना, और फिर एक छोटा सुरक्षित कदम उठाना काम करता है।<br><i>In short: breathe, name the fear, separate fact from guess, take one small step.</i></p>
+<p class="head"><span class="tag">नकारात्मक भाव / Negative emotion</span>चिन्ता (Anxiety)</p>
+<p class="ctx"><b>परिभाषा / Definition</b><br>चिन्ता आने वाले समय की किसी अनिश्चित बात को लेकर बना रहने वाला तनाव (tension) और "कहीं ऐसा न हो जाए" का भाव है।<br><i>In short: anxiety is lasting tension about an uncertain future.</i></p>
+<p class="ctx"><b>मूल कारण और मन की कार्य-प्रणाली / Root Cause &amp; Mechanism</b><br>मन पूरी निश्चितता (certainty) और नियंत्रण (control) चाहता है। वह बार-बार सोचकर तैयारी का भ्रम बनाता है, और यही दोहराव (worry loop) बेचैनी को बढ़ाता है।<br><i>In short: the wish for certainty keeps the worry loop running.</i></p>
+<p class="ctx"><b>ट्रिगर बिन्दु / Triggering Points</b><br>परिणाम की प्रतीक्षा, अधूरी जानकारी, समय का दबाव, नींद की कमी, अधिक चाय-कॉफ़ी, देर रात ख़बरें और दूसरों से तुलना।<br><i>In short: waiting, gaps in information and tiredness set it off.</i></p>
+<p class="ctx"><b>हानि / Harms</b><br>नींद और पाचन बिगड़ते हैं, ध्यान बँटता है, निर्णय टलते या हड़बड़ी में होते हैं और घर में चिड़चिड़ापन आता है।<br><i>In short: it drains sleep, focus, decisions and warmth at home.</i></p>
+<p class="ctx"><b>समाधान / Solution</b><br>चिन्ता को काग़ज़ पर लिखकर "मेरे हाथ में" और "मेरे हाथ में नहीं" में बाँटना मदद करता है। पहली सूची से एक छोटा कदम और धीमी, लम्बी साँस मन को वर्तमान में लौटाते हैं; बनी रहने वाली चिन्ता में किसी विश्वसनीय व्यक्ति या विशेषज्ञ की सहायता उपयोगी है।<br><i>In short: sort what you control, take one step, breathe, and seek help if it persists.</i></p>
 <details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra">
-<p class="ctx"><b>यह कैसे दिखता है / How It Shows Up</b><br>विचार: "अगर ऐसा हो गया तो?"; शरीर: तेज़ धड़कन, सूखा गला; वाणी: बार-बार आश्वासन माँगना; व्यवहार: टालना या बार-बार जाँचना।<br><i>In short: repeated "what if" and repeated checking are early warnings.</i></p>
-<p class="ctx"><b>पक्षपात और भ्रान्तियाँ / Biases &amp; Fallacies</b><br>विनाश-कल्पना (catastrophising), उपलब्धता पक्षपात (availability bias) और हानि से विमुखता (loss aversion)।<br><i>In short: we overrate vivid and painful outcomes.</i></p>
-<p class="ctx"><b>लाभ / Benefits and Adaptive Function</b><br>स्वस्थ भय सावधानी और तैयारी देता है। विकृत भय खतरा न होने पर भी जीवन को सीमित कर देता है।<br><i>In short: a good guard, a poor ruler.</i></p>
-<p class="ctx"><b>उदाहरण / Worked Example</b><br>जाँच की रिपोर्ट आने से पहले मीना रात भर इंटरनेट पर बीमारियाँ पढ़ती रहीं। अगली बार उन्होंने डॉक्टर के लिए तीन प्रश्न लिखे, फ़ोन रख दिया और बहन से बात करके सो गईं।<br><i>In short: written questions and company replaced a night of guessing.</i></p>
-<p class="ctx"><b>मिलते-जुलते भाव / Look-alikes</b><br>चिन्ता (anxiety) धुंधली और भविष्य की होती है; भय का विषय साफ़ होता है; घबराहट का दौरा (panic) अचानक और बहुत तेज़ होता है।<br><i>In short: fear has a clear object; anxiety is diffuse.</i></p>
-<p class="ctx"><b>कब यह उचित है / When It Is Legitimate</b><br>जब खतरा वास्तविक, निकट और टालने योग्य हो। परीक्षण: कोई शान्त जानकार व्यक्ति भी इसे खतरा कहेगा?<br><i>In short: it is fair when a calm, informed person would agree.</i></p>
-<p class="ctx"><b>फिर चूक हो जाए तो / Relapse Plan</b><br>टालने को बिना आत्म-निन्दा के मानना, छूटा काम या बात पूरी करना, और अगला कदम पहले से छोटा तय करना।<br><i>In short: admit, repair, and make the next step smaller.</i></p>
-<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक (Stoic): जो अपने हाथ में नहीं, उस पर पकड़ ढीली। सद्गुण-नीति: साहस कायरता और दुस्साहस के बीच है। वेदान्त: गीता 16.1 में अभय पहला दैवी गुण है।<br><i>In short: control, courage and refuge each loosen fear.</i></p>
-<p class="ctx"><b>आम गलतियाँ और मिथक / Myths</b><br>मिथक: साहसी को डर नहीं लगता। साहस डर के रहते हुए उचित कदम है। डर से पूरी तरह बचना उसे बढ़ाता है।<br><i>In short: courage is action with fear present.</i></p>
-<p class="ctx"><b>दूसरों में पहचानना / Seeing It in Others</b><br>असामान्य गुस्सा, बहुत अधिक नियंत्रण या अचानक चुप्पी के पीछे डर हो सकता है; "किस बात की फ़िक्र है?" पूछना रास्ता खोलता है।<br><i>In short: anger and control can hide fear.</i></p>
-<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) डर के कारण मैंने कौन-सी ज़रूरी बातचीत टाली है? 2) मेरी सावधानी किसी और की आज़ादी कहाँ घटा रही है?<br><i>In short: look at what is avoided and who is restricted.</i></p>
-<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>हर दिन एक छोटा टला हुआ काम, पहले और बाद में डर को दस में से अंक देकर।<br><i>In short: one avoided task a day, scored before and after.</i></p>
+<p class="ctx"><b>कैसे दिखती है / How It Shows Up</b><br>विचार: "अगर ऐसा हो गया तो"; शरीर: जकड़े कंधे, तेज़ धड़कन; वाणी: बार-बार पूछना; व्यवहार: बार-बार फ़ोन देखना या काम टालना।<br><i>In short: looping thoughts, a tense body and repeated checking are early signs.</i></p>
+<p class="ctx"><b>पूर्वाग्रह / Biases and Fallacies</b><br>भयावह कल्पना (catastrophising), ताज़ा उदाहरण का प्रभाव (availability bias) और अनिश्चितता को न सह पाना (intolerance of uncertainty)।<br><i>In short: the mind overrates the worst case.</i></p>
+<p class="ctx"><b>लाभ / Adaptive Function</b><br>थोड़ी चिन्ता तैयारी और सावधानी लाती है। स्वस्थ रूप काम करवाता है; विकृत रूप केवल घुमाता है।<br><i>In short: useful worry ends in action.</i></p>
+<p class="ctx"><b>उदाहरण / Worked Example</b><br>बेटी की ट्रेन देर से थी और रमेश हर दो मिनट में फ़ोन करते रहे। अगली बार उन्होंने एक बार ट्रेन की स्थिति देखी, पहुँचकर संदेश भेजने को कहा और भोजन बनाने लगे।<br><i>In short: one clear check replaced twenty calls.</i></p>
+<p class="ctx"><b>मिलते-जुलते भाव / Look-alikes</b><br>भय (fear) का विषय सामने और साफ़ होता है; तनाव (stress) किसी वर्तमान माँग से होता है; चिन्ता धुंधली और भविष्य की होती है।<br><i>In short: anxiety is about what may happen.</i></p>
+<p class="ctx"><b>कब यह उचित है / When It Is Legitimate</b><br>जब कोई वास्तविक जोखिम हो और अभी कुछ किया जा सकता हो। परीक्षण: क्या इस सोच से कोई कदम निकल रहा है?<br><i>In short: it is fair when it leads to a step.</i></p>
+<p class="ctx"><b>फिर हो जाए तो / Relapse Plan</b><br>बिना आत्म-निन्दा के पहचानना, जिस पर झुँझलाए उससे बात साफ़ करना, और अगली बार के लिए एक "चिन्ता का समय" तय करना।<br><i>In short: admit, repair, and give worry a fixed slot.</i></p>
+<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक (Stoic): कल का बोझ आज पर नहीं। सद्गुण-नीति: विवेकपूर्ण सावधानी, लापरवाही और घबराहट के बीच। वेदान्त: फल पर आसक्ति घटे तो चिन्ता घटती है।<br><i>In short: act today and hold outcomes lightly.</i></p>
+<p class="ctx"><b>आम गलतियाँ और मिथक / Myths</b><br>मिथक: चिन्ता करना ही परवाह है। परवाह कदम में दिखती है, बेचैनी में नहीं।<br><i>In short: care and worry are not the same.</i></p>
+<p class="ctx"><b>दूसरों में पहचानना / Seeing It in Others</b><br>बार-बार आश्वासन माँगना या हर बात पर नियंत्रण के पीछे चिन्ता हो सकती है; "सबसे ज़्यादा किस बात का खटका है?" पूछना रास्ता खोलता है।<br><i>In short: reassurance seeking often hides worry.</i></p>
+<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) कौन-सी चिन्ता को पकड़े रहना मुझे ज़िम्मेदार महसूस कराता है? 2) मेरी चिन्ता किसी अपने पर क्या बोझ डाल रही है?<br><i>In short: ask what the worry gives and costs.</i></p>
+<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>हर शाम पन्द्रह मिनट का "चिन्ता-समय": लिखना, बाँटना, एक कदम तय करना; उसके बाहर आई चिन्ता को वहीं के लिए रख देना।<br><i>In short: contain worry in one daily slot.</i></p>
 </div></details>
-<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> an alarm response to a real or imagined threat.<br><b>Root cause:</b> the mind protects life, standing, bonds and safety; uncertainty paints the worst and avoidance strengthens it.<br><b>Triggers:</b> sudden news, waiting, the unfamiliar, symptoms, fatigue, loneliness, money uncertainty.<br><b>Harms:</b> delayed decisions, poor sleep, suspicion and control, panicked money moves.<br><b>Solution:</b> slow breathing, one written sentence, facts apart from guesses, one safe step. If it persists or disrupts daily life, a trusted person or professional can help.<br><b>Signs:</b> "what if" thoughts, racing heart, reassurance seeking, checking or avoiding.<br><b>Biases:</b> catastrophising, availability bias, loss aversion.<br><b>Healthy form:</b> caution and preparation; distorted form narrows life.<br><b>Example:</b> three written questions and a call to a sister replaced a night of searching.<br><b>Look-alikes:</b> anxiety is diffuse; panic is sudden and intense.<br><b>Legitimate when:</b> the danger is real, near and avoidable.<br><b>Relapse:</b> admit, repair, shrink the next step.<br><b>Lenses:</b> Stoic control, courage as a mean, abhaya in Gita 16.1.<br><b>Myth:</b> the brave feel no fear.<br><b>In others:</b> anger, control or silence may hide it.<br><b>Questions:</b> what talk have I avoided; whose freedom does my caution limit?<br><b>Practice:</b> one avoided task daily, scored before and after.</div></details>
+<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> lasting tension about an uncertain future.<br><b>Root cause:</b> the wish for certainty and control; rumination feels like preparation.<br><b>Triggers:</b> waiting, partial information, time pressure, poor sleep, caffeine, late-night news, comparison.<br><b>Harms:</b> sleep, digestion, focus, decisions, warmth at home.<br><b>Solution:</b> write it, sort what you control, take one step, breathe slowly; seek a trusted person or professional if it persists.<br><b>Signs:</b> what-if loops, tense body, repeated checking.<br><b>Biases:</b> catastrophising, availability bias, intolerance of uncertainty.<br><b>Healthy form:</b> preparation that ends in action.<br><b>Example:</b> one status check replaced twenty calls about a late train.<br><b>Look-alikes:</b> fear has a clear object; stress has a present demand.<br><b>Legitimate when:</b> there is a real risk and something to do now.<br><b>Relapse:</b> admit, repair, set a worry slot.<br><b>Lenses:</b> Stoic focus on today, prudence as a mean, less clinging to results in Vedanta.<br><b>Myth:</b> worrying is how we show care.<br><b>In others:</b> reassurance seeking and control.<br><b>Questions:</b> does worry make me feel responsible; whom does it burden?<br><b>Practice:</b> a fifteen-minute worry slot each evening for a week.</div></details>
 </div>
 <div class="card">
-<p class="head"><span class="tag">सकारात्मक भाव / Positive emotion</span>करुणा (Compassion)</p>
-<p class="ctx"><b>परिभाषा / Definition</b><br>करुणा दूसरे के दुःख को पहचानकर उसे घटाने की इच्छा और प्रयास (wish plus action) है।<br><i>In short: compassion sees suffering and moves to ease it.</i></p>
-<p class="ctx"><b>स्रोत / Source</b><br>ध्यान (attention), अपने दुःख की याद और यह समझ कि सब में एक-सी पीड़ा और आशा है।<br><i>In short: it grows from attention and shared humanity.</i></p>
-<p class="ctx"><b>लाभ और प्रमाण / Benefits &amp; Evidence</b><br>क्रिस्टिन नेफ़ (Kristin Neff) के शोध ने आत्म-करुणा को बेहतर भावनात्मक स्वास्थ्य से जुड़ा पाया है; दूसरों की सहायता सम्बन्ध और अर्थ-बोध गहरा करती है।<br><i>In short: self-compassion is linked with better well-being.</i></p>
-<p class="ctx"><b>कैसे विकसित करें / How to Cultivate</b><br>बीच में टोके बिना सुनना, "इनका दिन कैसा रहा होगा" सोचना और मैत्री-भावना (loving-kindness) का कुछ मिनट अभ्यास।<br><i>In short: listen fully and wish others well.</i></p>
-<p class="ctx"><b>कैसे बनाए रखें / How to Sustain &amp; Savour</b><br>सीमाएँ (boundaries), विश्राम और सहायता के बाद के सन्तोष को कुछ क्षण महसूस करना इसे टिकाता है।<br><i>In short: rest and limits keep it alive.</i></p>
+<p class="head"><span class="tag">सकारात्मक भाव / Positive emotion</span>धैर्य (Patience)</p>
+<p class="ctx"><b>परिभाषा / Definition</b><br>धैर्य देरी, कठिनाई या उकसावे में शान्त रहकर उचित कदम पर टिके रहना (staying steady) है।<br><i>In short: patience is staying steady while things take time.</i></p>
+<p class="ctx"><b>स्रोत / Source</b><br>यह स्वीकार करना कि हर प्रक्रिया की अपनी गति है, दूसरे की सीमा को समझना और अपने लक्ष्य पर भरोसा।<br><i>In short: it grows from acceptance, empathy and trust.</i></p>
+<p class="ctx"><b>लाभ और प्रमाण / Benefits &amp; Evidence</b><br>सारा श्निटकर (Sarah Schnitker) के शोध ने धैर्य को बेहतर कल्याण (well-being) और लक्ष्य की ओर अधिक प्रयास से जुड़ा पाया है।<br><i>In short: research links patience with well-being and goal effort.</i></p>
+<p class="ctx"><b>कैसे विकसित करें / How to Cultivate</b><br>प्रतिक्रिया से पहले तीन साँस, प्रतीक्षा को साँस या जप का अवसर बनाना और स्थिति को दूसरे की आँख से देखना (reframing)।<br><i>In short: pause, breathe and reframe.</i></p>
+<p class="ctx"><b>कैसे बनाए रखें / How to Sustain &amp; Savour</b><br>पर्याप्त नींद, समय में थोड़ा अतिरिक्त अन्तर (buffer) और जहाँ प्रतीक्षा से अच्छा फल मिला उसे याद करना।<br><i>In short: rest, buffers and remembering wins keep it alive.</i></p>
 <details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra">
-<p class="ctx"><b>अति और दिखावा / Overdoing Risk</b><br>सबका भार अकेले उठाना थका देता है; दिखावटी करुणा या बिन माँगी सलाह सम्मान घटाती है।<br><i>In short: help without taking over or performing.</i></p>
-<p class="ctx"><b>दूसरों तक कैसे पहुँचे / Spreading It</b><br>छोटी, ठोस मदद और बच्चों के सामने आदर से बोलना करुणा को घर का स्वभाव बनाता है।<br><i>In short: small visible acts are copied.</i></p>
-<p class="ctx"><b>उदाहरण / Worked Example</b><br>पड़ोस के बुज़ुर्ग के बार-बार बुलाने पर अमित झुँझलाते थे। अकेलापन समझकर उन्होंने सप्ताह में दो शाम तय कीं, तो अचानक बुलावे घटे।<br><i>In short: understanding the loneliness turned irritation into a plan.</i></p>
-<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक (Stoic): मनुष्य एक-दूसरे के लिए बने हैं। सद्गुण-नीति: उचित मात्रा में, उचित ढंग से सहायता। वेदान्त: भागवतम् 3.29 में हर प्राणी में ईश्वर का आदर।<br><i>In short: see one life in all and act fittingly.</i></p>
-<p class="ctx"><b>मिथक / Myths</b><br>मिथक: करुणा कमज़ोरी है। दृढ़ "ना" भी करुणा हो सकती है।<br><i>In short: compassion can be firm.</i></p>
-<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) किसका दुःख असुविधा के कारण अनदेखा हो रहा है? 2) अपने प्रति मेरी भाषा किसी मित्र वाली है?<br><i>In short: check whom we avoid and how we treat ourselves.</i></p>
-<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>हर दिन एक व्यक्ति को पाँच मिनट बिना सलाह दिए सुनना।<br><i>In short: five minutes of listening a day.</i></p>
+<p class="ctx"><b>अति और दिखावा / Overdoing Risk</b><br>धैर्य के नाम पर अन्याय सहते रहना या ज़रूरी बात टालना निष्क्रियता है।<br><i>In short: patience is not passivity.</i></p>
+<p class="ctx"><b>दूसरों तक कैसे पहुँचे / Spreading It</b><br>बिना टोके सुनना, बच्चों को सीखने का समय देना और देरी पर शान्त स्वर।<br><i>In short: a calm voice teaches patience.</i></p>
+<p class="ctx"><b>उदाहरण / Worked Example</b><br>दादी को मोबाइल सिखाते हुए नेहा हर बार फ़ोन छीन लेती थीं। एक दिन उन्होंने दादी के हाथ में फ़ोन रहने दिया; तीसरे प्रयास में दादी ने स्वयं वीडियो कॉल लगा ली।<br><i>In short: giving time gave the other person confidence.</i></p>
+<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक (Stoic): देरी पर क्रोध परिस्थिति नहीं बदलता। सद्गुण-नीति: धैर्य अधीरता और उदासीनता के बीच है। वेदान्त: गीता 2.14 में सहने (तितिक्षा) का उपदेश।<br><i>In short: endure what passes and act where you can.</i></p>
+<p class="ctx"><b>मिथक / Myths</b><br>मिथक: धैर्यवान लोग कुछ नहीं करते। धैर्य लम्बे प्रयास की शक्ति है।<br><i>In short: patience powers long effort.</i></p>
+<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) किसके साथ मेरा धैर्य सबसे कम पड़ता है, और क्यों? 2) कहाँ मैं टालने को धैर्य कह रहा हूँ?<br><i>In short: test where patience is missing or misused.</i></p>
+<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>हर दिन एक पंक्ति या प्रतीक्षा में फ़ोन न निकालकर पाँच साँसें गिनना।<br><i>In short: practise on small waits.</i></p>
 </div></details>
-<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> seeing another's pain and wishing and acting to ease it.<br><b>Source:</b> attention, memory of one's own pain, shared humanity.<br><b>Evidence:</b> Kristin Neff's research links self-compassion with better emotional well-being.<br><b>Cultivate:</b> listen without interrupting, imagine their day, practise loving-kindness.<br><b>Sustain:</b> boundaries, rest, savouring the good of helping.<br><b>Risk:</b> exhaustion, performance, unasked advice.<br><b>Spread:</b> small concrete help and respectful speech.<br><b>Example:</b> two fixed evenings for a lonely neighbour replaced irritation.<br><b>Lenses:</b> Stoic fellowship, virtue as right measure, God in all beings (Bhagavatam 3.29).<br><b>Myth:</b> compassion is weakness.<br><b>Questions:</b> whose pain do I avoid; do I speak to myself as to a friend?<br><b>Practice:</b> five minutes of listening without advice, daily.</div></details>
+<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> staying steady and acting rightly through delay, difficulty or provocation.<br><b>Source:</b> acceptance of pace, empathy, trust in the aim.<br><b>Evidence:</b> Sarah Schnitker's research links patience with well-being and effort towards goals.<br><b>Cultivate:</b> pause for three breaths, use waits, reframe.<br><b>Sustain:</b> sleep, time buffers, remembering good outcomes.<br><b>Risk:</b> passivity, tolerating wrong.<br><b>Spread:</b> listen without interrupting, give others time.<br><b>Example:</b> letting a grandmother hold the phone until she made the call herself.<br><b>Lenses:</b> Stoic calm, virtue as a mean, titiksha in Gita 2.14.<br><b>Myth:</b> patient people do nothing.<br><b>Questions:</b> with whom is my patience shortest; where is delay posing as patience?<br><b>Practice:</b> five breaths in one queue or wait each day.</div></details>
 </div>
 <div class="card">
-<p class="ctx"><b>सेतु / Bridge:</b> भागवतम् 3.29.23 बताता है कि वैर में डूबा मन शान्त नहीं होता; जहाँ सब में एक ही आत्मा देखी जाए, वहाँ करुणा बढ़ती है और पराएपन से उपजा भय घटता है।<br><i>Seeing others as not so different softens fear and opens compassion.</i></p>
+<p class="ctx"><b>सेतु / Bridge:</b> गीता 6.25 का "शनैः शनैः" चिन्ता का उत्तर धैर्य से देता है: मन को झटके से नहीं, क्रम से शान्त करना।<br><i>Patience is how a worried mind settles, step by step.</i></p>
 </div>
 </div>
 </div>
@@ -842,7 +882,7 @@
           pdf.addImage(sl.toDataURL('image/jpeg',0.92),'JPEG',mx,top,cw,h*cw/P.cv.width);
         });
       });
-      var nm=(mode==='all')?'Sanjaya_27_Dec_2026.pdf':'Sanjaya_'+names[tabs[0]]+'_27_Dec_2026.pdf';
+      var nm=(mode==='all')?'Sanjaya_28_Dec_2026.pdf':'Sanjaya_'+names[tabs[0]]+'_28_Dec_2026.pdf';
       var r=await saveBlob(pdf.output('blob'),nm);
       flash(btn,saveMsg(r,'PDF saved ✓'),orig);
     }catch(e){ flash(btn,'PDF not available here',orig); }
@@ -850,7 +890,7 @@
   }
   function copyDates(btn){
     var rows=[].slice.call(document.querySelectorAll('#duedates table tr')).slice(1);
-    var out=['*Compliance due dates : Sanjaya, 27 Dec 2026*',''];
+    var out=['*Compliance due dates : Sanjaya, 28 Dec 2026*',''];
     rows.forEach(function(r){ var c=r.querySelectorAll('td'); if(c.length<3) return;
       out.push('• '+c[0].innerText.trim()+' : '+c[1].innerText.trim()+' (For: '+c[2].innerText.trim()+')'); });
     out.push('','Please confirm dates on the respective official portals.');
@@ -868,7 +908,7 @@
     var el=document.getElementById('duedates'); document.body.classList.add('cap1');
     try{
       var cv=await html2canvas(el,{scale:2,backgroundColor:'#F6F7FA',useCORS:true});
-      cv.toBlob(async function(b){ if(b){ var r=await saveBlob(b,'Sanjaya_Due_Dates_27_Dec_2026.jpg'); flash(btn,saveMsg(r,'JPG saved ✓'),orig); } else { flash(btn,'JPG not available here',orig); } },'image/jpeg',0.92);
+      cv.toBlob(async function(b){ if(b){ var r=await saveBlob(b,'Sanjaya_Due_Dates_28_Dec_2026.jpg'); flash(btn,saveMsg(r,'JPG saved ✓'),orig); } else { flash(btn,'JPG not available here',orig); } },'image/jpeg',0.92);
     }catch(e){ flash(btn,'JPG not available here',orig); }
     finally{ document.body.classList.remove('cap1'); }
   }
@@ -933,7 +973,7 @@
         if(k.open){ var sm=k.querySelector('summary'); k.querySelectorAll('.extra').forEach(function(e){ parts.push(tidy(wa(e))); }); }
       } else { parts.push(tidy(wa(k))); }
     });
-    if(!notail) parts.push('_Sanjaya · 27 Dec 2026_');
+    if(!notail) parts.push('_Sanjaya · 28 Dec 2026_');
     return parts.filter(function(x){return x;}).join('\n\n');
   }
   function blockText(root){
@@ -957,7 +997,7 @@
       });
       return out;
     }
-    var lines=blk(root); lines.push('_Sanjaya · 27 Dec 2026_');
+    var lines=blk(root); lines.push('_Sanjaya · 28 Dec 2026_');
     var res='', prevRow=false, first=true;
     lines.filter(function(x){ return x; }).forEach(function(l){
       var hdr=l.charAt(0)==='\u0002', row=hdr||l.charAt(0)==='\u0001'; if(row) l=l.slice(1);
@@ -976,7 +1016,7 @@
     try{ if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(ok,fb); return; } }catch(e){}
     fb();
   }
-  ['#panel0 > .card','.brief','#markets','#commodities','#weekahead'].forEach(function(sel){
+  ['#panel0 > .card','.brief','#markets','#commodities','#ipo','#weekahead'].forEach(function(sel){
     document.querySelectorAll(sel).forEach(function(c){
       c.setAttribute('data-cp','1');
       var w=document.createElement('div'); w.className='cpw';
@@ -1015,75 +1055,7 @@
     window.addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(spy); } },{passive:true});
   })();
 </script>
-
 <style>@media (min-width:900px){body:not(.capture):not(.cap1) .sticky{margin-top:172px !important;}}</style>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
-<style>
-/* ---- laptop / full-screen finish v3 uartha (screens 900px and wider only; phone untouched) ---- */
-@media (min-width:900px){
-  :root{--bg:#F5F6F8;--ink:#121B2B;--sub:#5A6475;--line:#E3E6EC;--gold:#96711F;--navy:#0B1F3A;--navy2:#13294A;--serif:"Source Serif 4","Source Serif Pro",Georgia,serif;--sans:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;}
-  body:not(.capture):not(.cap1){background:#F5F6F8 !important;font-family:var(--sans);}
-  body:not(.capture):not(.cap1) .wrap{max-width:1260px !important;grid-template-columns:260px minmax(0,1fr) !important;column-gap:40px !important;padding:0 32px 72px !important;}
-  body:not(.capture):not(.cap1) .wrap::before{left:max(0px,calc((100vw - 1260px)/2)) !important;top:18px !important;bottom:18px !important;width:316px !important;border-radius:16px !important;background:radial-gradient(90% 60% at 80% 30%,rgba(30,55,96,.6),rgba(0,0,0,0) 70%),#061428 !important;box-shadow:0 1px 2px #0b1f3a0d,0 12px 32px -12px #0b1f3a40 !important;}
-  body:not(.capture):not(.cap1) .panel{max-width:none !important;}
-  body:not(.capture):not(.cap1) #panel0 > .card{max-width:none !important;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);column-gap:36px;grid-auto-flow:row dense;font-size:15px !important;line-height:1.6 !important;padding:22px 28px !important;}
-  body:not(.capture):not(.cap1) #panel0 > .card > *{grid-column:1 / -1;}
-  body:not(.capture):not(.cap1) #panel0 > .card > [style*="14px 1fr"],body:not(.capture):not(.cap1) #panel0 > .card > #p-today{grid-column:1;}
-  body:not(.capture):not(.cap1) #panel0 > .card > [style*="62px 1fr"],body:not(.capture):not(.cap1) #panel0 > .card > #p-upcoming{grid-column:2;}
-  body:not(.capture):not(.cap1) #p-today,body:not(.capture):not(.cap1) #p-upcoming{font-family:var(--serif);font-weight:600;color:var(--navy);font-size:18px !important;margin-top:18px !important;}
-  body:not(.capture):not(.cap1) .wrap{font-family:var(--sans);}
-  /* masthead and menu */
-  body:not(.capture):not(.cap1) header h1{font-family:var(--serif);font-weight:600;font-size:34px;letter-spacing:-.01em;}
-  body:not(.capture):not(.cap1) header .date{color:#E0BD72;letter-spacing:.14em;font-weight:600;font-family:var(--sans);}
-  body:not(.capture):not(.cap1) .tabs button.active{background:#F6F1E6;color:#0B1F3A;box-shadow:inset 3px 0 0 #B8913A;}
-  body:not(.capture):not(.cap1) .tabs button{color:#C9D3E6;font-family:var(--sans);}
-  body:not(.capture):not(.cap1) .tabs button small{color:#9FB0CC;}
-  body:not(.capture):not(.cap1) #nav1 button:last-child{box-shadow:inset 0 0 0 1px rgba(255,255,255,.4);}
-  /* headings */
-  body:not(.capture):not(.cap1) .ptitle{font-family:var(--serif);font-weight:600;font-size:34px;letter-spacing:-.4px;color:var(--navy);position:relative;padding-bottom:14px;}
-  body:not(.capture):not(.cap1) .ptitle::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:3px;border-radius:3px;background:linear-gradient(115deg,#9C7424,#C9A04A 40%,#E6C77F 55%,#A9812F);}
-  body:not(.capture):not(.cap1) .section-head h2{font-family:var(--serif);font-weight:600;font-size:24px;color:var(--navy);}
-  body:not(.capture):not(.cap1) .section-head{border-bottom:1px solid var(--line);padding-bottom:12px;}
-  body:not(.capture):not(.cap1) .chip{font-size:12px;letter-spacing:.08em;padding:5px 13px;}
-  /* cards: more columns when the screen allows */
-  body:not(.capture):not(.cap1) .spine{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
-  body:not(.capture):not(.cap1) .spine > .card{border-radius:16px;padding:20px 22px;border-color:var(--line);background:#fff;box-shadow:0 1px 2px #0b1f3a0d,0 12px 32px -12px #0b1f3a2e;}
-  body:not(.capture):not(.cap1) .spine > .card:only-child{grid-column:1 / -1;}
-  body:not(.capture):not(.cap1) .card .head{font-family:var(--serif);font-size:17px;line-height:1.38;font-weight:600;color:var(--navy);}
-  body:not(.capture):not(.cap1) .card .head .tag{font-family:var(--sans);font-size:10.5px;background:#EEF1F6;color:#13294A;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;}
-  body:not(.capture):not(.cap1) .card .ctx{font-size:15px;line-height:1.68;color:#1F2538;}
-  body:not(.capture):not(.cap1) .card .act{font-size:14px;line-height:1.6;color:#2A3047;border-top:1px solid var(--line);}
-  body:not(.capture):not(.cap1) .sw{font-size:14.5px;line-height:1.6;color:#2B2A22;background:#F6F1E6;border-left:3px solid #B8913A;border-radius:8px;padding:9px 12px;}
-  /* small print made readable: no faint italics */
-  body:not(.capture):not(.cap1) .theme-note,body:not(.capture):not(.cap1) .note{font-size:14px;font-style:normal;line-height:1.6;color:#363C52;}
-  body:not(.capture):not(.cap1) .srcline{font-size:13px;line-height:1.5;color:#4E546A;}
-  body:not(.capture):not(.cap1) .micro-label{font-size:12.5px;color:#96711F;letter-spacing:.09em;text-transform:uppercase;}
-  body:not(.capture):not(.cap1) .pill{font-size:12px;color:#363C52;}
-  body:not(.capture):not(.cap1) details.more summary{font-size:13px;color:#96711F;}
-  body:not(.capture):not(.cap1) details.more .extra{font-size:14.5px;color:#1F2538;background:#F6F1E6;border:1px solid #E8DFC8;}
-  body:not(.capture):not(.cap1) .cp,body:not(.capture):not(.cap1) .hdrbtn{font-size:12px;color:#363C52;border-color:#C9CDDC;}
-  /* tables */
-  body:not(.capture):not(.cap1) table{font-size:14.5px;border-radius:16px;border:1px solid var(--line);box-shadow:0 1px 2px #0b1f3a0d,0 12px 32px -14px #0b1f3a2e;}
-  body:not(.capture):not(.cap1) th{background:#F5F6F8;color:#13294A;font-size:11.5px;letter-spacing:.07em;padding:12px 16px;}
-  body:not(.capture):not(.cap1) td{padding:12px 16px;border-top:1px solid #E7E9F1;color:#1F2538;}
-  body:not(.capture):not(.cap1) tr:nth-child(even) td{background:#FAFBFC;}
-  body:not(.capture):not(.cap1) tbody tr:hover td,body:not(.capture):not(.cap1) tr:hover td{background:#F6F1E6;}
-  body:not(.capture):not(.cap1) .gl table{font-size:14px;}
-  body:not(.capture):not(.cap1) .gl th{font-size:11px;padding:11px 14px;}
-  body:not(.capture):not(.cap1) .gl td{padding:11px 14px;}
-  body:not(.capture):not(.cap1) #duedates th,body:not(.capture):not(.cap1) #duedates td{font-size:14px;}
-  body:not(.capture):not(.cap1) .up{color:#13803A;}
-  body:not(.capture):not(.cap1) .down{color:#C0322A;}
-  /* market strip */
-  body:not(.capture):not(.cap1) .strip{background:radial-gradient(60% 120% at 80% 40%,rgba(30,55,96,.7),rgba(0,0,0,0) 70%),#061428;color:#D3DCEC;font-size:14.5px;padding:15px 22px;border:0;border-radius:16px;box-shadow:0 12px 32px -12px #0b1f3a59;}
-  body:not(.capture):not(.cap1) .strip b{color:#fff;}
-  body:not(.capture):not(.cap1) .strip .up{color:#5BE38C;}
-  body:not(.capture):not(.cap1) .strip .down{color:#FF8A94;}
-  body:not(.capture):not(.cap1) .sk{font-family:var(--serif);font-size:18px;line-height:1.8;color:#4B2208;}
-  body:not(.capture):not(.cap1) #panel1,body:not(.capture):not(.cap1) #panel2,body:not(.capture):not(.cap1) #panel3{border-top:1px solid var(--line);}
-}
-
-</style>
 <script data-goatcounter="https://sanjaya.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
 if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
