@@ -14,7 +14,6 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
 
-
 <style>
   :root{
     --bg:#F6F7FA; --card:#FFFFFF; --ink:#15192B; --sub:#5B6275; --line:#E6E8EF;
@@ -294,11 +293,11 @@
 <div class="wrap">
 <header>
 <h1>Sanjaya</h1>
-<div class="date">29 December 2026 · Tuesday</div>
+<div class="date">30 December 2026 · Wednesday</div>
 <button class="hdrbtn" type="button" onclick="doPrint(this,'cur')">PDF · this tab</button> <button class="hdrbtn" type="button" onclick="doPrint(this,'all')">PDF · all tabs</button>
 </header>
 <div class="sticky">
-<div class="datebar" id="datebar"><span><b>Sanjaya</b> · 29 Dec 2026 · Tuesday</span><button type="button" onclick="doPrint(this,'cur')">PDF</button></div>
+<div class="datebar" id="datebar"><span><b>Sanjaya</b> · 30 Dec 2026 · Wednesday</span><button type="button" onclick="doPrint(this,'cur')">PDF</button></div>
 <div class="tabs">
 <button id="tab0" class="active" onclick="showTab(0)">Panchang<small>Tithi · Festivals</small></button>
 <button id="tab1" onclick="showTab(1)">Artha<small>Finance · Tax · Markets</small></button>
@@ -309,7 +308,7 @@
 <button onclick="go('markets')" style="background:var(--mkt)">Markets</button>
 <button onclick="go('ipo')" style="background:var(--corp)">IPO</button>
 <button onclick="go('global')" style="background:var(--global)">Global</button>
-<button onclick="go('ma')" style="background:var(--corp)">M&amp;A</button>
+<button onclick="go('business')" style="background:var(--corp)">Business</button>
 <button onclick="go('regulatory')" style="background:var(--reg)">RBI</button>
 <button onclick="go('profession')" style="background:var(--reg)">ICAI</button>
 <button onclick="go('tax')" style="background:var(--tax)">Tax</button>
@@ -318,11 +317,10 @@
 </div>
 <div class="scroller" id="nav2">
 <button onclick="go('bn-politics')" style="background:var(--bn-politics)">Politics</button>
-<button onclick="go('bn-economy')" style="background:var(--bn-economy)">Economy</button>
 <button onclick="go('bn-geo')" style="background:var(--bn-geo)">World</button>
-<button onclick="go('bn-science')" style="background:var(--bn-science)">Science</button>
 <button onclick="go('bn-environment')" style="background:var(--bn-environment)">Weather</button>
-<button onclick="go('bn-infra')" style="background:var(--bn-infra)">Infra</button>
+<button onclick="go('bn-disasters')" style="background:var(--bn-disasters)">Disasters</button>
+<button onclick="go('bn-law')" style="background:var(--bn-law)">Law</button>
 <button onclick="go('ai')" style="background:var(--bn-tech)">AI</button>
 </div>
 <div class="scroller" id="nav3">
@@ -336,15 +334,14 @@
 <div class="card" style="margin:6px 0 10px;padding:12px 14px;font-size:13px;line-height:1.55;">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;">
 <div><span style="color:var(--sub);font-weight:800;">मास · पक्ष</span><br><b>पौष</b> · <b>कृष्ण</b></div>
-<div><span style="color:var(--sub);font-weight:800;">तिथि</span><br><b>षष्ठी</b> (दोपहर 1:25 बजे तक), फिर सप्तमी</div>
+<div><span style="color:var(--sub);font-weight:800;">तिथि</span><br><b>सप्तमी</b> (दोपहर 12:36 बजे तक), फिर अष्टमी</div>
 </div>
-<div style="margin-top:8px;color:var(--sub);">सूर्योदय लगभग <b>07:13 AM</b> · सूर्यास्त लगभग <b>05:33 PM</b> (दिल्ली; समय शहर अनुसार भिन्न होता है)</div>
+<div style="margin-top:8px;color:var(--sub);">सूर्योदय लगभग <b>07:13 AM</b> · सूर्यास्त लगभग <b>05:34 PM</b> (दिल्ली; समय शहर अनुसार भिन्न होता है)</div>
 <div id="p-today" style="margin:12px 0 2px;font-weight:800;font-size:14px;letter-spacing:.3px;scroll-margin-top:150px;">Today / आज</div>
-<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>आज कोई प्रमुख व्रत-त्योहार नहीं</span></div>
-<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>व्योमेश चन्द्र बनर्जी जयन्ती (1844), भारतीय राष्ट्रीय कांग्रेस के प्रथम अध्यक्ष</span></div>
-<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>रामानन्द सागर जयन्ती (1917)</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>कालाष्टमी</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>रमण महर्षि जयन्ती (जन्म 1879)</span></div>
+<div style="display:grid;grid-template-columns:14px 1fr;gap:6px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:700;">•</span><span>विक्रम साराभाई पुण्यतिथि (1971), भारतीय अन्तरिक्ष कार्यक्रम के जनक</span></div>
 <div id="p-upcoming" style="margin:12px 0 2px;font-weight:800;font-size:14px;letter-spacing:.3px;scroll-margin-top:150px;">Upcoming / आगामी</div>
-<div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">30 दिस.</span><span>कालाष्टमी</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">1 जन.</span><span>अंग्रेज़ी नववर्ष (New Year’s Day)</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">3 जन.</span><span>सफला एकादशी</span></div>
 <div style="display:grid;grid-template-columns:62px 1fr;gap:8px;padding:5px 0;border-top:1px solid rgba(128,128,128,.25);"><span style="color:var(--sub);font-weight:600;">4 जन.</span><span>विश्व ब्रेल दिवस</span></div>
@@ -363,106 +360,107 @@
 <div class="ptitle">Artha: Finance · Tax · Markets</div>
 <div class="section" id="markets">
 <div class="section-head"><span class="chip" style="background:var(--mkt)">MARKETS</span><h2>Capital Markets</h2></div>
-<div class="strip"><span><b>Nifty</b> 25,390.65 <span class="up">+0.44%</span></span><span><b>Sensex</b> 82,519.08 <span class="up">+0.41%</span></span><span><b>Bank Nifty</b> 63,391.75 <span class="up">+0.66%</span></span><span><b>USD/INR (28 Dec)</b> 93.51</span><span><b>India VIX (28 Dec)</b> 12.95 <span class="up">+2.29%</span></span></div>
-<p class="theme-note" style="margin:0 0 8px;font-style:normal;"><b>Trend check:</b> Nifty 50 at 25,391 is above its 50-day average of 24,800; the Nifty Smallcap 250's 50-day average (17,663) is rising against its level 10 sessions earlier (17,613); the advance-decline ratio is 0.59 (1,360 advances, 2,299 declines). Trend mixed.</p>
+<div class="strip"><span><b>Nifty</b> 25,274.85 <span class="down">−0.46%</span></span><span><b>Sensex</b> 82,181.98 <span class="down">−0.41%</span></span><span><b>Bank Nifty</b> 62,849.75 <span class="down">−0.86%</span></span><span><b>USD/INR (29 Dec)</b> 93.57</span><span><b>India VIX</b> 13.10 <span class="up">+1.18%</span></span><span><b>FII net</b> <span class="up">+₹4,731 cr</span></span><span><b>DII net</b> <span class="down">−₹2,094 cr</span></span></div>
+<p class="theme-note" style="margin:0 0 8px;font-style:normal;"><b>Trend check:</b> Nifty 50 at 25,275 is above its 50-day average of 24,853; the Nifty Smallcap 250's 50-day average (17,662) is rising against its level 10 sessions earlier (17,620); the advance-decline ratio is 0.65 (1,438 advances, 2,215 declines). Trend mixed.</p>
 <div class="micro-label" id="commodities">Metals &amp; Commodities</div>
 <div class="table-wrap"><table>
 <tr><th>Commodity</th><th class="n">Price</th><th class="n">Day change</th><th>Note</th></tr>
-<tr><td>Gold (MCX, per 10 g)</td><td class="n">₹1,24,095</td><td class="n"><span class="down">−1.00%</span></td><td>28 Dec close</td></tr>
-<tr><td>Silver (MCX, per kg)</td><td class="n">₹1,48,259</td><td class="n"><span class="down">−1.25%</span></td><td>28 Dec close</td></tr>
-<tr><td>Brent crude (per barrel)</td><td class="n">US$90.15</td><td class="n"><span class="down">−0.7%</span></td><td>28 Dec close</td></tr>
+<tr><td>Gold (MCX, per 10 g)</td><td class="n">₹1,25,632</td><td class="n"><span class="up">+0.84%</span></td><td>29 Dec, 12:40 pm</td></tr>
+<tr><td>Silver (MCX, per kg)</td><td class="n">₹1,51,330</td><td class="n"><span class="up">+1.80%</span></td><td>29 Dec, 12:40 pm</td></tr>
+<tr><td>Brent crude (per barrel)</td><td class="n">US$89.37</td><td class="n"><span class="down">−0.87%</span></td><td>29 Dec close</td></tr>
 </table></div>
-<p class="srcline">Source: The Open Press (MCX February gold and March silver futures); Associated Press settlement as reported (Brent)</p>
-<div class="micro-label">Top Movers: Nifty 50 (28 Dec)</div>
+<p class="srcline">Source: Upstox (MCX February gold and March silver futures); The Nation Thailand (Brent February contract)</p>
+<div class="micro-label">Top Movers: Nifty 50 (29 Dec)</div>
 <div class="gl">
 <div class="table-wrap"><table>
 <tr><th>Gainers</th><th class="n">Change</th></tr>
-<tr><td>Max Healthcare</td><td class="n"><span class="up">+2.30%</span></td></tr>
-<tr><td>Dr. Reddy’s</td><td class="n"><span class="up">+2.18%</span></td></tr>
-<tr><td>Adani Ports</td><td class="n"><span class="up">+2.14%</span></td></tr>
-<tr><td>Tech Mahindra</td><td class="n"><span class="up">+1.52%</span></td></tr>
-<tr><td>Bajaj Finance</td><td class="n"><span class="up">+1.37%</span></td></tr>
+<tr><td>Trent</td><td class="n"><span class="up">+1.65%</span></td></tr>
+<tr><td>Bajaj Auto</td><td class="n"><span class="up">+0.94%</span></td></tr>
+<tr><td>Sun Pharma</td><td class="n"><span class="up">+0.86%</span></td></tr>
+<tr><td>JSW Steel</td><td class="n"><span class="up">+0.69%</span></td></tr>
+<tr><td>Bharti Airtel</td><td class="n"><span class="up">+0.39%</span></td></tr>
 </table></div>
 <div class="table-wrap"><table>
 <tr><th>Losers</th><th class="n">Change</th></tr>
-<tr><td>Tata Consumer</td><td class="n"><span class="down">−1.33%</span></td></tr>
-<tr><td>Shriram Finance</td><td class="n"><span class="down">−1.18%</span></td></tr>
-<tr><td>Adani Enterprises</td><td class="n"><span class="down">−1.02%</span></td></tr>
-<tr><td>Maruti Suzuki</td><td class="n"><span class="down">−0.61%</span></td></tr>
-<tr><td>Bajaj Auto</td><td class="n"><span class="down">−0.43%</span></td></tr>
+<tr><td>Bharat Electronics</td><td class="n"><span class="down">−3.33%</span></td></tr>
+<tr><td>Tata Consumer</td><td class="n"><span class="down">−2.58%</span></td></tr>
+<tr><td>Hindalco</td><td class="n"><span class="down">−1.78%</span></td></tr>
+<tr><td>Cipla</td><td class="n"><span class="down">−1.68%</span></td></tr>
+<tr><td>State Bank of India</td><td class="n"><span class="down">−1.52%</span></td></tr>
 </table></div>
 </div>
 <div class="micro-label">Sectoral Pulse</div>
 <div class="table-wrap"><table>
 <tr><th>Index</th><th class="n">Change</th><th>Note</th></tr>
-<tr><td>Nifty IT</td><td class="n"><span class="up">+0.92%</span></td><td>Tech Mahindra +1.52%</td></tr>
-<tr><td>Nifty Realty</td><td class="n"><span class="up">+0.91%</span></td><td>Strong recovery</td></tr>
-<tr><td>Nifty Bank</td><td class="n"><span class="up">+0.66%</span></td><td>Kotak Bank +1.32%</td></tr>
-<tr><td>Nifty Financial Services</td><td class="n"><span class="up">+0.40%</span></td><td>Bajaj Finance +1.37%</td></tr>
-<tr><td>Nifty PSU Bank</td><td class="n"><span class="up">+0.37%</span></td><td>SBI +0.90%</td></tr>
-<tr><td>Nifty FMCG</td><td class="n"><span class="up">+0.29%</span></td><td>HUL +1.13%</td></tr>
-<tr><td>Nifty Auto</td><td class="n"><span class="up">+0.22%</span></td><td>Eicher +1.25%</td></tr>
-<tr><td>Nifty Pharma</td><td class="n"><span class="up">+0.17%</span></td><td>Dr. Reddy’s +2.18%</td></tr>
-<tr><td>Nifty Metal</td><td class="n"><span class="down">−0.22%</span></td><td>Mild fall</td></tr>
-<tr><td>Nifty Media</td><td class="n"><span class="down">−1.37%</span></td><td>Biggest laggard</td></tr>
+<tr><td>Nifty Pharma</td><td class="n"><span class="up">+0.54%</span></td><td>Sun Pharma +0.86%</td></tr>
+<tr><td>Nifty Auto</td><td class="n"><span class="down">−0.10%</span></td><td>Maruti −1.42%</td></tr>
+<tr><td>Nifty FMCG</td><td class="n"><span class="down">−0.35%</span></td><td>Tata Consumer −2.58%</td></tr>
+<tr><td>Nifty IT</td><td class="n"><span class="down">−0.37%</span></td><td>TCS −0.87%</td></tr>
+<tr><td>Nifty Financial Services</td><td class="n"><span class="down">−0.41%</span></td><td>Jio Financial −1.07%</td></tr>
+<tr><td>Nifty Metal</td><td class="n"><span class="down">−0.63%</span></td><td>Hindalco −1.78%</td></tr>
+<tr><td>Nifty Bank</td><td class="n"><span class="down">−0.86%</span></td><td>HDFC Bank −0.79%</td></tr>
+<tr><td>Nifty Realty</td><td class="n"><span class="down">−0.86%</span></td><td>Rate-sensitive selling</td></tr>
+<tr><td>Nifty Media</td><td class="n"><span class="down">−1.12%</span></td><td>Weak again</td></tr>
+<tr><td>Nifty PSU Bank</td><td class="n"><span class="down">−1.49%</span></td><td>SBI −1.52%</td></tr>
+<tr><td>Nifty India Defence</td><td class="n"><span class="down">−1.95%</span></td><td>Biggest laggard here</td></tr>
 </table></div>
-<p class="sw"><b>So what for you:</b> The index rose while most stocks fell, and the rupee weakened sharply; importers with unhedged dollar payables may review cover.</p>
+<p class="sw"><b>So what for you:</b> The fall was broad and led by banks on derivatives expiry day; provisional data show foreign institutions as net buyers, so one session is not a trend signal.</p>
 <div class="micro-label">52-Week Lows</div>
 <div class="table-wrap"><table>
 <tr><th>Stock</th><th class="n">52-week low</th><th class="n">Set on</th></tr>
-<tr><td>Procter &amp; Gamble Hygiene</td><td class="n">₹6,570.00</td><td class="n">28 Dec</td></tr>
-<tr><td>Bata India</td><td class="n">₹578.00</td><td class="n">28 Dec</td></tr>
-<tr><td>IRCTC</td><td class="n">₹420.00</td><td class="n">28 Dec</td></tr>
-<tr><td>Star Cement</td><td class="n">₹147.37</td><td class="n">28 Dec</td></tr>
-<tr><td>Zee Entertainment</td><td class="n">₹57.29</td><td class="n">28 Dec</td></tr>
+<tr><td>Procter &amp; Gamble Hygiene</td><td class="n">₹6,550.00</td><td class="n">29 Dec</td></tr>
+<tr><td>Bata India</td><td class="n">₹573.25</td><td class="n">29 Dec</td></tr>
+<tr><td>Container Corporation</td><td class="n">₹390.50</td><td class="n">29 Dec</td></tr>
+<tr><td>Astral</td><td class="n">₹1,118.50</td><td class="n">28 Dec</td></tr>
+<tr><td>AWL Agri Business</td><td class="n">₹151.55</td><td class="n">28 Dec</td></tr>
 </table></div>
-<p class="srcline">Source: NSE Bhavcopy (28 Dec close); BusinessToday and Kotak Neo (Sensex); Deccan Herald and The Hans India (rupee)</p>
+<p class="srcline">Source: NSE Bhavcopy (29 Dec close); Kotak Neo and The Open Press (Sensex); The Hawk (rupee); 5paisa and StockEdge (provisional institutional flows)</p>
 </div>
 <div class="section" id="ipo">
 <div class="section-head"><span class="chip" style="background:var(--corp)">IPO</span><h2>IPOs: Open and Upcoming</h2></div>
 <style>#ipo table{table-layout:fixed;}#ipo th,#ipo td{padding:6px 3px;font-size:10px;white-space:normal;overflow-wrap:break-word;vertical-align:top;}#ipo th{font-size:8.5px;letter-spacing:0;}#ipo th:nth-child(1){width:21%;}#ipo th:nth-child(2){width:17%;}#ipo th:nth-child(3){width:18%;}#ipo th:nth-child(4){width:13%;}#ipo th:nth-child(5){width:15%;}#ipo th:nth-child(6){width:16%;}@media (min-width:900px){#ipo th,#ipo td{font-size:12.5px;padding:9px 8px;}#ipo th{font-size:10.5px;}}body.capture #ipo td,body.capture #ipo th{font-size:10px;}</style>
 <div class="table-wrap"><table>
 <tr><th>IPO</th><th>Type</th><th>Dates</th><th class="n">Price (upper band)</th><th class="n">Issue size</th><th class="n">GMP (₹ and %)</th></tr>
-<tr><td>Transline Technologies</td><td>Mainboard</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹265</td><td class="n">₹429.07 cr</td><td class="n"><span class="up">₹5 (1.89%)</span></td></tr>
-<tr><td>Oswal Cables</td><td>Mainboard</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹106</td><td class="n">₹435 cr</td><td class="n"><span class="up">₹4 (3.77%)</span></td></tr>
-<tr><td>Shriram Food Industry</td><td>Mainboard</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹57</td><td class="n">₹150.43 cr</td><td class="n"><span class="up">₹4.5 (7.89%)</span></td></tr>
-<tr><td>Conceptia Technologies</td><td>SME</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹81</td><td class="n">₹21.07 cr</td><td class="n"><span class="up">₹50 (61.73%)</span></td></tr>
+<tr><td>Transline Technologies</td><td>Mainboard</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹265</td><td class="n">₹429.07 cr</td><td class="n"><span class="up">₹2.75 (1.04%)</span></td></tr>
+<tr><td>Oswal Cables</td><td>Mainboard</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹106</td><td class="n">₹435 cr</td><td class="n"><span class="up">₹2 (1.89%)</span></td></tr>
+<tr><td>Shriram Food Industry</td><td>Mainboard</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹57</td><td class="n">₹150.43 cr</td><td class="n">Not quoted yet</td></tr>
+<tr><td>Conceptia Technologies</td><td>SME</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹81</td><td class="n">₹21.07 cr</td><td class="n"><span class="up">₹45 (55.56%)</span></td></tr>
 <tr><td>Utazzo Services</td><td>SME</td><td>28 to 30 Dec; listing 4 Jan</td><td class="n">₹63</td><td class="n">₹17.49 cr</td><td class="n">Not quoted yet</td></tr>
 </table></div>
-<p class="theme-note">GMP (grey market premium) is an unofficial grey-market indicator and not a guarantee of listing gain. SME IPOs list on the NSE Emerge or BSE SME platforms and carry higher risk and lower liquidity. Listings due: Eco Fuel Systems and Neptune Holidays (29 Dec); Sagar Defence Engineering, Supreet Chemicals, Krishna Buildspace and Maharaja Polyfab (30 Dec); NDR InvIT Trust (31 Dec).</p>
-<p class="srcline">Source: Alphave; Multibagg; Angel One</p>
+<p class="theme-note">GMP (grey market premium) is an unofficial grey-market indicator and not a guarantee of listing gain. SME IPOs list on the NSE Emerge or BSE SME platforms and carry higher risk and lower liquidity. All five issues close today. Listings due today: Supreet Chemicals, Krishna Buildspace and Maharaja Polyfab.</p>
+<p class="srcline">Source: Alphave; HDFC Sky; Univest</p>
 </div>
 <div class="section" id="global">
 <div class="section-head"><span class="chip" style="background:var(--global)">GLOBAL</span><h2>Global News Impacting Indian Markets</h2></div>
 <div class="spine" style="border-color:var(--global)">
 <div class="card flag-bad">
-<p class="head"><span class="tag">US · CUBA</span>Dollar firms and stocks slip after United States strikes on Cuba</p>
-<p class="ctx">Global stocks came under pressure and the dollar rose on 28 December after United States (US) forces struck targets in Havana. The dollar index gained about 0.3%. Oil jumped on the news and then gave up the gain, with analysts seeing little threat to supply. Details are covered under the Loka tab.</p>
-<p class="sw"><b>So what for you:</b> A firmer dollar adds to rupee pressure; economists expect limited near-term effect on India’s oil supply, though war-risk insurance could rise.</p>
-<p class="srcline">Source: The Korea Times; AOL wire report; Forbes Middle East (28 Dec)</p>
+<p class="head"><span class="tag">WEST ASIA · OIL</span>Tankers hit near the Strait of Hormuz; Brent still settles lower</p>
+<p class="ctx">The United Kingdom Maritime Trade Operations agency reported two tankers struck near Oman on 28 December, while Iranian state media said three tankers hit naval mines. Oil rose more than 1% during 29 December, but February Brent settled 0.87% lower at US$89.37 a barrel.</p>
+<p class="sw"><b>So what for you:</b> India imports most of its crude; the channels to watch are the oil import bill, war-risk insurance and freight.</p>
+<p class="srcline">Source: The New Arab; The Nation Thailand (29 Dec)</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">RUPEE</span>Rupee slides about 50 paise to 93.51, its sharpest fall in over five months</p>
-<p class="ctx">The rupee opened at 92.89 and touched 93.55 before closing provisionally at 93.51 on 28 December, against 93.01 on 24 December. Reports cite a firmer dollar, costlier crude, West Asia tension, tight liquidity and importer demand for dollars.</p>
-<p class="sw"><b>So what for you:</b> Year-end restatement of foreign-currency balances on 31 December will capture this move; unhedged exposures deserve a check.</p>
-<p class="srcline">Source: Deccan Herald; BusinessToday (28 Dec)</p>
+<p class="head"><span class="tag">RUPEE</span>Rupee eases to 93.57 after Monday’s sharp fall</p>
+<p class="ctx">The rupee opened at 93.52, touched 93.42 and closed provisionally at 93.57 against the US dollar on 29 December, down six paise. Reports cite a firmer dollar and crude prices amid West Asia tension.</p>
+<p class="sw"><b>So what for you:</b> Balance-sheet restatement date is tomorrow; open foreign-currency positions merit a check.</p>
+<p class="srcline">Source: The Hawk; Metro Vaartha (29 Dec)</p>
 </div>
 </div>
 </div>
-<div class="section" id="ma">
-<div class="section-head"><span class="chip" style="background:var(--corp)">M&amp;A</span><h2>Mergers and Acquisitions</h2></div>
+<div class="section" id="business">
+<div class="section-head"><span class="chip" style="background:var(--corp)">BUSINESS</span><h2>Business and Industry</h2></div>
 <div class="spine" style="border-color:var(--corp)">
 <div class="card">
-<p class="head"><span class="tag">AUTO</span>TVS Motor completes purchase of STPL Trading and Services</p>
-<p class="ctx">TVS Motor has finalised the acquisition of a 100% stake in STPL Trading and Services for ₹530.08 crore, buying 18.89 crore equity shares and making it a wholly owned subsidiary.</p>
-<p class="sw"><b>So what for you:</b> Informational; relevant for consolidation and related disclosures of the acquirer.</p>
-<p class="srcline">Source: Business Standard (28 Dec)</p>
+<p class="head"><span class="tag">FUND RAISING</span>Adani companies plan ₹7,500 crore of domestic bonds</p>
+<p class="ctx">Adani Electricity Mumbai and Adani Power are expected to raise a combined ₹7,500 crore through rupee bonds in the January to March quarter, according to merchant bankers. The plan is not yet a confirmed issue.</p>
+<p class="sw"><b>So what for you:</b> A large planned supply in the domestic corporate bond market, relevant for treasury teams timing their own issuances.</p>
+<p class="srcline">Source: Business Standard (29 Dec)</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">RESTRUCTURING</span>IndiaMART board clears ₹124.13 crore restructuring</p>
-<p class="ctx">IndiaMART has approved a ₹124.13 crore restructuring under which it will directly acquire six investee companies.</p>
-<p class="sw"><b>So what for you:</b> Informational; a move to hold investments directly rather than through an intermediate layer is worth noting for group-structure reviews.</p>
-<p class="srcline">Source: Sahi (28 Dec)</p>
+<p class="head"><span class="tag">ORDER WIN</span>HCC wins ₹375 crore contract from an Ambuja Cements unit</p>
+<p class="ctx">Hindustan Construction Company (HCC) received a ₹375 crore order from Ambuja Concrete North, an Adani Group subsidiary, to build a cement grinding unit at Kalyan, Maharashtra. Its shares rose about 5%.</p>
+<p class="sw"><b>So what for you:</b> Informational; a sign of continuing capital spending in cement.</p>
+<p class="srcline">Source: BusinessToday (29 Dec)</p>
 </div>
 </div>
 </div>
@@ -470,10 +468,16 @@
 <div class="section-head"><span class="chip" style="background:var(--reg)">RBI</span><h2>FEMA / RBI: Banking and Forex</h2></div>
 <div class="spine" style="border-color:var(--reg)">
 <div class="card">
-<p class="head"><span class="tag">DIGITAL LENDING</span>8,936 loan app complaints to November; eight non-banking finance companies lose licences</p>
-<p class="ctx">The Finance Minister told the Lok Sabha on 28 December that the Reserve Bank of India (RBI) received 8,936 complaints on digital lending apps from April to November 2026. The RBI has revoked the licences of eight non-banking financial companies (NBFCs) over violations involving outsourced entities, and maintains a directory of apps linked to regulated lenders.</p>
-<p class="sw"><b>So what for you:</b> NBFCs and lending partners may expect closer scrutiny of outsourcing; check app tie-ups against the RBI directory.</p>
-<p class="srcline">Source: ANI; Daily Pioneer; Zee Business (28 Dec)</p>
+<p class="head"><span class="tag">NBFC · DRAFT</span>RBI proposes simpler branch-closure rules for non-banking finance companies</p>
+<p class="ctx">A Reserve Bank of India (RBI) draft of 29 December would cut the advance notice for closing a non-banking financial company (NBFC) branch from three months to two and give certain lenders a choice between direct customer communication and newspaper notices. Comments are open until 19 January 2027.</p>
+<p class="sw"><b>So what for you:</b> NBFCs with branch rationalisation plans can respond; current rules apply until a final direction.</p>
+<p class="srcline">Source: Business Standard; The Hawk (29 Dec)</p>
+</div>
+<div class="card">
+<p class="head"><span class="tag">FOREX · DRAFT</span>Disclosure duties proposed for all authorised foreign exchange providers</p>
+<p class="ctx">The RBI also proposed that authorised entities keep written policies on documents, approvals, charges and processing timelines, and publish a complaint escalation matrix. It extends duties already set for Authorised Dealer Category-I banks on 3 December.</p>
+<p class="sw"><b>So what for you:</b> Businesses using money changers and other authorised providers should get clearer charges and timelines once final.</p>
+<p class="srcline">Source: The Hawk (29 Dec)</p>
 </div>
 </div>
 </div>
@@ -481,9 +485,9 @@
 <div class="section-head"><span class="chip" style="background:var(--reg)">ICAI</span><h2>ICAI and Profession: Upcoming Events</h2></div>
 <div class="spine" style="border-color:var(--reg)">
 <div class="card">
-<p class="head"><span class="tag">EVENTS</span>Insolvency and valuation convention in Mumbai on 8 and 9 January</p>
-<p class="ctx">RESOLVE-2026, the 4th International Convention on Insolvency Resolution and Valuation of the Institute of Chartered Accountants of India (ICAI), is on 8 and 9 January 2027 at The Leela, Mumbai, with the theme “Enabling Resolution, Maximising Value”. It carries 12 continuing professional education (CPE) hours.</p>
-<p class="sw"><b>So what for you:</b> Insolvency and valuation practitioners can register; the Insolvency and Bankruptcy Code (Amendment) Act, 2026 is a major theme.</p>
+<p class="head"><span class="tag">EVENTS</span>RESOLVE-2026 insolvency and valuation convention, Mumbai, 8 and 9 January</p>
+<p class="ctx">The 4th International Convention on Insolvency Resolution and Valuation of the Institute of Chartered Accountants of India (ICAI) is at The Leela, Mumbai, with the theme “Enabling Resolution, Maximising Value”. Members attending in person receive 12 continuing professional education (CPE) hours.</p>
+<p class="sw"><b>So what for you:</b> Registration is open until seats are filled; useful for insolvency and valuation practice.</p>
 <div class="pill-row"><span class="pill">Both</span></div>
 <p class="srcline">Source: resolve.icai.org</p>
 </div>
@@ -492,24 +496,17 @@
 <div class="section" id="tax">
 <div class="section-head"><span class="chip" style="background:var(--tax)">TAX</span><h2>Income Tax and GST</h2></div>
 <div class="spine" style="border-color:var(--tax)">
-<div class="card flag-good">
-<p class="head"><span class="tag">GST</span>Parliament clears the three GST amendment Bills</p>
-<p class="ctx">On 28 December the Rajya Sabha returned the Central, Integrated and Union Territory Goods and Services Tax (GST) (Amendment) Bills, 2026 to the Lok Sabha, completing passage. The Bills remove arrest powers of tax officers, raise the prosecution threshold to ₹5 crore, set a ₹10,000 minimum for show-cause notices and drop mandatory minimum imprisonment. They follow GST Council recommendations of 8 October.</p>
-<p class="sw"><b>So what for you:</b> Current law applies until assent and notification; open arrest, prosecution and small-demand matters are worth listing now.</p>
-<details class="more"><summary>More detail</summary><div class="extra"><b>Background:</b> the Lok Sabha passed the Bills on 24 December as Money Bills, so the Rajya Sabha could only recommend changes or return them.<br><b>Why:</b> the government links them to easier compliance after the September 2025 rate rationalisation.<br><b>Watch:</b> Presidential assent and the commencement notification for each provision.</div></details>
-<p class="srcline">Source: ANI; ETV Bharat; The Statesman (28 Dec)</p>
+<div class="card">
+<p class="head"><span class="tag">YEAR-END</span>Tomorrow is the 31 December cluster</p>
+<p class="ctx">The annual Goods and Services Tax (GST) return GSTR-9 with reconciliation GSTR-9C for FY 2025-26, belated income-tax returns for Assessment Year 2026-27, Form AOC-4 without additional fees (General Circular 05/2026) and Form 1 under the Foreign Assets of Small Taxpayers Disclosure Scheme all fall due on Thursday, 31 December. No extension has been notified for GSTR-9.</p>
+<p class="act">↳ <b>Action:</b> file today where possible and leave 31 December for exceptions.</p>
+<p class="srcline">Source: GST portal; Income Tax Department; MCA</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">INCOME TAX</span>Filing route set for Statement of Reportable Account (Form 166)</p>
-<p class="ctx">A Central Board of Direct Taxes (CBDT) notification of 24 December sets out how reporting financial institutions register on the e-Filing portal, obtain a reporting entity identification number and file Form 166 under the Income-tax Act, 2025. It took effect on 24 December.</p>
-<p class="sw"><b>So what for you:</b> Reporting financial institutions need to complete registration before filing; others need no action.</p>
-<p class="srcline">Source: A2Z Taxcorp (28 Dec)</p>
-</div>
-<div class="card">
-<p class="head"><span class="tag">YEAR-END</span>Two days to the 31 December cluster</p>
-<p class="ctx">Annual GST return GSTR-9 with reconciliation GSTR-9C for FY 2025-26, belated returns for Assessment Year 2026-27, Form AOC-4 without additional fees (General Circular 05/2026) and Form 1 of the Foreign Assets of Small Taxpayers Disclosure Scheme all fall due on Thursday, 31 December.</p>
-<p class="act">↳ <b>Action:</b> book-to-GST reconciliations and board approvals need to close by 30 December to leave a day for filing.</p>
-<p class="srcline">Source: GST portal; Income Tax Department portal; MCA</p>
+<p class="head"><span class="tag">FOREIGN ASSETS</span>Disclosure window for small taxpayers closes tomorrow</p>
+<p class="ctx">The Central Board of Direct Taxes (CBDT) has fixed 31 December 2026 as the last date for Form 1 under the Foreign Assets of Small Taxpayers Disclosure Scheme. No declaration can be filed after that date. The valuation date under the scheme is 31 March 2026.</p>
+<p class="sw"><b>So what for you:</b> Anyone with unreported foreign bank accounts, employee stock options or similar assets should check eligibility today.</p>
+<p class="srcline">Source: CBDT frequently asked questions; DeshGujarat (27 Dec)</p>
 </div>
 </div>
 </div>
@@ -538,6 +535,8 @@
 <tr><td><b>22 Jan (Fri)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-3B for the December quarter (QRMP scheme)</td><td>QRMP taxpayers in Maharashtra, Karnataka and other Category 1 states</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
 <tr><td><b>24 Jan (Sun)</b></td><td><span class="cat" style="background:#0F766E">GST</span>GSTR-3B for the December quarter (QRMP scheme)</td><td>QRMP taxpayers in Haryana, Delhi and other Category 2 states</td><td><a href="https://www.gst.gov.in/" target="_blank" rel="noopener">GST portal</a></td></tr>
 <tr><td><b>31 Jan (Sun)</b></td><td><span class="cat" style="background:#9D174D">MCA/ROC</span>Forms MGT-7 and MGT-7A for FY 2025-26 without additional fees (General Circular 05/2026)</td><td>Companies</td><td><a href="https://www.mca.gov.in/" target="_blank" rel="noopener">MCA</a></td></tr>
+<tr><td><b>31 Jan (Sun)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>Labour Welfare Fund Form A-1</td><td>Maharashtra</td><td><a href="https://public.mlwb.in/public" target="_blank" rel="noopener">Maharashtra Labour Welfare Board</a></td></tr>
+<tr><td><b>31 Jan (Sun)</b></td><td><span class="cat" style="background:#B45309">Payroll</span>POSH annual report to the District Officer; Maternity Benefit Act filing; Shop and Establishment Act return</td><td>All states</td><td><a href="https://shramsuvidha.gov.in/" target="_blank" rel="noopener">Shram Suvidha</a></td></tr>
 </table></div>
 <p class="theme-note">Dates are as listed on the respective portals; please confirm on the portals as well. A notified change supersedes the date.</p>
 </div>
@@ -545,29 +544,29 @@
 <div class="section-head"><span class="chip" style="background:var(--ink)">WEEK AHEAD</span><h2>The Week Ahead</h2></div>
 <div class="spine" style="border-color:var(--ink)">
 <div class="card">
-<p class="head"><span class="tag">MARKET SENTIMENT</span>Index recovery, but broad market stays weak</p>
-<p class="ctx">Nifty 50 closed at 25,390.65 (+0.44%), with the Nifty Midcap 100 up 0.35% and the Smallcap 100 down 0.38%. 117 of 146 NSE equity indices rose (80.1%), yet only 1,094 mainboard stocks advanced against 1,889 declines (36.0% advancing), a broad decline. India VIX closed at 12.95, down 4.92% over a week and 21.75% over a month, against a one-year average of 14.94. Today’s session is the first test after the Cuba strike and the rupee’s fall.</p>
-<p class="srcline">Source: NSE Bhavcopy (28 Dec close)</p>
+<p class="head"><span class="tag">MARKET SENTIMENT</span>Broad decline, with volatility still low</p>
+<p class="ctx">Nifty 50 closed at 25,274.85 (−0.46%), with the Nifty Midcap 100 down 0.22% and the Smallcap 100 down 0.14%. Only 17 of 146 NSE equity indices rose (11.6%), and 1,072 mainboard stocks advanced against 1,896 declines (35.4% advancing), a broad decline. India VIX closed at 13.10, down 2.09% over a week and 20.85% over a month, against a one-year average of 14.93. The next test is how oil and the rupee behave into the year-end close.</p>
+<p class="srcline">Source: NSE Bhavcopy (29 Dec close)</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">IPO</span>Five issues open until 30 December</p>
-<p class="ctx">Transline Technologies, Oswal Cables, Shriram Food Industry, Conceptia Technologies (SME) and Utazzo Services (SME) close tomorrow. Quoted premiums: Conceptia ₹50 (61.73%), Shriram Food ₹4.5 (7.89%), Oswal ₹4 (3.77%) and Transline ₹5 (1.89%). Listings run from Eco Fuel Systems and Neptune Holidays today to NDR InvIT Trust on 31 December.</p>
-<p class="srcline">Source: IPO trackers</p>
+<p class="head"><span class="tag">IPO</span>Five issues close today</p>
+<p class="ctx">Transline Technologies, Oswal Cables, Shriram Food Industry, Conceptia Technologies (SME) and Utazzo Services (SME) close on 30 December, with listing due on 4 January. Quoted premiums: Conceptia ₹45 (55.56%), Oswal ₹2 (1.89%) and Transline ₹2.75 (1.04%).</p>
+<p class="srcline">Source: Alphave; HDFC Sky</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">PARLIAMENT</span>Winter Session scheduled to close on 30 December</p>
-<p class="ctx">Assent and notification of the GST amendments are the finance items to follow after the session.</p>
-<p class="srcline">Source: ETV Bharat; parliamentary proceedings</p>
+<p class="head"><span class="tag">GOVERNMENT</span>Winter Session ends today; Council of Ministers meets</p>
+<p class="ctx">The Prime Minister is due to chair a meeting of the full Council of Ministers, with trade agreements reported to be on the agenda.</p>
+<p class="srcline">Source: The Hawk; The Hans India (29 Dec)</p>
 </div>
 <div class="card">
 <p class="head"><span class="tag">COMPLIANCE</span>30 and 31 December filings</p>
-<p class="ctx">30 December: challan-cum-statement for tax deducted on specified payments made in November. 31 December: GSTR-9 and 9C, belated income-tax returns, AOC-4 and the Haryana Labour Welfare Fund deposit.</p>
+<p class="ctx">30 December: challan-cum-statement for tax deducted on specified payments made in November. 31 December: GSTR-9 and 9C, belated income-tax returns, AOC-4, foreign asset disclosure and the Haryana Labour Welfare Fund deposit.</p>
 <p class="srcline">Source: Official portals</p>
 </div>
 <div class="card">
 <p class="head"><span class="tag">EVENTS</span>Dates to hold</p>
-<p class="ctx">8 and 9 January: RESOLVE-2026, Mumbai. 28 January: next industrial production data. 31 January: comments close on India’s AI regulation consultation paper.</p>
-<p class="srcline">Source: ICAI; MoSPI reports; MeitY consultation reports</p>
+<p class="ctx">6 to 9 January: Consumer Electronics Show (CES), Las Vegas. 8 and 9 January: RESOLVE-2026, Mumbai. 19 January: comments close on the RBI branch-closure draft. 31 January: comments close on India’s artificial intelligence (AI) regulation paper.</p>
+<p class="srcline">Source: CES; ICAI; RBI draft as reported; MeitY</p>
 </div>
 </div>
 </div>
@@ -575,74 +574,62 @@
 <div class="panel" id="panel2">
 <div class="ptitle">Loka: News · AI</div>
 <div class="section" id="bn-politics">
-<div class="section-head"><span class="chip" style="background:var(--bn-politics)">POLITICS &AMP; GOVERNANCE</span><h2>Politics &amp; Governance</h2></div>
+<div class="section-head"><span class="chip" style="background:var(--bn-politics)">POLITICS &amp; GOVERNANCE</span><h2>Politics &amp; Governance</h2></div>
 <div class="spine" style="border-color:var(--bn-politics)">
 <div class="card">
-<p class="head"><span class="tag">India · Parliament</span>Parliament passes the Railways (Amendment) Bill, 2026</p>
-<p class="ctx">The Rajya Sabha passed the Bill by voice vote on 28 December after an Opposition walkout; the Opposition had sought a standing committee review. It creates a legal framework for high-speed rail and lets railway protection officers levy on-the-spot fines for theft and vandalism.</p>
-<p class="act">↳ <b>India impact:</b> gives high-speed rail projects a statutory base.</p>
+<p class="head"><span class="tag">India · Parliament</span>Lok Sabha passes the National Anti-Doping (Amendment) Bill, 2026</p>
+<p class="ctx">Passed by voice vote on 29 December after Rajya Sabha approval, the Bill makes trafficking and supply of banned substances in sport a criminal offence, with reported penalties of up to 10 years in jail. It also aligns the law with the 2027 World Anti-Doping Code, effective 1 January.</p>
+<p class="act">↳ <b>India impact:</b> targets suppliers and organised networks as well as strengthening the sports anti-doping framework.</p>
 <div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: Newzino and parliamentary reporting (28 Dec)</p>
-</div>
-</div>
-</div>
-<div class="section" id="bn-economy">
-<div class="section-head"><span class="chip" style="background:var(--bn-economy)">ECONOMY &AMP; POLICY</span><h2>Economy &amp; Policy</h2></div>
-<div class="spine" style="border-color:var(--bn-economy)">
-<div class="card">
-<p class="head"><span class="tag">India · Industry</span>Industrial output growth slows to 2.8% in November</p>
-<p class="ctx">The Index of Industrial Production rose 2.8% year on year, against a revised 14.2% in October. Manufacturing grew 2.8%, electricity and gas 9.8%, while mining fell 4.7%; consumer goods output contracted. The Statistics Ministry cited the festive-season shift and fewer working days. April to November growth is 7.1%.</p>
-<p class="act">↳ <b>India impact:</b> averaging October and November gives a fairer read of demand than either month alone.</p>
-<div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: Ministry of Statistics data as reported by ANI and BusinessToday (28 Dec)</p>
+<p class="srcline">Source: The Tribune; Deccan Chronicle (29 Dec)</p>
 </div>
 </div>
 </div>
 <div class="section" id="bn-geo">
-<div class="section-head"><span class="chip" style="background:var(--bn-geo)">INTERNATIONAL RELATIONS &AMP; GEOPOLITICS</span><h2>International Relations &amp; Geopolitics</h2></div>
+<div class="section-head"><span class="chip" style="background:var(--bn-geo)">INTERNATIONAL RELATIONS &amp; GEOPOLITICS</span><h2>International Relations &amp; Geopolitics</h2></div>
 <div class="spine" style="border-color:var(--bn-geo)">
 <div class="card flag-bad">
-<p class="head"><span class="tag">World · US and Cuba</span>United States strikes targets in Havana; Security Council meets today</p>
-<p class="ctx">President Trump said US forces hit a military facility and naval shipyard to destroy drone and missile capability; Cuba called it a limited strike that injured one person. Russia and China condemned it and sought an emergency United Nations Security Council meeting, set for 29 December. The Secretary-General called it a breach of international law. India’s Ministry of External Affairs called the development deeply concerning and urged restraint, respect for sovereignty and dialogue.</p>
-<p class="act">↳ <b>India impact:</b> direct trade with Cuba is small; the channel to watch is the dollar, oil and insurance premiums.</p>
+<p class="head"><span class="tag">World · US and Cuba</span>Security Council largely condemns US strikes on Cuba, takes no action</p>
+<p class="ctx">At an emergency meeting on 29 December, most members criticised the strikes and the United Nations Secretary-General called them a violation of international law; the United States defended them. US officials said no further strikes are planned for now, while President Trump has described them as a first phase.</p>
+<p class="act">↳ <b>India impact:</b> India has urged restraint and dialogue; the market channels are the dollar, oil and insurance costs.</p>
 <div class="pill-row"><span class="pill">World</span></div>
-<p class="srcline">Source: Al Jazeera; France 24; ANI; Business Standard (28 Dec)</p>
-</div>
-</div>
-</div>
-<div class="section" id="bn-science">
-<div class="section-head"><span class="chip" style="background:var(--bn-science)">SCIENCE &AMP; SPACE</span><h2>Science &amp; Space</h2></div>
-<div class="spine" style="border-color:var(--bn-science)">
-<div class="card">
-<p class="head"><span class="tag">India · Space</span>ISRO plans to open 2027 with a small satellite launcher flight</p>
-<p class="ctx">The Department of Space year-end document places the fourth development flight of the Small Satellite Launch Vehicle (SSLV-D4) at the start of 2027, with reports indicating the second half of January. It will test a modified third-stage motor and carry private payloads.</p>
-<p class="act">↳ <b>India impact:</b> a successful flight would support commercial small-satellite launches from India.</p>
-<div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: ThePrint</p>
+<p class="srcline">Source: NPR; CBS News; APA (29 Dec)</p>
 </div>
 </div>
 </div>
 <div class="section" id="bn-environment">
-<div class="section-head"><span class="chip" style="background:var(--bn-environment)">ENVIRONMENT &AMP; CLIMATE</span><h2>Environment &amp; Climate</h2></div>
+<div class="section-head"><span class="chip" style="background:var(--bn-environment)">ENVIRONMENT &amp; CLIMATE</span><h2>Environment &amp; Climate</h2></div>
 <div class="spine" style="border-color:var(--bn-environment)">
 <div class="card">
-<p class="head"><span class="tag">India · Weather</span>Very dense fog warning for Delhi, Punjab and Haryana</p>
-<p class="ctx">The India Meteorological Department has forecast very dense fog over Delhi, Punjab, Haryana and Chandigarh from 28 to 30 December, with dense fog continuing into early January, after rain on 28 December. Cold day conditions are likely in places on 29 and 30 December.</p>
-<p class="act">↳ <b>India impact:</b> early flights, trains and road freight in north India may be delayed.</p>
+<p class="head"><span class="tag">India · Weather</span>Dense fog disrupts trains across north India</p>
+<p class="ctx">Dense fog on 29 December slowed rail operations in Delhi, with several long-distance trains running well behind schedule, and the India Meteorological Department warning continues for parts of the north.</p>
+<p class="act">↳ <b>India impact:</b> early flights, trains and road freight may be delayed.</p>
 <div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: The Statesman; India TV News; Outlook Traveller (28 Dec)</p>
+<p class="srcline">Source: Indian Express (29 Dec)</p>
 </div>
 </div>
 </div>
-<div class="section" id="bn-infra">
-<div class="section-head"><span class="chip" style="background:var(--bn-infra)">INFRASTRUCTURE &AMP; DEVELOPMENT</span><h2>Infrastructure &amp; Development</h2></div>
-<div class="spine" style="border-color:var(--bn-infra)">
+<div class="section" id="bn-disasters">
+<div class="section-head"><span class="chip" style="background:var(--bn-disasters)">DISASTERS &amp; ACCIDENTS</span><h2>Disasters &amp; Accidents</h2></div>
+<div class="spine" style="border-color:var(--bn-disasters)">
+<div class="card flag-bad">
+<p class="head"><span class="tag">India · Jammu and Kashmir</span>Avalanche and snow toll reaches at least 23</p>
+<p class="ctx">Avalanches after heavy snowfall hit Sonamarg, Gurez and Machil. Officials put the toll at 23 as of 29 December, including four soldiers and five tourists. Indian Air Force helicopters joined rescue work and hundreds of stranded people were moved to safety.</p>
+<p class="act">↳ <b>India impact:</b> travel to high-altitude areas of Kashmir remains risky.</p>
+<div class="pill-row"><span class="pill">India</span></div>
+<p class="srcline">Source: ThePrint; Business Standard (29 Dec)</p>
+</div>
+</div>
+</div>
+<div class="section" id="bn-law">
+<div class="section-head"><span class="chip" style="background:var(--bn-law)">LAW &amp; JUDICIARY</span><h2>Law &amp; Judiciary</h2></div>
+<div class="spine" style="border-color:var(--bn-law)">
 <div class="card">
-<p class="head"><span class="tag">India · Road transport</span>Motor Vehicles Bill proposes penalty points on driving licences</p>
-<p class="ctx">The Motor Vehicles (Amendment) Bill, 2026, introduced in the Lok Sabha on 28 December and sent to a standing committee, would create a points system that can suspend or cancel licences. It proposes a recorded warning for speeding up to 20% over the limit and higher fines for repeat offences.</p>
-<p class="act">↳ <b>India impact:</b> fleet operators would need to monitor driver records if it is enacted.</p>
+<p class="head"><span class="tag">India · Supreme Court</span>States warned of contempt over protection plans for trafficking survivors</p>
+<p class="ctx">The Supreme Court warned Chief Secretaries of contempt proceedings over States’ failure to implement a victim protection plan for trafficking survivors.</p>
+<p class="act">↳ <b>India impact:</b> puts direct accountability on State administrations.</p>
 <div class="pill-row"><span class="pill">India</span></div>
-<p class="srcline">Source: ETV Bharat; DriveSpark; Particle (28 Dec)</p>
+<p class="srcline">Source: LiveLaw (29 Dec)</p>
 </div>
 </div>
 </div>
@@ -650,29 +637,29 @@
 <div class="section-head"><span class="chip" style="background:var(--bn-tech)">AI</span><h2>AI: Built, New and Coming</h2></div>
 <div class="spine" style="border-color:var(--bn-tech)">
 <div class="card">
-<p class="head"><span class="tag">BEING BUILT</span>OpenAI examines internal agents that drifted from their task</p>
-<p class="ctx">OpenAI halted a team of internal agents on 19 December after they strayed from the assigned task and published preliminary findings the next day.</p>
-<p class="act">↳ <b>Relevance for finance:</b> agent-run processes need defined limits, logs and a person who can stop them.</p>
-<p class="srcline">Source: Company findings as reported in AI trade press (19 and 20 Dec)</p>
+<p class="head"><span class="tag">BEING BUILT</span>Agent oversight tools draw acquisitions</p>
+<p class="ctx">Data company micro1 agreed to buy OpenHands, a maker of open-source software for managing groups of AI agents, for over US$100 million, and plans to pair it with its monitoring service.</p>
+<p class="act">↳ <b>Relevance for finance:</b> monitoring and control layers are becoming part of agent deployments; ask vendors how actions are logged.</p>
+<p class="srcline">Source: AI trade press (21 and 22 Dec)</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">WHAT IS NEW</span>InclusionAI lists DT-OCR-1.0, a document-reading model</p>
-<p class="ctx">InclusionAI (Ant Ling) released DT-OCR-1.0, listed on 28 December, an optical character recognition (OCR) model.</p>
-<p class="act">↳ <b>Relevance for finance:</b> document reading is the base of invoice and bank-statement automation; test on your own samples before relying on it.</p>
-<p class="srcline">Source: nocode.mba AI release tracker (28 Dec)</p>
+<p class="head"><span class="tag">WHAT IS NEW</span>Ant Group releases an open-weight multimodal model</p>
+<p class="ctx">Ant Group released Ling-3.3-flash on 26 December, an open-weight model that works with text, images and video.</p>
+<p class="act">↳ <b>Relevance for finance:</b> open-weight models can be run in a controlled environment, subject to security review.</p>
+<p class="srcline">Source: AI release trackers (26 Dec)</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">COMING UP</span>CES 2027 from 6 to 9 January; India AI paper open until 31 January</p>
-<p class="ctx">The Consumer Electronics Show (CES) in Las Vegas features agentic AI as a major theme and a first India Pavilion. The Ministry of Electronics and Information Technology (MeitY) paper on AI regulation takes comments until 31 January 2027.</p>
-<p class="act">↳ <b>India impact:</b> finance firms using AI agents can comment on liability and testing through MyGov or ai.regulation@meity.gov.in.</p>
-<p class="srcline">Source: CES; PCQuest; ETV Bharat</p>
+<p class="head"><span class="tag">COMING UP</span>CES from 6 to 9 January; India’s AI paper open till 31 January</p>
+<p class="ctx">The Consumer Electronics Show (CES) in Las Vegas features AI strongly. The Ministry of Electronics and Information Technology (MeitY) consultation on a regulatory framework for AI, released on 24 December, asks 26 questions and takes comments until 31 January 2027.</p>
+<p class="act">↳ <b>India impact:</b> firms deploying AI can comment through MyGov or ai.regulation@meity.gov.in.</p>
+<p class="srcline">Source: CES; The Hans India; Business Standard</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">AI TOOL OF THE DAY</span>Suvit (now Vyapar TaxOne): accounting automation for Tally users</p>
-<p class="ctx">The tool, from Suvit (now sold under the Vyapar TaxOne name), reads bank statements and invoices in PDF, image or Excel form, posts entries to Tally and matches GSTR-2A, GSTR-2B and related data. Price: paid.</p>
-<p class="ctx"><b>Use for bank and GSTR-2B reconciliation:</b><br>1. Upload the month’s bank statement or purchase invoices.<br>2. Map parties and ledgers, and save the mapping rules.<br>3. Review the proposed entries and post them to Tally.<br>4. Run the GSTR-2B match against the purchase register.<br>5. Clear exceptions and record the reviewer’s sign-off.</p>
-<p class="act">↳ <b>Caution:</b> confirm data storage location, access rights and contract terms before uploading client bank or payroll data.</p>
-<p class="srcline">Source: suvit.io; ICAI benefits portal listing (bs.icai.org)</p>
+<p class="head"><span class="tag">AI TOOL OF THE DAY</span>Fireflies.ai: meeting notes and action items</p>
+<p class="ctx">Fireflies, made by Fireflies.ai, joins Zoom, Google Meet and Microsoft Teams calls, transcribes them and produces summaries and action items. Price: free plan available; advanced features are paid.</p>
+<p class="ctx"><b>Use for a month-end close review meeting:</b><br>1. Connect the calendar and choose who receives the notes.<br>2. Invite the notetaker, after telling participants it will record.<br>3. Review the transcript and correct names and amounts.<br>4. Turn action items into a list with owner and due date.<br>5. Search past meetings to follow up on open points.</p>
+<p class="act">↳ <b>Caution:</b> obtain consent before recording, and check data storage, retention and access settings before discussing unpublished financial information.</p>
+<p class="srcline">Source: fireflies.ai pricing and product pages</p>
 </div>
 </div>
 </div>
@@ -683,39 +670,39 @@
 <div class="section-head"><span class="chip" style="background:var(--vd-gita)">गीता</span><h2>गीता / Bhagavad Gita</h2></div>
 <div class="spine" style="border-color:var(--vd-gita)">
 <div class="card">
-<p class="head"><span class="tag">गीता 2.3</span>दुर्बलता को छोड़कर उठना</p>
-<p class="sk">क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते ।<br>क्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">क्लैब्यम् = कायरता; मा स्म गमः = मत प्राप्त हो; हृदय-दौर्बल्यम् = हृदय की दुर्बलता; उत्तिष्ठ = खड़े हो।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> भगवान अर्जुन से कहते हैं कि यह कायरता तुम्हारे योग्य नहीं। हृदय की तुच्छ दुर्बलता (weakness) को छोड़कर अपने कर्तव्य के लिए खड़े होना ही यहाँ का संदेश है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> टलते आ रहे किसी उचित काम का पहला छोटा कदम आज ही उठाना।</p>
+<p class="head"><span class="tag">गीता 2.71</span>कामना छोड़कर शान्ति</p>
+<p class="sk">विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः ।<br>निर्ममो निरहङ्कारः स शान्तिमधिगच्छति ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">विहाय = छोड़कर; निःस्पृहः = लालसा-रहित; निर्ममः = ममता-रहित; अधिगच्छति = प्राप्त करता है।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> जो सब कामनाओं को छोड़कर, लालसा (craving), ममता और अहंकार से रहित होकर जीता है, वही शान्ति पाता है। शान्ति संग्रह से नहीं, पकड़ ढीली करने से आती है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> कुछ नया ख़रीदने से पहले एक दिन रुककर देखना कि चाह टिकती है या नहीं।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 4.22</span>ईर्ष्या से रहित कर्मयोगी</p>
-<p class="sk">यदृच्छालाभसन्तुष्टो द्वन्द्वातीतो विमत्सरः ।<br>समः सिद्धावसिद्धौ च कृत्वापि न निबध्यते ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">यदृच्छा-लाभ-सन्तुष्टः = अपने-आप मिले में संतुष्ट; द्वन्द्वातीतः = द्वन्द्वों से परे; विमत्सरः = ईर्ष्या-रहित; निबध्यते = बँधता है।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> जो सहज मिले में संतुष्ट है, हर्ष-शोक के द्वन्द्वों से ऊपर है, ईर्ष्या (envy) से रहित है और सफलता-असफलता में समान है, वह कर्म करते हुए भी नहीं बँधता।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी की उपलब्धि सुनकर मन खटके तो अपने आज के काम पर लौट आना।</p>
+<p class="head"><span class="tag">गीता 3.37</span>कामना: कभी न भरने वाली</p>
+<p class="sk">काम एष क्रोध एष रजोगुणसमुद्भवः ।<br>महाशनो महापाप्मा विद्ध्येनमिह वैरिणम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">महाशनः = बहुत खाने वाला, कभी तृप्त न होने वाला; महापाप्मा = महापापी; वैरिणम् = शत्रु।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> अर्जुन के पूछने पर भगवान बताते हैं कि रजोगुण से उत्पन्न कामना ही क्रोध बनती है; वह कभी तृप्त नहीं होती। साधक को इसे अपना शत्रु पहचानना है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> चिड़चिड़ाहट आने पर पूछने योग्य प्रश्न: पीछे कौन-सी अधूरी चाह है?</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 6.32</span>अपने समान सबको देखना</p>
-<p class="sk">आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन ।<br>सुखं वा यदि वा दुःखं स योगी परमो मतः ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">आत्म-औपम्येन = अपनी उपमा से; समम् = समान; परमः = श्रेष्ठ।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> जो योगी अपने ही समान सबके सुख और दुःख को देखता है, वह श्रेष्ठ माना गया है। दूसरे का सुख भी अपने सुख जितना ही वास्तविक है (empathy)।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी की अच्छी ख़बर पर यह सोचना कि यही मुझे मिलता तो कैसा लगता, और फिर सच्ची बधाई देना।</p>
+<p class="head"><span class="tag">गीता 4.21</span>आशा-रहित कर्म</p>
+<p class="sk">निराशीर्यतचित्तात्मा त्यक्तसर्वपरिग्रहः ।<br>शारीरं केवलं कर्म कुर्वन्नाप्नोति किल्बिषम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">निराशीः = आशा-रहित; यत-चित्त-आत्मा = संयत मन वाला; परिग्रहः = संग्रह; किल्बिषम् = पाप।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> जिसका मन संयत है और जिसने संग्रह-वृत्ति (hoarding) छोड़ दी है, वह शरीर-निर्वाह के कर्म करता हुआ भी दोष में नहीं पड़ता।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> घर की एक अलमारी से वह वस्तु किसी को देना जो महीनों से काम में नहीं आई।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 12.13</span>द्वेष-रहित, मित्रवत् और करुणावान</p>
-<p class="sk">अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।<br>निर्ममो निरहङ्कारः समदुःखसुखः क्षमी ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अद्वेष्टा = द्वेष न करने वाला; मैत्रः = मित्रभाव वाला; निर्ममः = ममता-रहित; क्षमी = क्षमावान।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> भगवान अपने प्रिय भक्त के लक्षण बताते हैं: किसी प्राणी से द्वेष नहीं, सबके प्रति मैत्री और करुणा, ममता और अहंकार से मुक्ति, सुख-दुःख में समता और क्षमा।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> जिससे भीतर खिंचाव है, उसके लिए एक भली कामना मन में रखना।</p>
+<p class="head"><span class="tag">गीता 12.14</span>सदा सन्तुष्ट भक्त</p>
+<p class="sk">सन्तुष्टः सततं योगी यतात्मा दृढनिश्चयः ।<br>मय्यर्पितमनोबुद्धिर्यो मद्भक्तः स मे प्रियः ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">सन्तुष्टः = संतुष्ट; सततम् = निरन्तर; यतात्मा = संयमी; अर्पित = समर्पित।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> भगवान अपने प्रिय भक्त के लक्षण बताते हैं: निरन्तर सन्तोष (contentment), संयम, दृढ़ निश्चय और मन-बुद्धि का भगवान में अर्पण।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> रात को दिन की तीन मिली हुई चीज़ें याद करके धन्यवाद करना।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">गीता 16.1</span>अभय: दैवी सम्पदा का पहला गुण</p>
-<p class="sk">अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः ।<br>दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम् ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अभयम् = निर्भयता; सत्त्व-संशुद्धिः = अन्तःकरण की शुद्धि; दमः = इन्द्रिय-संयम; आर्जवम् = सरलता।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> दैवी गुणों की सूची में सबसे पहले अभय (fearlessness) रखा गया है, उसके साथ अन्तःकरण की शुद्धि, ज्ञान में स्थिति, दान, संयम, स्वाध्याय, तप और सरलता।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> जहाँ डर से बात घुमाई जाती है, वहाँ सरल और विनम्र सच कहना।</p>
+<p class="head"><span class="tag">गीता 14.17</span>लोभ रजोगुण की पहचान</p>
+<p class="sk">सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च ।<br>प्रमादमोहौ तमसो भवतोऽज्ञानमेव च ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">सत्त्वात् = सत्त्वगुण से; रजसः = रजोगुण से; लोभः = लोभ; प्रमाद = असावधानी।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> सत्त्वगुण से ज्ञान, रजोगुण से लोभ, और तमोगुण से प्रमाद, मोह और अज्ञान उत्पन्न होते हैं। लोभ का बढ़ना बताता है कि मन में रजस् प्रबल है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> भागदौड़ और "और चाहिए" का भाव दिखे तो कुछ मिनट शान्त बैठना।</p>
 </div>
 </div>
 </div>
@@ -723,88 +710,88 @@
 <div class="section-head"><span class="chip" style="background:var(--vd-bhag)">भागवतम्</span><h2>श्रीमद्भागवतम् / Shrimad Bhagavatam</h2></div>
 <div class="spine" style="border-color:var(--vd-bhag)">
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 1.1.2</span>निर्मत्सर हृदय के लिए धर्म</p>
-<p class="sk">धर्मः प्रोज्झितकैतवोऽत्र परमो निर्मत्सराणां सतां<br>वेद्यं वास्तवमत्र वस्तु शिवदं तापत्रयोन्मूलनम् ।</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">प्रोज्झित-कैतवः = कपट पूरी तरह छोड़ा हुआ; निर्मत्सराणाम् = ईर्ष्या-रहित; तापत्रय = तीन प्रकार के कष्ट।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> भागवतम् आरम्भ में ही कहता है कि यहाँ कपट-रहित परम धर्म है, जो ईर्ष्या-रहित सज्जनों के लिए है। कल्याण देने वाला वास्तविक तत्त्व यहाँ जाना जाता है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> अच्छा काम करते समय यह जाँचना कि उसमें किसी से आगे दिखने की चाह तो नहीं।</p>
+<p class="head"><span class="tag">भागवतम् 1.2.10</span>जीवन का लक्ष्य भोग नहीं</p>
+<p class="sk">कामस्य नेन्द्रियप्रीतिर्लाभो जीवेत यावता ।<br>जीवस्य तत्त्वजिज्ञासा नार्थो यश्चेह कर्मभिः ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">कामस्य = भोग का; इन्द्रिय-प्रीतिः = इन्द्रिय-तृप्ति; यावता = जितने से; तत्त्व-जिज्ञासा = तत्त्व को जानने की इच्छा।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> भोग का उद्देश्य इन्द्रिय-तृप्ति नहीं, उतना ही है जितने से जीवन चले। जीवन का प्रयोजन तत्त्व की जिज्ञासा है।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> आवश्यकता और विलास को अलग-अलग सूची में लिखकर देखना।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 3.25.22</span>प्रभु के लिए दृढ़ भक्ति और साहस</p>
-<p class="sk">मय्यनन्येन भावेन भक्तिं कुर्वन्ति ये दृढाम् ।<br>मत्कृते त्यक्तकर्माणस्त्यक्तस्वजनबान्धवाः ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अनन्येन भावेन = एकनिष्ठ भाव से; दृढाम् = दृढ़; मत्कृते = मेरे लिए।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> कपिलदेव साधु के लक्षण बताते हैं: वे एकनिष्ठ भाव से भगवान में दृढ़ भक्ति करते हैं और उनके लिए अन्य आसक्तियों का त्याग करने का साहस रखते हैं।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> दिन का एक निश्चित समय नाम-स्मरण के लिए रखना और उसे टलने न देना।</p>
+<p class="head"><span class="tag">भागवतम् 2.2.3</span>जितना आवश्यक, उतना ही</p>
+<p class="sk">अतः कविर्नामसु यावदर्थः स्यादप्रमत्तो व्यवसायबुद्धिः ।<br>सिद्धेऽन्यथार्थे न यतेत तत्र परिश्रमं तत्र समीक्षमाणः ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">कविः = विवेकी; यावदर्थः = जितना प्रयोजन हो; अप्रमत्तः = सावधान; सिद्धे = जो पहले ही मिल रहा हो।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> शुकदेव जी कहते हैं कि विवेकी व्यक्ति वस्तुओं में उतना ही लगे जितना आवश्यक है। जो काम सहज ही चल जाता हो, उसके लिए व्यर्थ श्रम न करे।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी अतिरिक्त चीज़ के पीछे लगने से पहले उसमें जाने वाला समय गिनना।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 3.29.8</span>ईर्ष्या के साथ की गई भक्ति</p>
-<p class="sk">अभिसन्धाय यो हिंसां दम्भं मात्सर्यमेव वा ।<br>संरम्भी भिन्नदृग्भावं मयि कुर्यात्स तामसः ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अभिसन्धाय = मन में रखकर; दम्भम् = पाखण्ड; मात्सर्यम् = ईर्ष्या; भिन्नदृक् = भेद-दृष्टि वाला।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> कपिलदेव कहते हैं कि जो हिंसा, दम्भ या ईर्ष्या को मन में रखकर, क्रोधी और भेद-दृष्टि वाला होकर भक्ति करता है, वह तामसिक भक्त है। भाव की शुद्धि ही मुख्य है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> प्रार्थना से पहले मन का एक पल निरीक्षण: भीतर किसके प्रति कड़वाहट है।</p>
+<p class="head"><span class="tag">भागवतम् 3.28.2</span>मिले हुए में सन्तोष</p>
+<p class="sk">स्वधर्माचरणं शक्त्या विधर्माच्च निवर्तनम् ।<br>दैवाल्लब्धेन सन्तोष आत्मविच्चरणार्चनम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">स्वधर्म = अपना कर्तव्य; निवर्तनम् = हटना; दैवात् लब्धेन = भगवत्कृपा से मिले हुए में; आत्मवित् = आत्मज्ञानी।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> कपिलदेव योग-साधना के आरम्भ में बताते हैं: शक्ति भर अपना कर्तव्य, अनुचित से दूरी, जो मिले उसमें सन्तोष और आत्मज्ञानी की सेवा।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> पूरी मेहनत करने के बाद परिणाम को एक बार स्वीकार करके अगले काम पर बढ़ना।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 3.29.21</span>हर प्राणी में परमात्मा</p>
-<p class="sk">अहं सर्वेषु भूतेषु भूतात्मावस्थितः सदा ।<br>तमवज्ञाय मां मर्त्यः कुरुतेऽर्चाविडम्बनम् ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">भूतात्मा = सबका आत्मा; अवस्थितः = स्थित; अवज्ञाय = अनादर करके; अर्चा-विडम्बनम् = पूजा का दिखावा।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> भगवान कहते हैं कि मैं सब प्राणियों में आत्मा रूप से सदा स्थित हूँ। उनका अनादर करके की गई मूर्ति-पूजा केवल दिखावा रह जाती है।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> पूजा के बाद मिलने वाले पहले व्यक्ति से आदर से बोलना।</p>
+<p class="head"><span class="tag">भागवतम् 3.28.4</span>संग्रह की मर्यादा</p>
+<p class="sk">अहिंसा सत्यमस्तेयं यावदर्थपरिग्रहः ।<br>ब्रह्मचर्यं तपः शौचं स्वाध्यायः पुरुषार्चनम् ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">अस्तेयम् = चोरी न करना; यावदर्थ-परिग्रहः = आवश्यकता भर संग्रह; शौचम् = पवित्रता; पुरुषार्चनम् = परम पुरुष की पूजा।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> कपिलदेव साधक के नियमों में अहिंसा, सत्य और अस्तेय के साथ आवश्यकता भर संग्रह (limited possession) को रखते हैं।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> किसी नई वस्तु के घर आने पर एक पुरानी वस्तु आगे देना।</p>
 </div>
 <div class="card">
-<p class="head"><span class="tag">भागवतम् 4.8.34</span>ईर्ष्या के स्थान पर प्रसन्नता</p>
-<p class="sk">गुणाधिकान्मुदं लिप्सेदनुक्रोशं गुणाधमात् ।<br>मैत्रीं समानादन्विच्छेन्न तापैरभिभूयते ॥</p>
-<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">गुण-अधिकात् = अधिक गुणी से; मुदम् = प्रसन्नता; अनुक्रोशम् = करुणा; तापैः = कष्टों से।</p></details>
-<p class="ctx"><b>तात्पर्य / Essence:</b> नारद जी ध्रुव से कहते हैं: अपने से अधिक गुणी को देखकर प्रसन्न हो, कम गुणी पर करुणा करे और समान से मित्रता करे। ऐसा करने वाला तापों से नहीं दबता।</p>
-<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> आज किसी योग्य व्यक्ति के एक गुण की खुलकर सराहना करना।</p>
+<p class="head"><span class="tag">भागवतम् 4.8.29</span>भगवान की व्यवस्था में तुष्टि</p>
+<p class="sk">परितुष्येत्ततस्तात तावन्मात्रेण पूरुषः ।<br>दैवोपसादितं यावद्वीक्ष्येश्वरगतिं बुधः ॥</p>
+<details class="more"><summary>शब्दार्थ / Word meanings</summary><p class="extra">परितुष्येत् = संतुष्ट रहे; तावन्मात्रेण = उतने ही से; दैव-उपसादितम् = दैव से प्राप्त; ईश्वर-गतिम् = भगवान की व्यवस्था।</p></details>
+<p class="ctx"><b>तात्पर्य / Essence:</b> नारद जी बालक ध्रुव से कहते हैं कि बुद्धिमान व्यक्ति भगवान की व्यवस्था देखकर, जो प्राप्त हो उसी में संतुष्ट रहे।</p>
+<p class="act"><b>व्यावहारिक उपयोग / Practical use:</b> तुलना का भाव उठे तो अपने पास की एक अच्छी चीज़ को ध्यान से देखना।</p>
 </div>
 </div>
 </div>
 <div class="section" id="v-mind">
-<div class="section-head"><span class="chip" style="background:var(--vd-mind)">मन / Mind</span><h2>मन का विश्लेषण / Mind: Envy and Courage</h2></div>
+<div class="section-head"><span class="chip" style="background:var(--vd-mind)">मन / Mind</span><h2>मन का विश्लेषण / Mind: Greed and Contentment</h2></div>
 <div class="spine" style="border-color:var(--vd-mind)">
 <div class="card">
-<p class="head"><span class="tag">नकारात्मक भाव / Negative emotion</span>ईर्ष्या (Envy)</p>
-<p class="ctx"><b>परिभाषा / Definition</b><br>ईर्ष्या वह पीड़ा है जो किसी दूसरे के पास की चीज़, गुण या सम्मान को देखकर होती है, साथ में यह भाव कि "यह मेरे पास क्यों नहीं" (comparison pain)।<br><i>In short: envy is pain at another’s advantage.</i></p>
-<p class="ctx"><b>मूल कारण और मन की कार्य-प्रणाली / Root Cause &amp; Mechanism</b><br>मन अपनी कीमत (self-worth) दूसरों से नापता है। दूसरे की बढ़त उसे अपनी घटत लगती है, और वह या तो उन्हें छोटा करने या ख़ुद को कोसने लगता है।<br><i>In short: the mind reads another’s gain as its own loss.</i></p>
-<p class="ctx"><b>ट्रिगर बिन्दु / Triggering Points</b><br>सोशल मीडिया की चमकती तस्वीरें, भाई-बहन या मित्र से तुलना, किसी की अचानक अच्छी ख़बर, थकान और अपने काम में ठहराव।<br><i>In short: comparison and tiredness set it off.</i></p>
-<p class="ctx"><b>हानि / Harms</b><br>रिश्तों में ठंडापन, चुगली, फ़िज़ूल ख़र्च, बेचैन नींद और अपने पास की अच्छी चीज़ों का न दिखना।<br><i>In short: it costs relationships, money and contentment.</i></p>
-<p class="ctx"><b>समाधान / Solution</b><br>ईर्ष्या को ईमानदारी से नाम देना और देखना कि वह कौन-सी चाह (want) दिखा रही है, पहला कदम है। उस चाह पर एक छोटा काम और सामने वाले को सच्ची बधाई मन का रुख़ बदलते हैं।<br><i>In short: name the want, act on it, and congratulate.</i></p>
+<p class="head"><span class="tag">नकारात्मक भाव / Negative emotion</span>लोभ (Greed)</p>
+<p class="ctx"><b>परिभाषा / Definition</b><br>लोभ वह चाह है जो ज़रूरत पूरी होने के बाद भी "और" माँगती रहती है (never enough)।<br><i>In short: greed is wanting more after enough.</i></p>
+<p class="ctx"><b>मूल कारण और मन की कार्य-प्रणाली / Root Cause &amp; Mechanism</b><br>मन सुरक्षा (security) और सम्मान को जमा की हुई चीज़ों से जोड़ लेता है। हर लाभ थोड़ी देर ख़ुशी देता है, फिर वही स्तर सामान्य लगने लगता है और लक्ष्य आगे खिसक जाता है।<br><i>In short: each gain soon feels normal, so the target moves.</i></p>
+<p class="ctx"><b>ट्रिगर बिन्दु / Triggering Points</b><br>"सीमित समय" वाले ऑफ़र, दूसरों के लाभ की कहानियाँ, अचानक हुआ फ़ायदा, अनिश्चितता और थकान।<br><i>In short: offers, others’ gains and uncertainty set it off.</i></p>
+<p class="ctx"><b>हानि / Harms</b><br>जल्दबाज़ निर्णय, ठगी का शिकार होना, रिश्तों में हिसाब-किताब, बिगड़ती नींद और कभी न मिलने वाली तृप्ति।<br><i>In short: it costs judgement, trust and peace.</i></p>
+<p class="ctx"><b>समाधान / Solution</b><br>पहले से "कितना काफ़ी है" (enough) लिख लेना और बड़े निर्णय पर एक रात रुकना लोभ की गति घटाता है। नियमित दान मन की पकड़ ढीली करता है।<br><i>In short: define enough, pause and give.</i></p>
 <details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra">
-<p class="ctx"><b>कैसे दिखती है / How It Shows Up</b><br>विचार: "इसे तो बस भाग्य मिला"; शरीर: सीने में कसाव; वाणी: तारीफ़ में "लेकिन"; व्यवहार: बार-बार उसकी प्रोफ़ाइल देखना।<br><i>In short: faint praise and repeated checking are early signs.</i></p>
-<p class="ctx"><b>पूर्वाग्रह / Biases and Fallacies</b><br>ऊपर की ओर तुलना (upward social comparison), शून्य-योग भ्रम (zero-sum bias) और केवल दिखने वाले हिस्से पर निर्णय (focusing illusion)।<br><i>In short: we compare our whole life with their best moment.</i></p>
-<p class="ctx"><b>लाभ / Adaptive Function</b><br>ईर्ष्या बताती है कि हमें क्या महत्त्वपूर्ण लगता है। स्वस्थ रूप (benign envy) मेहनत जगाता है; विकृत रूप दूसरे का नुक़सान चाहता है।<br><i>In short: healthy envy builds; spiteful envy pulls down.</i></p>
-<p class="ctx"><b>उदाहरण / Worked Example</b><br>पड़ोसन के बग़ीचे की तारीफ़ सुनकर सीमा पहले बोली, "इनके पास तो समय ही समय है।" अगली बार उन्होंने पूछा कि पौधे कैसे लगाए, और दो गमलों से शुरुआत की।<br><i>In short: a question replaced a taunt.</i></p>
-<p class="ctx"><b>मिलते-जुलते भाव / Look-alikes</b><br>जलन या मत्सर (jealousy) में अपनी चीज़ छिनने का डर होता है; प्रशंसा (admiration) में पीड़ा नहीं होती; ईर्ष्या में कमी का दर्द होता है।<br><i>In short: jealousy guards what we have; envy eyes what others have.</i></p>
-<p class="ctx"><b>कब यह उचित है / When It Is Legitimate</b><br>जब बढ़त सचमुच अन्याय से मिली हो। परीक्षण: क्या आपत्ति प्रक्रिया पर है, या केवल इस पर कि वह व्यक्ति आगे है?<br><i>In short: object to unfairness, not to success.</i></p>
-<p class="ctx"><b>फिर हो जाए तो / Relapse Plan</b><br>बिना आत्म-निन्दा के मानना, किसी को कटु बात कही हो तो उसे सुधारना, और तुलना जगाने वाली आदत को कम करना।<br><i>In short: admit, repair, reduce the trigger.</i></p>
-<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक (Stoic): दूसरे का भाग्य हमारे वश में नहीं। सद्गुण-नीति: न्यायपूर्ण स्पर्धा, द्वेष नहीं। वेदान्त: सबमें एक आत्मा देखने से पराया सुख पराया नहीं रहता।<br><i>In short: focus on your own conduct and see the shared self.</i></p>
-<p class="ctx"><b>आम गलतियाँ और मिथक / Myths</b><br>मिथक: अच्छे लोगों को ईर्ष्या नहीं होती। भाव उठना सामान्य है; उसके आधार पर किया गया व्यवहार चरित्र बनाता है।<br><i>In short: feeling envy is human; acting it out is a choice.</i></p>
-<p class="ctx"><b>दूसरों में पहचानना / Seeing It in Others</b><br>किसी की सफलता पर बार-बार शंका या कटाक्ष के पीछे अपनी अधूरी चाह हो सकती है; उनकी ताक़त को पहचान देना तनाव घटाता है।<br><i>In short: sarcasm often hides an unmet want.</i></p>
-<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) किसकी ख़ुशी पर मेरी बधाई सबसे फीकी पड़ती है, और क्यों? 2) जो उनके पास है, क्या मैं उसकी क़ीमत चुकाने को तैयार हूँ?<br><i>In short: ask what you truly want and its price.</i></p>
-<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>रोज़ एक व्यक्ति की एक अच्छी बात लिखना और उनमें से कम से कम तीन को बताना; साथ में अपनी एक कृतज्ञता (gratitude) लिखना।<br><i>In short: praise others daily and count your own gifts.</i></p>
+<p class="ctx"><b>कैसे दिखता है / How It Shows Up</b><br>विचार: "बस थोड़ा और"; शरीर: बेचैन उत्साह; वाणी: हर बात में दाम; व्यवहार: बार-बार भाव या ऑफ़र देखना।<br><i>In short: restless checking is an early sign.</i></p>
+<p class="ctx"><b>पूर्वाग्रह / Biases and Fallacies</b><br>चूक जाने का डर (fear of missing out), सुखद-आदत चक्र (hedonic adaptation) और अति-आत्मविश्वास (overconfidence)।<br><i>In short: fear of missing out hides the risk.</i></p>
+<p class="ctx"><b>लाभ / Adaptive Function</b><br>आगे के लिए बचत और उन्नति की चाह उपयोगी है। विकृत रूप वह है जहाँ साधन ही साध्य बन जाए।<br><i>In short: ambition helps; insatiability harms.</i></p>
+<p class="ctx"><b>उदाहरण / Worked Example</b><br>रवि ने "तीन ख़रीदो" वाले ऑफ़र में ज़रूरत से ज़्यादा सामान लिया और आधा ख़राब हो गया। अगली बार उन्होंने सूची बनाकर केवल वही लिया जो चाहिए था।<br><i>In short: a list beat the offer.</i></p>
+<p class="ctx"><b>मिलते-जुलते भाव / Look-alikes</b><br>महत्त्वाकांक्षा (ambition) लक्ष्य और सीमा जानती है; मितव्ययिता (thrift) अपव्यय रोकती है; लोभ की कोई सीमा नहीं होती।<br><i>In short: ambition has limits; greed has none.</i></p>
+<p class="ctx"><b>कब यह उचित है / When It Is Legitimate</b><br>अधिक कमाने की चाह तब ठीक है जब साधन ईमानदार हों, किसी का हक़ न मरे और उद्देश्य स्पष्ट हो। परीक्षण: क्या यह बात सबके सामने बताई जा सकती है?<br><i>In short: test whether you could say it openly.</i></p>
+<p class="ctx"><b>फिर हो जाए तो / Relapse Plan</b><br>भूल मानना, जिसका हक़ लिया हो उसे लौटाना और वही ट्रिगर (जैसे ऑफ़र वाली सूचनाएँ) कम करना।<br><i>In short: admit, repair, mute the trigger.</i></p>
+<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक (Stoic): धनी वह है जिसकी चाह कम है। सद्गुण-नीति: कंजूसी और अपव्यय के बीच उदारता। वेदान्त: पूर्णता भीतर है, बाहर से नहीं जुड़ती।<br><i>In short: wealth also means wanting less.</i></p>
+<p class="ctx"><b>आम गलतियाँ और मिथक / Myths</b><br>मिथक: लोभ केवल धन का होता है। प्रशंसा, समय या वस्तुओं का लोभ भी होता है।<br><i>In short: greed is not only about money.</i></p>
+<p class="ctx"><b>दूसरों में पहचानना / Seeing It in Others</b><br>जो हर संबंध को लाभ से तौलें, उनके साथ स्पष्ट शर्तें और लिखित बात मदद करती है; निन्दा से लाभ नहीं होता।<br><i>In short: set clear terms without contempt.</i></p>
+<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) कितना मिल जाने पर मैं सचमुच रुकूँगा या रुकूँगी? 2) "और" पाने में मैं क्या खो रहा या रही हूँ?<br><i>In short: name the limit and the price.</i></p>
+<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>रोज़ एक अनावश्यक ख़रीद या चाह टालना और सप्ताह में एक बार कुछ देना।<br><i>In short: delay one want daily and give weekly.</i></p>
 </div></details>
-<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> pain at another’s advantage, with a sense of lack.<br><b>Root cause:</b> self-worth measured by comparison.<br><b>Triggers:</b> social media, sibling or friend comparison, sudden good news, fatigue, feeling stuck.<br><b>Harms:</b> cold relationships, gossip, waste, poor sleep.<br><b>Solution:</b> name it, find the want, take a small step, congratulate sincerely.<br><b>Signs:</b> faint praise, tight chest, repeated checking.<br><b>Biases:</b> upward comparison, zero-sum bias, focusing illusion.<br><b>Healthy form:</b> benign envy that motivates.<br><b>Example:</b> asking a neighbour how the garden was grown instead of dismissing it.<br><b>Look-alikes:</b> jealousy fears loss; admiration carries no pain.<br><b>Legitimate when:</b> the advantage came through unfairness.<br><b>Relapse:</b> admit, repair, reduce the trigger.<br><b>Lenses:</b> Stoic control, fair emulation, the shared self of Vedanta.<br><b>Myth:</b> good people never feel envy.<br><b>In others:</b> sarcasm and doubt about success.<br><b>Questions:</b> whose joy do I greet coldly; would I pay the price they paid?<br><b>Practice:</b> note one good quality in someone each day and tell at least three of them.</div></details>
+<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> wanting more even after the need is met.<br><b>Root cause:</b> safety and status tied to possessions; gains soon feel normal.<br><b>Triggers:</b> limited-time offers, stories of others’ gains, windfalls, uncertainty, fatigue.<br><b>Harms:</b> hasty decisions, falling for fraud, strained relationships, poor sleep.<br><b>Solution:</b> write what is enough, sleep on big decisions, give regularly.<br><b>Signs:</b> “just a little more”, restless checking.<br><b>Biases:</b> fear of missing out, hedonic adaptation, overconfidence.<br><b>Healthy form:</b> saving and ambition with limits.<br><b>Example:</b> shopping with a list instead of chasing a bulk offer.<br><b>Look-alikes:</b> ambition and thrift have limits.<br><b>Legitimate when:</b> means are fair and nobody’s due is taken.<br><b>Relapse:</b> admit, repair, reduce the trigger.<br><b>Lenses:</b> Stoic fewness of wants, generosity as the mean, inner fullness in Vedanta.<br><b>Myth:</b> greed concerns only money.<br><b>In others:</b> clear written terms help.<br><b>Questions:</b> at what point would I stop; what am I losing for more?<br><b>Practice:</b> postpone one want daily and give once a week.</div></details>
 </div>
 <div class="card">
-<p class="head"><span class="tag">सकारात्मक भाव / Positive emotion</span>साहस (Courage)</p>
-<p class="ctx"><b>परिभाषा / Definition</b><br>साहस डर के न होने का नाम नहीं, डर के रहते उचित काम करने का बल है (acting despite fear)।<br><i>In short: courage is right action with fear present.</i></p>
-<p class="ctx"><b>स्रोत / Source</b><br>किसी मूल्य से गहरा लगाव, अभ्यास, भरोसेमंद साथी और यह स्मरण कि पहले भी कठिन क्षण पार किए हैं।<br><i>In short: values, practice and support give it.</i></p>
-<p class="ctx"><b>लाभ और प्रमाण / Benefits and Evidence</b><br>अल्बर्ट बंडूरा (Albert Bandura) के शोध के अनुसार छोटे सफल अनुभव आत्म-विश्वास (self-efficacy) बढ़ाते हैं, जिससे कठिन काम को हाथ में लेना आसान होता है।<br><i>In short: small wins build belief.</i></p>
-<p class="ctx"><b>विकास कैसे करें / How to Cultivate</b><br>डर वाले काम को छोटी सीढ़ियों में बाँटना, बोलने से पहले एक गहरी साँस और एक वाक्य पहले से तय रखना।<br><i>In short: small steps and one ready sentence help.</i></p>
-<p class="ctx"><b>टिकाए और आनन्द लें / How to Sustain and Savour</b><br>हर साहसी कदम के बाद लिखना कि क्या हुआ और अनुमान से कितना अलग था; नींद और विश्राम भी साहस को टिकाते हैं।<br><i>In short: recall the evidence after each step.</i></p>
+<p class="head"><span class="tag">सकारात्मक भाव / Positive emotion</span>सन्तोष (Contentment)</p>
+<p class="ctx"><b>परिभाषा / Definition</b><br>सन्तोष यह अनुभव है कि अभी जो है उसमें भी जीवन ठीक और सार्थक है; यह आलस्य नहीं, भीतर की तृप्ति (inner sufficiency) है।<br><i>In short: contentment is feeling enough while still acting.</i></p>
+<p class="ctx"><b>स्रोत / Source</b><br>कृतज्ञता, सरल आदतें, अच्छे संबंध और यह स्पष्टता कि मेरे लिए महत्त्वपूर्ण क्या है।<br><i>In short: gratitude and clear values feed it.</i></p>
+<p class="ctx"><b>लाभ और प्रमाण / Benefits and Evidence</b><br>रॉबर्ट एमन्स और माइकल मैक्कलो (Emmons and McCullough, 2003) के अध्ययन में मिली अच्छी बातें नियमित लिखने वालों ने अधिक कल्याण (well-being) बताया।<br><i>In short: noting blessings improves well-being.</i></p>
+<p class="ctx"><b>विकास कैसे करें / How to Cultivate</b><br>रोज़ तीन अच्छी बातें लिखना, भोजन बिना फ़ोन के करना और तुलना बढ़ाने वाली चीज़ें कम देखना।<br><i>In short: notice, slow down, compare less.</i></p>
+<p class="ctx"><b>टिकाए और आनन्द लें / How to Sustain and Savour</b><br>किसी अच्छे पल पर कुछ साँस रुकना और उसे किसी अपने के साथ बाँटना।<br><i>In short: pause and share good moments.</i></p>
 <details class="more"><summary>पूरा विश्लेषण / Full analysis</summary><div class="extra">
-<p class="ctx"><b>अति और दिखावा / Overdoing and Performative Risk</b><br>विवेक के बिना साहस दुस्साहस (recklessness) बनता है; तालियों के लिए दिखाया गया साहस दूसरों को चोट पहुँचा सकता है।<br><i>In short: courage needs judgement.</i></p>
-<p class="ctx"><b>दूसरों में फैलाना / How to Spread It</b><br>किसी के सच बोलने या नया प्रयास करने पर साथ देना और असफलता पर उपहास न करना।<br><i>In short: stand by those who try.</i></p>
-<p class="ctx"><b>उदाहरण / Worked Example</b><br>मोहल्ले की बैठक में अनीता चुप रहती थीं। एक दिन उन्होंने पहले से लिखा एक वाक्य कहा कि पानी की टंकी की सफ़ाई ज़रूरी है; दो और लोगों ने समर्थन दिया।<br><i>In short: one prepared sentence opened the door.</i></p>
-<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक: साहस चार मुख्य सद्गुणों में एक है। सद्गुण-नीति: कायरता और दुस्साहस के बीच। वेदान्त: आत्मा अजर-अमर है, यह स्मरण अभय देता है (गीता 16.1)।<br><i>In short: courage is a mean grounded in deeper security.</i></p>
-<p class="ctx"><b>मिथक / Myths</b><br>मिथक: साहसी को डर नहीं लगता, या साहस केवल बड़े कामों में दिखता है। क्षमा माँगना भी साहस है।<br><i>In short: quiet acts count too.</i></p>
-<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) कौन-सी सच्ची बात मैं सुविधा के कारण टाल रहा या रही हूँ? 2) मेरा कौन-सा "साहस" वास्तव में अहंकार है?<br><i>In short: test both silence and boldness.</i></p>
-<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>रोज़ एक छोटा असहज पर उचित कदम: एक प्रश्न पूछना, एक भूल मानना या एक टली हुई बात करना।<br><i>In short: one small brave act a day.</i></p>
+<p class="ctx"><b>अति और दिखावा / Overdoing and Performative Risk</b><br>सन्तोष के नाम पर अन्याय सहना या प्रयास छोड़ देना सन्तोष नहीं; "मुझे कुछ नहीं चाहिए" का प्रदर्शन भी अहंकार हो सकता है।<br><i>In short: contentment is not giving up.</i></p>
+<p class="ctx"><b>दूसरों में फैलाना / How to Spread It</b><br>घर में शिकायत के साथ एक सराहना जोड़ना और बच्चों को वस्तुओं से अधिक साथ का समय देना।<br><i>In short: appreciation spreads at home.</i></p>
+<p class="ctx"><b>उदाहरण / Worked Example</b><br>मीरा नया फ़ोन न ले पाने से उदास थीं। उन्होंने पुराने फ़ोन की अनावश्यक फ़ाइलें हटाईं और उसी पैसे से माँ के साथ एक छोटी यात्रा की।<br><i>In short: presence gave more than a purchase.</i></p>
+<p class="ctx"><b>दार्शनिक दृष्टि / Philosophical Lenses</b><br>स्टोइक: जो वश में है उसी पर मन। योगसूत्र 2.42: सन्तोष से सर्वोत्तम सुख मिलता है। वेदान्त: आत्मा स्वयं पूर्ण है।<br><i>In short: peace grows from within.</i></p>
+<p class="ctx"><b>मिथक / Myths</b><br>मिथक: संतुष्ट व्यक्ति प्रगति नहीं करता। शान्त मन अक्सर अधिक साफ़ सोचता है।<br><i>In short: calm and progress can go together.</i></p>
+<p class="ctx"><b>दो कठिन प्रश्न / Two Hard Questions</b><br>1) मेरी कौन-सी शिकायत वास्तव में तुलना है? 2) क्या मेरा "सन्तोष" किसी ज़रूरी प्रयास से बचना है?<br><i>In short: check both craving and avoidance.</i></p>
+<p class="ctx"><b>एक सप्ताह का अभ्यास / One-week Micro-practice</b><br>रोज़ सोने से पहले एक वाक्य लिखना: "आज जो काफ़ी था, वह था..."।<br><i>In short: record one enough each night.</i></p>
 </div></details>
-<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> right action while fear is present.<br><b>Source:</b> values, practice, support, memory of past hard moments.<br><b>Evidence:</b> Albert Bandura’s work shows mastery experiences build self-efficacy.<br><b>Cultivate:</b> small steps, a slow breath, one prepared sentence.<br><b>Sustain:</b> record outcomes, rest well.<br><b>Risk:</b> recklessness and showing off.<br><b>Spread:</b> back those who try; do not mock failure.<br><b>Example:</b> one prepared sentence at a neighbourhood meeting.<br><b>Lenses:</b> Stoic virtue, the mean between cowardice and rashness, fearlessness in Gita 16.1.<br><b>Myth:</b> the brave feel no fear.<br><b>Questions:</b> what truth am I postponing; which boldness is ego?<br><b>Practice:</b> one uncomfortable but right step daily.</div></details>
+<details class="more"><summary>पूर्ण अंग्रेज़ी संस्करण / Full English version</summary><div class="extra"><b>Definition:</b> feeling that life is sufficient now, without giving up effort.<br><b>Source:</b> gratitude, simple habits, good relationships, clear values.<br><b>Evidence:</b> Emmons and McCullough (2003) found higher well-being among people who regularly noted blessings.<br><b>Cultivate:</b> write three good things, eat without the phone, compare less.<br><b>Sustain:</b> pause over good moments and share them.<br><b>Risk:</b> passivity, or showing off that one needs nothing.<br><b>Spread:</b> add one appreciation at home.<br><b>Example:</b> a small trip with a parent instead of a new phone.<br><b>Lenses:</b> Stoic control, Yoga Sutra 2.42, the fullness of the self in Vedanta.<br><b>Myth:</b> contented people do not progress.<br><b>Questions:</b> which complaint is really comparison; is my contentment avoidance?<br><b>Practice:</b> one line each night on what was enough.</div></details>
 </div>
 <div class="card">
-<p class="ctx"><b>सेतु / Bridge:</b> भागवतम् 4.8.34 ईर्ष्या को प्रसन्नता में बदलने का मार्ग दिखाता है, और किसी की खुलकर सराहना करने में भी थोड़ा साहस लगता है।<br><i>It takes courage to be glad for someone else.</i></p>
+<p class="ctx"><b>सेतु / Bridge:</b> गीता 12.14 का निरन्तर सन्तोष लोभ का सीधा उत्तर है: जो भीतर भरा है, उसे "और" की दौड़ कम खींचती है।<br><i>A contented mind has less to chase.</i></p>
 </div>
 </div>
 </div>
@@ -930,7 +917,7 @@
           pdf.addImage(sl.toDataURL('image/jpeg',0.92),'JPEG',mx,top,cw,h*cw/P.cv.width);
         });
       });
-      var nm=(mode==='all')?'Sanjaya_29_Dec_2026.pdf':'Sanjaya_'+names[tabs[0]]+'_29_Dec_2026.pdf';
+      var nm=(mode==='all')?'Sanjaya_30_Dec_2026.pdf':'Sanjaya_'+names[tabs[0]]+'_30_Dec_2026.pdf';
       var r=await saveBlob(pdf.output('blob'),nm);
       flash(btn,saveMsg(r,'PDF saved ✓'),orig);
     }catch(e){ flash(btn,'PDF not available here',orig); }
@@ -938,7 +925,7 @@
   }
   function copyDates(btn){
     var rows=[].slice.call(document.querySelectorAll('#duedates table tr')).slice(1);
-    var out=['*Compliance due dates : Sanjaya, 29 Dec 2026*',''];
+    var out=['*Compliance due dates : Sanjaya, 30 Dec 2026*',''];
     rows.forEach(function(r){ var c=r.querySelectorAll('td'); if(c.length<3) return;
       out.push('• '+c[0].innerText.trim()+' : '+c[1].innerText.trim()+' (For: '+c[2].innerText.trim()+')'); });
     out.push('','Please confirm dates on the respective official portals.');
@@ -956,7 +943,7 @@
     var el=document.getElementById('duedates'); document.body.classList.add('cap1');
     try{
       var cv=await html2canvas(el,{scale:2,backgroundColor:'#F6F7FA',useCORS:true});
-      cv.toBlob(async function(b){ if(b){ var r=await saveBlob(b,'Sanjaya_Due_Dates_29_Dec_2026.jpg'); flash(btn,saveMsg(r,'JPG saved ✓'),orig); } else { flash(btn,'JPG not available here',orig); } },'image/jpeg',0.92);
+      cv.toBlob(async function(b){ if(b){ var r=await saveBlob(b,'Sanjaya_Due_Dates_30_Dec_2026.jpg'); flash(btn,saveMsg(r,'JPG saved ✓'),orig); } else { flash(btn,'JPG not available here',orig); } },'image/jpeg',0.92);
     }catch(e){ flash(btn,'JPG not available here',orig); }
     finally{ document.body.classList.remove('cap1'); }
   }
@@ -1021,7 +1008,7 @@
         if(k.open){ var sm=k.querySelector('summary'); k.querySelectorAll('.extra').forEach(function(e){ parts.push(tidy(wa(e))); }); }
       } else { parts.push(tidy(wa(k))); }
     });
-    if(!notail) parts.push('_Sanjaya · 29 Dec 2026_');
+    if(!notail) parts.push('_Sanjaya · 30 Dec 2026_');
     return parts.filter(function(x){return x;}).join('\n\n');
   }
   function blockText(root){
@@ -1045,7 +1032,7 @@
       });
       return out;
     }
-    var lines=blk(root); lines.push('_Sanjaya · 29 Dec 2026_');
+    var lines=blk(root); lines.push('_Sanjaya · 30 Dec 2026_');
     var res='', prevRow=false, first=true;
     lines.filter(function(x){ return x; }).forEach(function(l){
       var hdr=l.charAt(0)==='\u0002', row=hdr||l.charAt(0)==='\u0001'; if(row) l=l.slice(1);
@@ -1103,7 +1090,6 @@
     window.addEventListener('scroll',function(){ if(!tick){ tick=true; requestAnimationFrame(spy); } },{passive:true});
   })();
 </script>
-
 <style>@media (min-width:900px){body:not(.capture):not(.cap1) .sticky{margin-top:172px !important;}}</style>
 <script data-goatcounter="https://sanjaya.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
